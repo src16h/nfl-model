@@ -12075,10 +12075,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-11-28T23:07+00:00",
+     "src": "feed",
+     "spread": 9.5,
+     "total": 48.5,
+     "m": 9.6,
+     "t": 49.4,
+     "edge_s": 0.1,
+     "edge_t": 0.9,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-11-28T13:07+00:00"
+   "last_seen": "2026-11-28T23:07+00:00"
   },
   "2026_12_LV_CLE": {
    "game_id": "2026_12_LV_CLE",
@@ -12191,10 +12204,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-11-28T23:07+00:00",
+     "src": "feed",
+     "spread": 4.5,
+     "total": 38.5,
+     "m": 4.3,
+     "t": 38.2,
+     "edge_s": -0.2,
+     "edge_t": -0.3,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-11-28T13:07+00:00"
+   "last_seen": "2026-11-28T23:07+00:00"
   },
   "2026_12_BAL_HOU": {
    "game_id": "2026_12_BAL_HOU",
@@ -12268,10 +12294,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-11-28T23:07+00:00",
+     "src": "feed",
+     "spread": 7.0,
+     "total": 47.5,
+     "m": 7.2,
+     "t": 49.3,
+     "edge_s": 0.2,
+     "edge_t": 1.8,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-11-28T13:07+00:00"
+   "last_seen": "2026-11-28T23:07+00:00"
   },
   "2026_12_NYG_IND": {
    "game_id": "2026_12_NYG_IND",
@@ -12348,7 +12387,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-11-28T13:07+00:00"
+   "last_seen": "2026-11-28T23:07+00:00"
   },
   "2026_12_NYJ_MIA": {
    "game_id": "2026_12_NYJ_MIA",
@@ -12425,7 +12464,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-11-28T13:07+00:00"
+   "last_seen": "2026-11-28T23:07+00:00"
   },
   "2026_12_ATL_MIN": {
    "game_id": "2026_12_ATL_MIN",
@@ -12473,10 +12512,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-11-28T23:07+00:00",
+     "src": "feed",
+     "spread": 6.5,
+     "total": 41.5,
+     "m": 6.2,
+     "t": 43.5,
+     "edge_s": -0.3,
+     "edge_t": 2.0,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-11-28T13:07+00:00"
+   "last_seen": "2026-11-28T23:07+00:00"
   },
   "2026_12_TEN_JAX": {
    "game_id": "2026_12_TEN_JAX",
@@ -12553,7 +12605,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-11-28T13:07+00:00"
+   "last_seen": "2026-11-28T23:07+00:00"
   },
   "2026_12_WAS_ARI": {
    "game_id": "2026_12_WAS_ARI",
@@ -12643,7 +12695,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-11-28T13:07+00:00"
+   "last_seen": "2026-11-28T23:07+00:00"
   },
   "2026_12_SEA_SF": {
    "game_id": "2026_12_SEA_SF",
@@ -12756,10 +12808,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-11-28T23:07+00:00",
+     "src": "feed",
+     "spread": -1.5,
+     "total": 41.5,
+     "m": -1.6,
+     "t": 41.4,
+     "edge_s": -0.1,
+     "edge_t": -0.1,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-11-28T13:07+00:00"
+   "last_seen": "2026-11-28T23:07+00:00"
   },
   "2026_12_NE_LAC": {
    "game_id": "2026_12_NE_LAC",
@@ -12833,10 +12898,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-11-28T23:07+00:00",
+     "src": "feed",
+     "spread": -3.0,
+     "total": 35.5,
+     "m": -4.0,
+     "t": 37.4,
+     "edge_s": -1.0,
+     "edge_t": 1.9,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-11-28T13:07+00:00"
+   "last_seen": "2026-11-28T23:07+00:00"
   },
   "2026_12_CAR_TB": {
    "game_id": "2026_12_CAR_TB",
@@ -12874,7 +12952,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-11-28T13:07+00:00"
+   "last_seen": "2026-11-28T23:07+00:00"
   }
  }
 }
