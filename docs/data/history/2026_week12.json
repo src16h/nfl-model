@@ -32435,8 +32435,8 @@
     }
    ],
    "notes": [],
-   "ml_home": -189.0,
-   "ml_away": 159.0,
+   "ml_home": -185.0,
+   "ml_away": 155.0,
    "win_sigma": 11.28,
    "team_totals": {
     "home": {
@@ -32578,9 +32578,9 @@
      "edge_text": "0.4"
     },
     "moneyline": {
-     "pick": "TB -189",
+     "pick": "TB -185",
      "side": "TB",
-     "odds": "-189",
+     "odds": "-185",
      "edge": 1.3,
      "edge_text": "1.3%",
      "model_pct": 64,
