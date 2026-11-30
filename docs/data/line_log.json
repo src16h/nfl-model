@@ -12090,7 +12090,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 9.5,
+    "total": 47.5,
+    "margin": 10.0,
+    "points": 28.0
+   },
    "last_seen": "2026-11-29T16:45+00:00"
   },
   "2026_12_LV_CLE": {
@@ -12230,10 +12235,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-11-30T00:07+00:00",
+     "src": "feed",
+     "spread": 6.5,
+     "total": 37.5,
+     "m": 6.3,
+     "t": 37.1,
+     "edge_s": -0.2,
+     "edge_t": -0.4,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-11-29T19:40+00:00"
+   "last_seen": "2026-11-30T00:07+00:00"
   },
   "2026_12_BAL_HOU": {
    "game_id": "2026_12_BAL_HOU",
@@ -12335,7 +12353,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 6.5,
+    "total": 47.5,
+    "margin": 3.0,
+    "points": 49.0
+   },
    "last_seen": "2026-11-29T16:45+00:00"
   },
   "2026_12_NYG_IND": {
@@ -12425,7 +12448,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -4.5,
+    "total": 41.5,
+    "margin": -4.0,
+    "points": 64.0
+   },
    "last_seen": "2026-11-29T16:45+00:00"
   },
   "2026_12_NYJ_MIA": {
@@ -12515,7 +12543,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -6.5,
+    "total": 39.5,
+    "margin": -11.0,
+    "points": 35.0
+   },
    "last_seen": "2026-11-29T16:45+00:00"
   },
   "2026_12_ATL_MIN": {
@@ -12579,7 +12612,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 6.5,
+    "total": 41.5,
+    "margin": 14.0,
+    "points": 42.0
+   },
    "last_seen": "2026-11-29T16:45+00:00"
   },
   "2026_12_TEN_JAX": {
@@ -12669,7 +12707,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 13.5,
+    "total": 47.5,
+    "margin": 17.0,
+    "points": 57.0
+   },
    "last_seen": "2026-11-29T16:45+00:00"
   },
   "2026_12_WAS_ARI": {
@@ -13082,7 +13125,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-11-29T19:40+00:00"
+   "last_seen": "2026-11-30T00:07+00:00"
   }
  }
 }
