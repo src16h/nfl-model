@@ -138,9 +138,16 @@ def type_table(hist_dir, results_path, props_log_path, season, cal):
                     mains[(v.get("game_id"), v.get("pid"), v.get("stat"))] = float(v["line"])
         except Exception:  # noqa: BLE001
             pass
-        files = sorted(Path(hist_dir).glob(f"{season}_week*.json"))[-C.ALT_TYPE_WEEKS:]
-        rows = {}
-        for f in files:
+        # Dec 1 2026: the last ALT_TYPE_WEEKS weeks that HAVE graded book lines. Weeks without a props pull (Nov 21-30,
+        # credits) used to fill the window, so the gate's sample shrank below ALT_TYPE_MIN_N and every leg type was let
+        # back on (allowed() lets a thin type through): with week 13's file in, QB passing yards Over (54% vs 75% said in
+        # week 11) would have come back on for week 14.
+        files = sorted(Path(hist_dir).glob(f"{season}_week*.json"), key=lambda f: int(f.stem.split("week")[-1]))
+        rows, used = {}, 0
+        for f in reversed(files):
+            if used >= C.ALT_TYPE_WEEKS:
+                break
+            before = sum(len(v) for v in rows.values())
             wk = int(f.stem.split("week")[-1])
             for p in json.loads(f.read_text()).get("players", []):
                 mk, pl = p.get("markets"), (res.get("players") or {}).get(p.get("game_id"))
@@ -159,13 +166,14 @@ def type_table(hist_dir, results_path, props_log_path, season, cal):
                         if not m or st not in act or bm is None or bm < C.ALT_MIN_MAIN[st]:
                             continue
                         # same anchor toward the book's main line as the parlay build (config.ALT_BOOK_ANCHOR, Nov 10 2026)
-                        dl = C.ALT_BOOK_ANCHOR * (bm - float(m.get("med") or bm)) if st in C.ALT_ANCHOR_STATS else 0.0
+                        dl = anchor_share(st) * (bm - float(m.get("med") or bm))
                         for L in ladder(st, bm, side, posted=False):     # the gate grades every step (Nov 10 2026)
                             po = _p_over(m, L - dl)
                             pc = adjust(cal, p["pos"], st, po if side == "Over" else 1 - po, side)
                             if C.ALT_LEG_RANGE[0] <= pc <= C.ALT_LEG_RANGE[1]:
                                 hit = act[st] > L if side == "Over" else act[st] < L
                                 rows.setdefault(group(p["pos"], st, side), []).append((wk, pc, float(hit)))
+            used += sum(len(v) for v in rows.values()) > before
         for g, v in rows.items():
             v = np.asarray(v, float)
             weeks = {int(w): [int((v[:, 0] == w).sum()), round(100 * v[v[:, 0] == w, 1].mean(), 1), round(100 * v[v[:, 0] == w, 2].mean(), 1)]
@@ -175,6 +183,14 @@ def type_table(hist_dir, results_path, props_log_path, season, cal):
         log.warning(f"alt leg type table skipped: {e}")
     _TT[key] = out
     return out
+
+
+def anchor_share(st):
+    """How far a yardage leg's simulated range moves toward the book's main line (Nov 10 2026: 0.5; Dec 1 2026: 0.75 for
+    passing and rushing yards, config.ALT_BOOK_ANCHOR_BY_STAT)."""
+    if st not in C.ALT_ANCHOR_STATS:
+        return 0.0
+    return float(getattr(C, "ALT_BOOK_ANCHOR_BY_STAT", {}).get(st, C.ALT_BOOK_ANCHOR) or 0.0)
 
 
 def ladder(st, main, side, deep=1.0, posted=True):
@@ -208,6 +224,17 @@ def allowed(table, g):
     """A leg type is used unless its recent record clearly misses: enough lines and hitting more than
     ALT_TYPE_MAX_MISS points below the calibrated model."""
     t = table.get(g)
+    hold = getattr(C, "ALT_TYPE_HOLD", {}).get(g)
+    if hold is not None:
+        # held off until weeks after `hold` alone clear the bar (Dec 1 2026: a fix is judged on fresh weeks only, never on
+        # the re-graded past it was fitted to): ALT_HOLD_WEEKS weeks, ALT_HOLD_MIN_N lines, within ALT_TYPE_MAX_MISS
+        fresh = [v for w, v in ((t or {}).get("weeks") or {}).items() if int(w) > hold]
+        n = sum(v[0] for v in fresh)
+        if len(fresh) < C.ALT_HOLD_WEEKS or n < C.ALT_HOLD_MIN_N:
+            return False
+        said = sum(v[0] * v[1] for v in fresh) / n
+        hit = sum(v[0] * v[2] for v in fresh) / n
+        return hit >= said - C.ALT_TYPE_MAX_MISS
     if not t or t["n"] < C.ALT_TYPE_MIN_N:
         return True
     return t["actual"] >= t["model"] - C.ALT_TYPE_MAX_MISS
