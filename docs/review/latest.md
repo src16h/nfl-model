@@ -1,48 +1,47 @@
-# Weekly model review, 2026-11-24
+# Weekly model review, 2026-12-01
 
 Flags first (high, then medium, then info). Every number is a graded record from the site's own data.
 
 | Level | Sport | What | Why |
 |---|---|---|---|
 | high | CFB | losing: picks / total | 49-67, -22.69u, -19.6% (z -2.22) |
-| high | CFB | said vs hit: calibration / rec | said 49.1%, hit 55.4% over 956 (z 3.9) |
-| high | NBA | losing: picks / ml | 76-101, -30.28u, -17.1% (z -2.4) |
-| high | NFL | said vs hit: alt_leg_types / QB pass attempts Over | said 77.6%, hit 58.8% over 114 (z -4.81) |
-| high | NFL | said vs hit: alt_leg_types / QB completions Over | said 78.2%, hit 63.8% over 152 (z -4.3) |
-| high | NFL | said vs hit: alt_leg_types / QB passing yards Over | said 75.3%, hit 66.1% over 112 (z -2.26) |
-| high | NHL | losing: picks / ml | 140-189, -53.78u, -16.3% (z -3.12) |
-| high | NHL | losing: picks / total | 147-182, -49.25u, -15.0% (z -2.86) |
-| high | NHL | said vs hit: calibration / saves | said 50.0%, hit 33.2% over 614 (z -8.33) |
-| high | Soccer | losing: picks_by_league / champ / total | 24-37, -15.59u, -25.6% (z -2.1) |
+| high | CFB | said vs hit: calibration / rec | said 49.1%, hit 55.5% over 1095 (z 4.24) |
+| high | CFB | said vs hit: calibration / rec_yds | said 49.6%, hit 54.9% over 768 (z 2.94) |
+| high | NBA | losing: picks / ml | 95-120, -28.25u, -13.1% (z -2.03) |
+| high | NBA | losing: picks / total | 98-117, -28.65u, -13.3% (z -2.06) |
+| high | NFL | said vs hit: alt_leg_types / QB pass attempts Over | said 76.8%, hit 58.9% over 95 (z -4.13) |
+| high | NFL | said vs hit: alt_leg_types / QB completions Over | said 77.9%, hit 62.4% over 125 (z -4.18) |
+| high | NFL | said vs hit: alt_leg_types / QB passing yards Over | said 75.1%, hit 65.7% over 102 (z -2.2) |
+| high | NHL | losing: picks / ml | 166-209, -47.17u, -12.6% (z -2.56) |
+| high | NHL | losing: picks / total | 167-208, -49.25u, -13.1% (z -2.68) |
+| high | NHL | said vs hit: calibration / saves | said 50.0%, hit 34.3% over 703 (z -8.33) |
+| high | Soccer | losing: picks_by_league / champ / total | 34-51, -20.39u, -24.0% (z -2.33) |
+| medium | CFB | odds credits low | 13 left this month |
 | medium | CFB | losing: picks / spread | 50-65, -19.61u, -17.1% (z -1.92) |
 | medium | CFB | losing: picks / ml | 53-57, -10.01u, -9.1% (z -1.0) |
-| medium | CFB | losing: early_totals | 14-17, -4.61u, -14.9% (z -0.87) |
-| medium | CFB | losing: plays | 16-21, -6.71u, -18.1% (z -1.16) |
+| medium | CFB | losing: early_totals | 17-18, -2.88u, -8.2% (z -0.51) |
+| medium | CFB | losing: plays | 19-22, -4.98u, -12.1% (z -0.82) |
 | medium | CFB | parlays losing even at the bet-at price: alt | 14-23, -3.97u (-10.7%) at the shortest price the page says to take |
-| medium | NBA | odds credits low | 1 left this month |
-| medium | NBA | losing: picks / spread | 84-93, -16.57u, -9.4% (z -1.31) |
-| medium | NBA | losing: picks / total | 83-94, -18.4u, -10.4% (z -1.46) |
+| medium | NBA | losing: picks / spread | 104-111, -17.38u, -8.1% (z -1.25) |
 | medium | NBA | said vs hit: cross_parlays / by_style / spreads (tickets) | said 44.9%, hit 54.5% over 22 (z 0.91) |
 | medium | NBA | diagnosed: pts Unders | plays 9-11 (-15.4%); top cause: Projection bias: results ran 1.72 above the model's middle number on 1496 pts props, while the book's line missed by only +0.16. The model's |
 | medium | NFL | odds credits low | 5 left this month |
-| medium | NFL | said vs hit: tds / Anytime TD / bins / 5 | said 69.7%, hit 78.6% over 28 (z 1.02) |
-| medium | NFL | over the change limit | 4 changes logged in the last 7 days (limit 3): no more this week unless something is broken |
+| medium | NFL | said vs hit: tds / Anytime TD / bins / 5 | said 69.6%, hit 79.3% over 29 (z 1.14) |
 | medium | NFL | diagnosed: pass_yds Overs | plays 3-3 (-5.2%); top cause: Overconfidence: the model gave the bet side 65.9% and it hit 48.9% over 88. Shrink this prop type's chance toward the book's (betrules reali |
 | medium | NFL | diagnosed: pass_yds Unders | plays 3-2 (13.9%); top cause: Overconfidence: the model gave the bet side 60.8% and it hit 42.7% over 75. Shrink this prop type's chance toward the book's (betrules reali |
 | medium | NFL | diagnosed: rec Overs | plays 8-17 (-34.7%); top cause: Overconfidence: the model gave the bet side 52.3% and it hit 32.0% over 25. Shrink this prop type's chance toward the book's (betrules reali |
 | medium | NFL | diagnosed: rec Unders | plays 10-11 (-13.7%); top cause: Role / volume: lines over 2.5 did much worse (30.0% vs 63.6%). High lines are stars the market prices sharply; the model adds little there. |
 | medium | NFL | diagnosed: rec_yds Overs | plays 21-18 (2.0%); top cause: No flaw found, and the plays are at break-even or better. If this type is paused, the gate's shadow record decides when it comes back (40+ g |
 | medium | NFL | diagnosed: rush_yds Overs | plays 2-4 (-37.5%); top cause: Overconfidence: the model gave the bet side 70.9% and it hit 44.6% over 258. Shrink this prop type's chance toward the book's (betrules real |
-| medium | NHL | odds credits low | 3 left this month |
-| medium | NHL | losing: picks / pl | 165-164, -26.24u, -8.0% (z -1.52) |
 | medium | NHL | said vs hit: alt_hr (tickets) | said 66.0%, hit 56.5% over 23 (z -0.96) |
 | medium | NHL | diagnosed: points Overs | plays 5-17 (-32.7%); top cause: No single cause stands out: the losses look like the model having no edge on this prop type rather than one fixable flaw. Keep it paused (sh |
 | medium | NHL | diagnosed: points Unders | plays 106-104 (-4.8%); top cause: Overconfidence: the model gave the bet side 55.7% and it hit 34.2% over 38. Shrink this prop type's chance toward the book's (betrules reali |
-| medium | Soccer | losing: picks / 1x2 | 39-103, -12.61u, -8.9% (z -1.11) |
-| medium | Soccer | losing: picks / total | 67-75, -19.49u, -13.7% (z -1.72) |
-| medium | Soccer | losing: picks_by_league / champ / 1x2 | 17-44, -10.91u, -17.9% (z -1.47) |
-| medium | Soccer | losing: picks_by_league / laliga / ah | 18-22, -4.85u, -12.1% (z -0.81) |
-| info | NFL | winning: live_record / picks / moneyline | 75-39, +12.18u, +10.7% (z 1.2) |
+| medium | Soccer | odds credits low | 32 left this month |
+| medium | Soccer | losing: picks / total | 89-96, -21.53u, -11.6% (z -1.67) |
+| medium | Soccer | losing: picks_by_league / laliga / ah | 22-26, -4.85u, -10.1% (z -0.74) |
+| medium | Soccer | losing: picks_by_league / laliga / total | 26-24, -4.89u, -9.8% (z -0.73) |
+| info | NFL | winning: live_record / picks / moneyline | 84-45, +11.27u, +8.7% (z 1.04) |
+| info | Soccer | winning: picks_by_league / laliga / 1x2 | 15-35, +15.48u, +31.0% (z 2.3) |
 
 ## Drawdowns and baselines
 
@@ -56,24 +55,24 @@ Every bet record in betting order (worst drop from a high point, longest losing 
 | NHL | prop plays | 447 | -17.43 | -3.9% | -36.07u | 6 |
 | NBA | game plays | 8 | -8.0 | -100.0% | -8.0u | 8 |
 | NBA | prop plays | 75 | -0.53 | -0.7% | -10.89u | 6 |
-| CFB | game plays | 37 | -6.71 | -18.1% | -7.14u | 6 |
-| CFB | prop plays | 236 | +11.89 | 5.0% | -15.93u | 6 |
+| CFB | game plays | 41 | -4.98 | -12.1% | -7.14u | 6 |
+| CFB | prop plays | 240 | +13.54 | 5.6% | -15.93u | 6 |
 | Soccer | game plays | 24 | +6.95 | 29.0% | -4.0u | 4 |
 
 | Sport | What | Model | Baseline |
 |---|---|---|---|
-| NFL | moneyline leans | 98 bets, +12.18u (12.4%) | always the favorite: 98 bets, +1.45u (1.5%) |
+| NFL | moneyline leans | 113 bets, +11.27u (10.0%) | always the favorite: 113 bets, +2.24u (2.0%) |
 | NFL | prop plays | 161 bets, -0.03u (-0.0%) | every lean of the same types: 2373 bets, -90.7u (-3.8%) |
-| NHL | moneyline leans | 329 bets, -53.78u (-16.3%) | always the favorite: 329 bets, +3.97u (1.2%) |
+| NHL | moneyline leans | 360 bets, -47.17u (-13.1%) | always the favorite: 360 bets, +8.25u (2.3%) |
 | NHL | moneyline plays | 23 bets, +4.47u (19.4%) | always the favorite: 23 bets, -3.02u (-13.1%) |
 | NHL | prop plays | 447 bets, -17.43u (-3.9%) | every lean of the same types: 6058 bets, -213.15u (-3.5%) |
-| NBA | moneyline leans | 177 bets, -30.28u (-17.1%) | always the favorite: 177 bets, -1.61u (-0.9%) |
+| NBA | moneyline leans | 214 bets, -28.25u (-13.2%) | always the favorite: 214 bets, -10.3u (-4.8%) |
 | NBA | moneyline plays | 3 bets, -3.0u (-100.0%) | always the favorite: 3 bets, +0.38u (12.8%) |
 | NBA | prop plays | 75 bets, -0.53u (-0.7%) | every lean of the same types: 1952 bets, -47.14u (-2.4%) |
-| CFB | moneyline leans | 205 bets, -7.71u (-3.8%) | always the favorite: 205 bets, -22.29u (-10.9%) |
+| CFB | moneyline leans | 238 bets, -20.17u (-8.5%) | always the favorite: 238 bets, -20.63u (-8.7%) |
 | CFB | moneyline plays | 2 bets, -2.0u (-100.0%) | always the favorite: 2 bets, +0.13u (6.7%) |
-| CFB | prop plays | 236 bets, +11.89u (5.0%) | every lean of the same types: 1921 bets, -91.6u (-4.8%) |
-| Soccer | moneyline leans | 138 bets, -12.61u (-9.1%) | always the favorite: 138 bets, -3.52u (-2.5%) |
+| CFB | prop plays | 240 bets, +13.54u (5.6%) | every lean of the same types: 2002 bets, -101.25u (-5.1%) |
+| Soccer | moneyline leans | 180 bets, +9.14u (5.1%) | always the favorite: 180 bets, -11.43u (-6.4%) |
 | Soccer | moneyline plays | 4 bets, -0.4u (-10.0%) | always the favorite: 4 bets, +1.31u (32.8%) |
 
 ### Scheduled runs: how late each slot started (last 7 days)
@@ -82,12 +81,12 @@ First run of the workflow after each cron time (the Clock's dispatch, or a backu
 
 | Workflow | Slots | Median delay | Worst | Missed slots | Backups that ran |
 |---|---|---|---|---|---|
-| cfb.yml | 14 | 0 min | 0 min | 0 | 1 (11-18 22:08) |
+| cfb.yml | 14 | 0 min | 0 min | 0 | 0 |
 | nba.yml | 28 | 0 min | 0 min | 0 | 0 |
-| nhl.yml | 28 | 0 min | 0 min | 0 | 0 |
+| nhl.yml | 28 | 0 min | 2 min | 0 | 0 |
 | review.yml | 1 | 0 min | 0 min | 0 | 0 |
 | soccer.yml | 20 | 0 min | 0 min | 0 | 0 |
-| weekly.yml | 15 | 0 min | 0 min | 0 | 1 (11-18 21:20) |
+| weekly.yml | 15 | 0 min | 0 min | 0 | 0 |
 
 
 ## Prop diagnoses
@@ -1297,19 +1296,21 @@ Plays 9-11 (-3.08u, -15.4%); every Under lean 595-518 (-0.1%). Checks use plays.
 
 
 ## NFL
-Updated 7.5 hours ago, odds from odds_api, credits left 5.
+Updated 11.2 hours ago, odds from odds_api, credits left 5.
 
 | Record | W-L | Hit | Units | Return | z |
 |---|---|---|---|---|---|
 | plays_record / props | 85-76 | 52.8% | -0.03 | -0.0% | -0.0 |
-| live_record / picks / total | 60-55 | 52.2% | -0.45 | -0.4% | -0.04 |
-| live_record / picks / moneyline | 75-39 | 65.8% | 12.18 | 10.7% | 1.2 |
-| live_record / picks / spread | 60-49 | 55.0% | 5.55 | 5.1% | 0.56 |
+| live_record / picks / total | 70-60 | 53.8% | 3.64 | 2.8% | 0.34 |
+| live_record / picks / moneyline | 84-45 | 65.1% | 11.27 | 8.7% | 1.04 |
+| live_record / picks / spread | 66-57 | 53.7% | 3.0 | 2.4% | 0.28 |
 | live_record / picks_by_week / 4 / total | 6-10 | 37.5% | -4.55 | -28.4% | -1.2 |
 | live_record / picks_by_week / 4 / moneyline | 9-7 | 56.2% | None | None% | None |
 | live_record / picks_by_week / 5 / total | 8-7 | 53.3% | 0.27 | 1.8% | 0.07 |
 | live_record / picks_by_week / 9 / total | 5-10 | 33.3% | -5.45 | -36.3% | -1.48 |
 | live_record / picks_by_week / 9 / moneyline | 12-3 | 80.0% | 2.22 | 14.8% | 0.6 |
+| live_record / picks_by_week / 12 / total | 10-5 | 66.7% | 4.09 | 27.3% | 1.11 |
+| live_record / picks_by_week / 12 / moneyline | 9-6 | 60.0% | -0.91 | -6.1% | -0.25 |
 | live_record / picks_by_week / 4 / spread | 5-9 | 35.7% | -4.45 | -31.8% | -1.25 |
 | live_record / picks_by_week / 5 / spread | 8-6 | 57.1% | 1.27 | 9.1% | 0.36 |
 | live_record / picks_by_week / 5 / moneyline | 10-4 | 71.4% | 5.51 | 39.4% | 1.55 |
@@ -1325,6 +1326,7 @@ Updated 7.5 hours ago, odds from odds_api, credits left 5.
 | live_record / picks_by_week / 10 / spread | 8-6 | 57.1% | 1.27 | 9.1% | 0.36 |
 | live_record / picks_by_week / 10 / total | 8-6 | 57.1% | 1.27 | 9.1% | 0.36 |
 | live_record / picks_by_week / 10 / moneyline | 7-7 | 50.0% | -0.82 | -5.9% | -0.23 |
+| live_record / picks_by_week / 12 / spread | 6-8 | 42.9% | -2.55 | -18.2% | -0.72 |
 | alt_plays | 3-10 | 23.1% | -1.12 | -8.6% | -0.33 |
 | live_record / picks_by_week / 11 / spread | 8-5 | 61.5% | 2.27 | 17.5% | 0.66 |
 | live_record / picks_by_week / 11 / total | 8-5 | 61.5% | 2.27 | 17.5% | 0.66 |
@@ -1334,27 +1336,27 @@ Updated 7.5 hours ago, odds from odds_api, credits left 5.
 
 | Said vs hit | n | Said | Hit | Gap | z |
 |---|---|---|---|---|---|
-| tds / Anytime TD | 1716 | 23.6% | 24.7% | +1.1 | 1.07 |
-| tds / Anytime TD / bins / 0 | 266 | 5.8% | 10.5% | +4.7 | 3.28 |
-| tds / Anytime TD / bins / 1 | 542 | 15.0% | 15.5% | +0.5 | 0.33 |
-| tds / Anytime TD / bins / 2 | 580 | 26.6% | 27.2% | +0.6 | 0.33 |
-| tds / Anytime TD / bins / 3 | 226 | 41.1% | 39.8% | -1.3 | -0.4 |
-| tds / Anytime TD / bins / 4 | 74 | 56.8% | 55.4% | -1.4 | -0.24 |
-| tds / Anytime TD / bins / 5 | 28 | 69.7% | 78.6% | +8.9 | 1.02 |
-| tds / 2+ TDs | 1478 | 4.8% | 4.1% | -0.7 | -1.26 |
-| tds / 2+ TDs / bins / 0 | 1286 | 2.8% | 2.4% | -0.4 | -0.87 |
-| tds / 2+ TDs / bins / 1 | 133 | 13.6% | 12.8% | -0.8 | -0.27 |
-| tds / 2+ TDs / bins / 2 | 51 | 26.6% | 21.6% | -5.0 | -0.81 |
+| tds / Anytime TD | 1940 | 23.6% | 24.2% | +0.6 | 0.62 |
+| tds / Anytime TD / bins / 0 | 288 | 5.9% | 10.4% | +4.5 | 3.24 |
+| tds / Anytime TD / bins / 1 | 623 | 15.0% | 14.6% | -0.4 | -0.28 |
+| tds / Anytime TD / bins / 2 | 661 | 26.5% | 27.1% | +0.6 | 0.35 |
+| tds / Anytime TD / bins / 3 | 256 | 41.2% | 39.1% | -2.1 | -0.68 |
+| tds / Anytime TD / bins / 4 | 83 | 56.5% | 56.6% | +0.1 | 0.02 |
+| tds / Anytime TD / bins / 5 | 29 | 69.6% | 79.3% | +9.7 | 1.14 |
+| tds / 2+ TDs | 1702 | 4.7% | 4.1% | -0.6 | -1.17 |
+| tds / 2+ TDs / bins / 0 | 1484 | 2.8% | 2.4% | -0.4 | -0.93 |
+| tds / 2+ TDs / bins / 1 | 154 | 13.6% | 12.3% | -1.3 | -0.47 |
+| tds / 2+ TDs / bins / 2 | 56 | 26.4% | 25.0% | -1.4 | -0.24 |
 | tds / 2+ TDs / bins / 3 | 8 | 40.2% | 25.0% | -15.2 | -0.88 |
-| combos / QB + WR1 overs | 187 | 31.5% | 33.2% | +1.7 | 0.5 |
-| combos / QB over + opponent team total over | 191 | 25.4% | 27.2% | +1.8 | 0.57 |
-| combos / QB over + team covers | 183 | 27.7% | 28.4% | +0.7 | 0.21 |
-| combos / QB over + team total over | 191 | 29.6% | 31.4% | +1.8 | 0.54 |
-| combos / RB1 anytime TD + team wins | 192 | 29.6% | 30.7% | +1.1 | 0.33 |
-| combos / RB1 rush over + team wins | 192 | 26.9% | 24.0% | -2.9 | -0.91 |
-| combos / WR1 over + team total over | 194 | 26.2% | 23.2% | -3.0 | -0.95 |
-| combos / team total over + game over | 198 | 37.3% | 39.9% | +2.6 | 0.76 |
-| combo_total | 1528 | 29.3% | 29.8% | +0.5 | 0.43 |
+| combos / QB + WR1 overs | 215 | 31.5% | 33.5% | +2.0 | 0.63 |
+| combos / QB over + opponent team total over | 220 | 25.3% | 27.7% | +2.4 | 0.82 |
+| combos / QB over + team covers | 210 | 27.7% | 27.6% | -0.1 | -0.03 |
+| combos / QB over + team total over | 220 | 29.6% | 31.4% | +1.8 | 0.58 |
+| combos / RB1 anytime TD + team wins | 221 | 29.3% | 30.3% | +1.0 | 0.33 |
+| combos / RB1 rush over + team wins | 221 | 26.9% | 22.2% | -4.7 | -1.58 |
+| combos / WR1 over + team total over | 223 | 26.2% | 24.2% | -2.0 | -0.68 |
+| combos / team total over + game over | 228 | 37.4% | 39.9% | +2.5 | 0.78 |
+| combo_total | 1758 | 29.3% | 29.6% | +0.3 | 0.28 |
 | alt_parlays (tickets) | 81 | 49.9% | 43.2% | -6.7 | -1.21 |
 | alt_parlays (legs) | 306 | 82.2% | 78.1% | -4.1 | -1.87 |
 | alt_parlays / by_v / 1 (tickets) | 39 | 46.3% | 38.5% | -7.8 | -0.98 |
@@ -1363,18 +1365,18 @@ Updated 7.5 hours ago, odds from odds_api, credits left 5.
 | alt_mix / by_v / 1 (tickets) | 9 | 47.1% | 44.4% | -2.7 | -0.16 |
 | alt_mix / by_v / 2 (tickets) | 10 | 54.6% | 30.0% | -24.6 | -1.56 |
 | alt_ladder (tickets) | 6 | 58.4% | 66.7% | +8.3 | 0.41 |
-| alt_leg_types / QB pass attempts Over | 114 | 77.6% | 58.8% | -18.8 | -4.81 |
-| alt_leg_types / QB completions Over | 152 | 78.2% | 63.8% | -14.4 | -4.3 |
-| alt_leg_types / QB passing yards Over | 112 | 75.3% | 66.1% | -9.2 | -2.26 |
-| alt_leg_types / RB rushing yards Over | 94 | 76.4% | 74.5% | -1.9 | -0.43 |
-| alt_leg_types / TE receiving yards Over | 58 | 75.4% | 72.4% | -3.0 | -0.53 |
-| alt_leg_types / QB pass attempts Under | 96 | 76.6% | 69.8% | -6.8 | -1.57 |
-| alt_leg_types / QB completions Under | 158 | 79.1% | 79.7% | +0.6 | 0.19 |
-| alt_leg_types / RB carries Under | 28 | 80.5% | 78.6% | -1.9 | -0.25 |
-| alt_leg_types / Receptions Under (any position) | 328 | 83.3% | 82.6% | -0.7 | -0.34 |
-| alt_leg_types / WR receiving yards Over | 168 | 75.5% | 73.8% | -1.7 | -0.51 |
-| alt_leg_types / Receptions Over (any position) | 120 | 77.5% | 79.2% | +1.7 | 0.45 |
-| teasers (legs) | 460 | 68.4% | 68.7% | +0.3 | 0.14 |
+| alt_leg_types / QB pass attempts Over | 95 | 76.8% | 58.9% | -17.9 | -4.13 |
+| alt_leg_types / QB completions Over | 125 | 77.9% | 62.4% | -15.5 | -4.18 |
+| alt_leg_types / QB passing yards Over | 102 | 75.1% | 65.7% | -9.4 | -2.2 |
+| alt_leg_types / RB rushing yards Over | 102 | 76.5% | 74.5% | -2.0 | -0.48 |
+| alt_leg_types / TE receiving yards Over | 56 | 75.2% | 73.2% | -2.0 | -0.35 |
+| alt_leg_types / QB pass attempts Under | 106 | 76.9% | 71.7% | -5.2 | -1.27 |
+| alt_leg_types / QB completions Under | 164 | 79.2% | 79.3% | +0.1 | 0.03 |
+| alt_leg_types / RB carries Under | 27 | 80.2% | 77.8% | -2.4 | -0.31 |
+| alt_leg_types / Receptions Under (any position) | 328 | 83.4% | 82.0% | -1.4 | -0.68 |
+| alt_leg_types / WR receiving yards Over | 171 | 75.4% | 74.3% | -1.1 | -0.33 |
+| alt_leg_types / Receptions Over (any position) | 116 | 77.4% | 78.4% | +1.0 | 0.26 |
+| teasers (legs) | 520 | 68.5% | 69.6% | +1.1 | 0.54 |
 | weather / overs (tickets) | 113 | 47.3% | 41.6% | -5.7 | -1.21 |
 | cross_parlays (tickets) | 6 | 45.0% | 33.3% | -11.7 | -0.58 |
 | cross_parlays (legs) | 18 | 76.7% | 72.2% | -4.5 | -0.45 |
@@ -1391,16 +1393,16 @@ Parlay tickets in units (1 unit a ticket). Bet-at = the shortest price the page 
 Gates: NFL prop Overs (yardage) paused; NFL receptions props paused; NFL passing-yard Unders paused; NFL longest completion Unders paused; NFL longest completion Overs paused; NFL spreads paused; NFL totals paused
 
 ## NHL
-Updated 4.5 hours ago, odds from odds_api, credits left 3.
+Updated 8.0 hours ago, odds from odds_api, credits left 492.
 
 Prop plays with a closing price since 2026-11-12: 2 of 2, 2 at the same line (the only ones with a closing value).
 
 | Record | W-L | Hit | Units | Return | z |
 |---|---|---|---|---|---|
 | prop_plays | 225-222 | 50.3% | -17.43 | -3.9% | -0.87 |
-| picks / ml | 140-189 | 42.6% | -53.78 | -16.3% | -3.12 |
-| picks / pl | 165-164 | 50.2% | -26.24 | -8.0% | -1.52 |
-| picks / total | 147-182 | 44.7% | -49.25 | -15.0% | -2.86 |
+| picks / ml | 166-209 | 44.3% | -47.17 | -12.6% | -2.56 |
+| picks / pl | 198-177 | 52.8% | -26.24 | -7.0% | -1.43 |
+| picks / total | 167-208 | 44.5% | -49.25 | -13.1% | -2.68 |
 | by_type / prop / points|Under | 106-104 | 50.5% | -10.14 | -4.8% | -0.73 |
 | by_type / prop / sog|Under | 92-87 | 51.4% | -4.87 | -2.7% | -0.38 |
 | plays | 32-31 | 50.8% | 4.02 | 6.4% | 0.53 |
@@ -1416,20 +1418,20 @@ Prop plays with a closing price since 2026-11-12: 2 of 2, 2 at the same line (th
 
 | Said vs hit | n | Said | Hit | Gap | z |
 |---|---|---|---|---|---|
-| calibration / sog | 11136 | 49.8% | 48.6% | -1.2 | -2.53 |
-| calibration / goals | 11136 | 15.6% | 15.7% | +0.1 | 0.29 |
-| calibration / assists | 11136 | 22.9% | 25.1% | +2.2 | 5.53 |
-| calibration / points | 11136 | 33.3% | 35.9% | +2.6 | 5.82 |
-| calibration / saves | 614 | 50.0% | 33.2% | -16.8 | -8.33 |
+| calibration / sog | 12703 | 49.8% | 48.8% | -1.0 | -2.25 |
+| calibration / goals | 12703 | 15.7% | 15.6% | -0.1 | -0.31 |
+| calibration / assists | 12703 | 23.0% | 25.1% | +2.1 | 5.62 |
+| calibration / points | 12703 | 33.4% | 35.7% | +2.3 | 5.5 |
+| calibration / saves | 703 | 50.0% | 34.3% | -15.7 | -8.33 |
 | alt (tickets) | 216 | 50.1% | 50.9% | +0.8 | 0.24 |
 | alt_mix (tickets) | 205 | 49.4% | 50.7% | +1.3 | 0.37 |
 | alt_ladder (tickets) | 70 | 57.8% | 61.4% | +3.6 | 0.61 |
 | alt_hr (tickets) | 23 | 66.0% | 56.5% | -9.5 | -0.96 |
 | alt_old (tickets) | 48 | 46.2% | 39.6% | -6.6 | -0.92 |
-| cross_parlays (tickets) | 42 | 47.8% | 47.6% | -0.2 | -0.03 |
-| cross_parlays (legs) | 126 | 78.2% | 77.8% | -0.4 | -0.11 |
-| cross_parlays / by_style / spreads (tickets) | 21 | 47.5% | 42.9% | -4.6 | -0.42 |
-| cross_parlays / by_style / mix (tickets) | 21 | 48.2% | 52.4% | +4.2 | 0.39 |
+| cross_parlays (tickets) | 44 | 47.7% | 50.0% | +2.3 | 0.31 |
+| cross_parlays (legs) | 132 | 78.2% | 78.8% | +0.6 | 0.17 |
+| cross_parlays / by_style / spreads (tickets) | 22 | 47.4% | 45.5% | -1.9 | -0.18 |
+| cross_parlays / by_style / mix (tickets) | 22 | 48.0% | 54.5% | +6.5 | 0.61 |
 
 Parlay tickets in units (1 unit a ticket). Bet-at = the shortest price the page says to take, so it is the best case for following the page. Hard Rock's own same-game price isn't in the odds feed.
 
@@ -1440,18 +1442,18 @@ Parlay tickets in units (1 unit a ticket). Bet-at = the shortest price the page 
 | alt_ladder | 43-27 | +9.83u (+14.0%) over 70 | +4.63u (+6.6%) over 70 | n/a |
 | alt_hr | 13-10 | n/a | -3.1u (-13.5%) over 23 | n/a |
 | alt_old | 19-29 | n/a | -6.7u (-14.0%) over 48 | n/a |
-| cross_parlays | 20-22 | +1.42u (+3.4%) over 42 | +0.13u (+0.3%) over 42 | n/a |
+| cross_parlays | 22-22 | +4.01u (+9.1%) over 44 | +2.58u (+5.9%) over 44 | n/a |
 
 Gates: NHL points props (Unders) paused; NHL edge parlays paused; NHL moneyline paused; NHL puck line paused; NHL totals paused; NHL shots on goal Overs active; NHL shots on goal Unders active; NHL goals Overs active; NHL assists Overs active; NHL assists Unders active
 
 ## NBA
-Updated 4.3 hours ago, odds from espn, credits left 1.
+Updated 8.6 hours ago, odds from odds_api, credits left 489.
 
 | Record | W-L | Hit | Units | Return | z |
 |---|---|---|---|---|---|
-| picks / ml | 76-101 | 42.9% | -30.28 | -17.1% | -2.4 |
-| picks / spread | 84-93 | 47.5% | -16.57 | -9.4% | -1.31 |
-| picks / total | 83-94 | 46.9% | -18.4 | -10.4% | -1.46 |
+| picks / ml | 95-120 | 44.2% | -28.25 | -13.1% | -2.03 |
+| picks / spread | 104-111 | 48.4% | -17.38 | -8.1% | -1.25 |
+| picks / total | 98-117 | 45.6% | -28.65 | -13.3% | -2.06 |
 | prop_plays | 39-36 | 52.0% | -0.53 | -0.7% | -0.06 |
 | by_type / prop / pts|Under | 9-11 | 45.0% | -3.08 | -15.4% | -0.72 |
 | by_type / prop / pra|Under | 9-3 | 75.0% | 4.81 | 40.1% | 1.46 |
@@ -1465,11 +1467,11 @@ Updated 4.3 hours ago, odds from espn, credits left 1.
 
 | Said vs hit | n | Said | Hit | Gap | z |
 |---|---|---|---|---|---|
-| calibration / pts | 3797 | 50.0% | 50.9% | +0.9 | 1.11 |
-| calibration / reb | 3797 | 49.8% | 53.9% | +4.1 | 5.05 |
-| calibration / ast | 3797 | 49.2% | 53.6% | +4.4 | 5.42 |
-| calibration / fg3m | 3797 | 42.8% | 46.1% | +3.3 | 4.11 |
-| calibration / pra | 3797 | 50.0% | 53.5% | +3.5 | 4.31 |
+| calibration / pts | 4587 | 50.0% | 50.8% | +0.8 | 1.08 |
+| calibration / reb | 4587 | 49.8% | 54.3% | +4.5 | 6.1 |
+| calibration / ast | 4587 | 49.2% | 53.5% | +4.3 | 5.83 |
+| calibration / fg3m | 4587 | 42.8% | 46.1% | +3.3 | 4.52 |
+| calibration / pra | 4587 | 50.0% | 53.6% | +3.6 | 4.88 |
 | alt (tickets) | 15 | 49.4% | 46.7% | -2.7 | -0.21 |
 | alt_mix (tickets) | 88 | 53.4% | 60.2% | +6.8 | 1.28 |
 | cross_parlays (tickets) | 44 | 44.8% | 47.7% | +2.9 | 0.39 |
@@ -1488,29 +1490,29 @@ Parlay tickets in units (1 unit a ticket). Bet-at = the shortest price the page 
 Gates: NBA edge parlays active; NBA moneyline paused; NBA spreads paused; NBA totals paused; NBA points Overs active; NBA points Unders active; NBA rebounds Overs active; NBA rebounds Unders active; NBA assists Overs active; NBA assists Unders active; NBA threes Overs active; NBA threes Unders active; NBA pts+reb+ast Overs active; NBA pts+reb+ast Unders active
 
 ## CFB
-Updated 6.3 hours ago, odds from odds_api, credits left 73.
+Updated 19.9 hours ago, odds from odds_api, credits left 13.
 
-Prop plays with a closing price since 2026-11-12: 29 of 45, 10 at the same line (the only ones with a closing value).
+Prop plays with a closing price since 2026-11-12: 32 of 49, 12 at the same line (the only ones with a closing value).
 
 | Record | W-L | Hit | Units | Return | z |
 |---|---|---|---|---|---|
-| prop_plays | 132-104 | 55.9% | 11.89 | 5.0% | 0.81 |
+| prop_plays | 135-105 | 56.2% | 13.54 | 5.6% | 0.91 |
 | picks / total | 49-67 | 42.2% | -22.69 | -19.6% | -2.22 |
 | picks / spread | 50-65 | 43.5% | -19.61 | -17.1% | -1.92 |
 | picks / ml | 53-57 | 48.2% | -10.01 | -9.1% | -1.0 |
-| plays | 16-21 | 43.2% | -6.71 | -18.1% | -1.16 |
-| early_totals | 14-17 | 45.2% | -4.61 | -14.9% | -0.87 |
+| plays | 19-22 | 46.3% | -4.98 | -12.1% | -0.82 |
+| early_totals | 17-18 | 48.6% | -2.88 | -8.2% | -0.51 |
 
 | Said vs hit | n | Said | Hit | Gap | z |
 |---|---|---|---|---|---|
-| calibration / pass_yds | 372 | 50.0% | 48.4% | -1.6 | -0.62 |
-| calibration / pass_td | 372 | 49.0% | 46.5% | -2.5 | -0.96 |
-| calibration / td | 1664 | 36.7% | 36.1% | -0.6 | -0.51 |
-| calibration / rush_yds | 575 | 49.4% | 48.0% | -1.4 | -0.67 |
-| calibration / rec | 956 | 49.1% | 55.4% | +6.3 | 3.9 |
-| calibration / rec_yds | 667 | 49.6% | 54.4% | +4.8 | 2.48 |
+| calibration / pass_yds | 429 | 50.0% | 47.8% | -2.2 | -0.91 |
+| calibration / pass_td | 429 | 48.9% | 47.3% | -1.6 | -0.66 |
+| calibration / td | 1911 | 36.5% | 36.7% | +0.2 | 0.18 |
+| calibration / rush_yds | 655 | 49.4% | 48.1% | -1.3 | -0.67 |
+| calibration / rec | 1095 | 49.1% | 55.5% | +6.4 | 4.24 |
+| calibration / rec_yds | 768 | 49.6% | 54.9% | +5.3 | 2.94 |
 | alt (tickets) | 85 | 46.2% | 44.7% | -1.5 | -0.28 |
-| teasers (legs) | 872 | 65.7% | 66.5% | +0.8 | 0.5 |
+| teasers (legs) | 1008 | 65.7% | 66.9% | +1.2 | 0.8 |
 
 Parlay tickets in units (1 unit a ticket). Bet-at = the shortest price the page says to take, so it is the best case for following the page. Hard Rock's own same-game price isn't in the odds feed.
 
@@ -1521,30 +1523,30 @@ Parlay tickets in units (1 unit a ticket). Bet-at = the shortest price the page 
 Gates: CFB spreads paused; CFB totals paused; CFB moneyline paused
 
 ## Soccer
-Updated 1.3 hours ago, odds from odds_api, credits left 205.
+Updated 15.0 hours ago, odds from odds_api, credits left 32.
 
 | Record | W-L | Hit | Units | Return | z |
 |---|---|---|---|---|---|
-| picks / 1x2 | 39-103 | 27.5% | -12.61 | -8.9% | -1.11 |
-| picks / total | 67-75 | 47.2% | -19.49 | -13.7% | -1.72 |
-| picks / btts | 67-75 | 47.2% | None | None% | None |
-| picks / ah | 62-73 | 45.9% | -6.67 | -4.9% | -0.6 |
-| picks / dnb | 76-34 | 69.1% | 0.0 | 0.0% | 0.0 |
-| picks_by_league / champ / 1x2 | 17-44 | 27.9% | -10.91 | -17.9% | -1.47 |
-| picks_by_league / champ / total | 24-37 | 39.3% | -15.59 | -25.6% | -2.1 |
-| picks_by_league / champ / btts | 32-29 | 52.5% | None | None% | None |
-| picks_by_league / champ / ah | 25-32 | 43.9% | 0.88 | 1.5% | 0.12 |
-| picks_by_league / champ / dnb | 33-14 | 70.2% | 0.0 | 0.0% | 0.0 |
-| picks_by_league / laliga / 1x2 | 12-29 | 29.3% | 0.53 | 1.3% | 0.09 |
-| picks_by_league / laliga / total | 22-19 | 53.7% | -2.78 | -6.8% | -0.46 |
-| picks_by_league / laliga / btts | 19-22 | 46.3% | None | None% | None |
-| picks_by_league / epl / 1x2 | 10-30 | 25.0% | -2.23 | -5.6% | -0.37 |
-| picks_by_league / epl / total | 21-19 | 52.5% | -1.12 | -2.8% | -0.19 |
-| picks_by_league / epl / btts | 16-24 | 40.0% | None | None% | None |
-| picks_by_league / laliga / ah | 18-22 | 45.0% | -4.85 | -12.1% | -0.81 |
-| picks_by_league / epl / ah | 19-19 | 50.0% | -2.7 | -7.1% | -0.46 |
-| picks_by_league / laliga / dnb | 24-9 | 72.7% | 0.0 | 0.0% | 0.0 |
-| picks_by_league / epl / dnb | 19-11 | 63.3% | 0.0 | 0.0% | 0.0 |
+| picks / 1x2 | 54-131 | 29.2% | 9.14 | 4.9% | 0.71 |
+| picks / total | 89-96 | 48.1% | -21.53 | -11.6% | -1.67 |
+| picks / btts | 92-93 | 49.7% | None | None% | None |
+| picks / ah | 86-90 | 48.9% | -6.67 | -3.8% | -0.53 |
+| picks / dnb | 95-47 | 66.9% | 0.0 | 0.0% | 0.0 |
+| picks_by_league / champ / 1x2 | 26-59 | 30.6% | -5.02 | -5.9% | -0.57 |
+| picks_by_league / champ / total | 34-51 | 40.0% | -20.39 | -24.0% | -2.33 |
+| picks_by_league / champ / btts | 45-40 | 52.9% | None | None% | None |
+| picks_by_league / champ / ah | 39-41 | 48.8% | 0.88 | 1.1% | 0.1 |
+| picks_by_league / champ / dnb | 45-19 | 70.3% | 0.0 | 0.0% | 0.0 |
+| picks_by_league / epl / 1x2 | 13-37 | 26.0% | -1.33 | -2.7% | -0.2 |
+| picks_by_league / epl / total | 29-21 | 58.0% | 3.75 | 7.5% | 0.56 |
+| picks_by_league / epl / btts | 22-28 | 44.0% | None | None% | None |
+| picks_by_league / laliga / 1x2 | 15-35 | 30.0% | 15.48 | 31.0% | 2.3 |
+| picks_by_league / laliga / total | 26-24 | 52.0% | -4.89 | -9.8% | -0.73 |
+| picks_by_league / laliga / btts | 25-25 | 50.0% | None | None% | None |
+| picks_by_league / epl / ah | 25-23 | 52.1% | -2.7 | -5.6% | -0.41 |
+| picks_by_league / laliga / ah | 22-26 | 45.8% | -4.85 | -10.1% | -0.74 |
+| picks_by_league / laliga / dnb | 28-13 | 68.3% | 0.0 | 0.0% | 0.0 |
+| picks_by_league / epl / dnb | 22-15 | 59.5% | 0.0 | 0.0% | 0.0 |
 | plays | 10-14 | 41.7% | 6.95 | 29.0% | 1.5 |
 | rule | 7-13 | 35.0% | 5.03 | 25.2% | 1.19 |
 | by_type / 1x2 | 6-13 | 31.6% | 4.15 | 21.8% | 1.0 |
@@ -1554,21 +1556,21 @@ Updated 1.3 hours ago, odds from odds_api, credits left 205.
 
 | Said vs hit | n | Said | Hit | Gap | z |
 |---|---|---|---|---|---|
-| calibration / goal | 3334 | 9.9% | 9.3% | -0.6 | -1.16 |
-| calibration / sot1 | 3334 | 26.5% | 25.6% | -0.9 | -1.18 |
-| calibration / sot2 | 3334 | 5.8% | 6.0% | +0.2 | 0.49 |
-| alt_parlays (tickets) | 77 | 47.8% | 49.4% | +1.6 | 0.28 |
-| alt_parlays (legs) | 231 | 74.1% | 74.9% | +0.8 | 0.28 |
-| cross_parlays (tickets) | 16 | 51.6% | 62.5% | +10.9 | 0.87 |
-| cross_parlays (legs) | 48 | 80.3% | 87.5% | +7.2 | 1.25 |
-| cross_parlays / by_style / spreads (tickets) | 7 | 52.2% | 57.1% | +4.9 | 0.26 |
-| cross_parlays / by_style / mix (tickets) | 9 | 51.1% | 66.7% | +15.6 | 0.94 |
+| calibration / goal | 4361 | 9.9% | 9.3% | -0.6 | -1.33 |
+| calibration / sot1 | 4361 | 26.6% | 25.6% | -1.0 | -1.49 |
+| calibration / sot2 | 4361 | 5.9% | 6.1% | +0.2 | 0.56 |
+| alt_parlays (tickets) | 105 | 47.7% | 50.5% | +2.8 | 0.57 |
+| alt_parlays (legs) | 315 | 74.3% | 75.2% | +0.9 | 0.37 |
+| cross_parlays (tickets) | 24 | 51.4% | 50.0% | -1.4 | -0.14 |
+| cross_parlays (legs) | 72 | 80.2% | 83.3% | +3.1 | 0.66 |
+| cross_parlays / by_style / spreads (tickets) | 11 | 51.8% | 45.5% | -6.3 | -0.42 |
+| cross_parlays / by_style / mix (tickets) | 13 | 51.0% | 53.8% | +2.8 | 0.2 |
 
 Parlay tickets in units (1 unit a ticket). Bet-at = the shortest price the page says to take, so it is the best case for following the page. Hard Rock's own same-game price isn't in the odds feed.
 
 | Tickets | W-L | At bet-at price | At fair price | At Hard Rock's price |
 |---|---|---|---|---|
-| alt_parlays | 38-39 | +5.67u (+9.9%) over 57 | +2.54u (+3.3%) over 77 | n/a |
-| cross_parlays | 10-6 | +4.05u (+25.3%) over 16 | +3.43u (+21.5%) over 16 | -2.0u (-100.0%) over 2 |
+| alt_parlays | 53-52 | +11.0u (+12.9%) over 85 | +5.69u (+5.4%) over 105 | n/a |
+| cross_parlays | 12-12 | -0.05u (-0.2%) over 24 | -0.78u (-3.3%) over 24 | -2.0u (-100.0%) over 2 |
 
 Gates: Soccer match result paused; Soccer Asian handicap paused; Soccer totals paused
