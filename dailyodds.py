@@ -162,7 +162,8 @@ def make(C, norm_name, sport, prop_stat, label, key_env, line_keys, gid_type, fa
         cache = _load(cache_path, {})
         today = now.astimezone(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")   # ET day: a 9pm run must not spend tomorrow's budget (Nov 5 2026)
         month = today[:7]
-        if state.get("month") != month:
+        new_month = state.get("month") != month
+        if new_month:
             state.update({"month": month, "remaining": state.get("remaining") if state.get("month") else None})
         if state.get("day") != today:
             state.update({"day": today, "spent_today": 0})
@@ -191,7 +192,20 @@ def make(C, norm_name, sport, prop_stat, label, key_env, line_keys, gid_type, fa
             if near and late is not None and line_games is not None and now.astimezone(ZoneInfo("America/New_York")).hour >= late:
                 want = {str(x) for x in line_games}
                 near = any(str(g["game_id"]) in want for g in soon)
-            due = hours >= C.ODDS_LINES_EVERY_HOURS or not lines or near
+            # Pace (Dec 1 2026): NHL ran out of credits on Nov 24 and NBA on Nov 23 (7-8 days with no props, alt lines or
+            # alt tickets). Behind the month's pace (fewer credits left than ODDS_PACE_SHARE of an even share for the days
+            # left, today included), the periodic line refresh waits for ODDS_PACE_LINES_HOURS (near-start pulls for
+            # closing prices stay) and the per-game floor below is not raised past the day's share.
+            days_in = monthrange(now.year, now.month)[1]
+            rem0 = state.get("remaining")
+            if rem0 is None or new_month or state.get("pace_month") != month:      # last month's count says nothing yet
+                rem0 = getattr(C, "ODDS_MONTH_CREDITS", 500)
+            pace = getattr(C, "ODDS_MONTH_CREDITS", 500) * getattr(C, "ODDS_PACE_SHARE", 0.8) * (days_in - now.day + 1) / days_in
+            behind = (rem0 - C.ODDS_RESERVE) < pace
+            if behind:
+                status["behind_pace"] = {"remaining": rem0, "pace": round(pace)}
+            every = max(C.ODDS_LINES_EVERY_HOURS, getattr(C, "ODDS_PACE_LINES_HOURS", 20)) if behind else C.ODDS_LINES_EVERY_HOURS
+            due = hours >= every or not lines or near
             if due:
                 # one call, up to 10 books = same credits as one book: Hard Rock (where you bet) first, Pinnacle kept as the referee
                 data = cl.get(f"/v4/sports/{SPORT}/odds", markets="h2h,spreads,totals", oddsFormat="american",
@@ -264,7 +278,7 @@ def make(C, norm_name, sport, prop_stat, label, key_env, line_keys, gid_type, fa
             spare = max(0, left() - 6)
             alt_floor = len(need_a) - min(max(debt, 0), int(len(need_a) * getattr(C, "ALT_CUT_SHARE", 0.5) + 0.5))
             floor = min(len(need_p) + alt_floor, spare)
-            if allowance < floor:
+            if allowance < floor and not behind:
                 status["floor"] = {"allowance": allowance, "raised_to": floor}
                 allowance = floor
                 cut = sorted(need_a, key=lambda x: x["start"])[alt_floor:]
@@ -272,6 +286,8 @@ def make(C, norm_name, sport, prop_stat, label, key_env, line_keys, gid_type, fa
                     debt -= len(cut)
                     skipped |= {g["game_id"] for g in cut}
                     status["alt_skipped"] = len(cut)
+            elif behind and allowance < floor:
+                status["floor_off"] = {"allowance": allowance, "floor": floor}   # behind pace: the day's share only
             elif debt:                                         # room to spare: pay the debt out of what the extra alt markets would get
                 pay = max(0, min(debt, allowance - len(need_p) - len(need_a)))
                 allowance -= pay
@@ -331,6 +347,8 @@ def make(C, norm_name, sport, prop_stat, label, key_env, line_keys, gid_type, fa
             log.warning(f"{label} odds: {e}")
             status["note"] = str(e)
         state["remaining"] = cl.remaining if cl.remaining is not None else state.get("remaining")
+        if cl.remaining is not None:
+            state["pace_month"] = month                       # the saved count is from this month's key
         status.update({"spent": cl.spent, "remaining": state.get("remaining")})
         Path(state_path).write_text(json.dumps(state))
         Path(cache_path).write_text(json.dumps(cache))

@@ -26,6 +26,12 @@ ODDS_BOOKS = ["hardrockbet", "draftkings", "fanduel", "betmgm", "williamhill_us"
 SHARP_BOOKS = ["pinnacle"]
 PROP_BOOKS = ["hardrockbet", "draftkings"]
 ODDS_RESERVE = 20
+# Dec 1 2026 (weekly review): pace guard (dailyodds.run). The key ran dry on Nov 23 with a week of games left. Behind
+# pace (credits left minus the reserve below ODDS_PACE_SHARE of an even share of the month for the days left), line
+# refreshes wait ODDS_PACE_LINES_HOURS (near-start pulls stay) and the per-game floor is not raised past the day's share.
+ODDS_MONTH_CREDITS = 500
+ODDS_PACE_SHARE = 0.8
+ODDS_PACE_LINES_HOURS = 20
 ODDS_LINES_EVERY_HOURS = 6
 ODDS_PREKO_HOURS = 1.5
 # Closing prices for prop plays (Nov 11 2026). A game with a locked prop play gets one more pull of that play's market

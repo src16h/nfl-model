@@ -92,6 +92,12 @@ ALT_CUT_SHARE = 0.5
 CLOSE_DEBT_MAX = 6
 ODDS_REGION = "us"
 ODDS_RESERVE = 15                # never spend the last credits of the month
+# Dec 1 2026 (weekly review): pace guard (dailyodds.run). The key ran dry on Nov 24 with a week of games left. Behind
+# pace (credits left minus the reserve below ODDS_PACE_SHARE of an even share of the month for the days left), line
+# refreshes wait ODDS_PACE_LINES_HOURS (near-start pulls stay) and the per-game floor is not raised past the day's share.
+ODDS_MONTH_CREDITS = 500
+ODDS_PACE_SHARE = 0.8
+ODDS_PACE_LINES_HOURS = 20
 # Oct 21 2026: player points pulls dropped (111-121 and -17 units on 232 plays, Overs 5-17). Their credits now pay for
 # Hard Rock's team totals and alt lines below. Points still show the model's fair line with a price check.
 ODDS_PROP_MARKETS = ["player_shots_on_goal"]   # in priority order

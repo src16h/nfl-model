@@ -308,3 +308,61 @@ def test_nfl_prop_clv_needs_a_later_price():
     got = T.prop_clv({**row, "pulled": "2026-11-15T16:45:00+00:00"}, fl)
     pu, po = 125 / 225, 105 / 205
     assert got == pytest.approx(round(100 * (pu / (pu + po) * (1 + 100 / 115) - 1), 2))
+
+
+# ---------------------------------------------------------------------------------------------------
+# 3. NHL / NBA pace guard (Dec 1 2026)
+# ---------------------------------------------------------------------------------------------------
+def _behind(sp, remaining, lines_hours_ago=None, now=AFTERNOON):
+    st = json.loads(sp.read_text())
+    st.update({"remaining": remaining, "pace_month": now.strftime("%Y-%m")})
+    if lines_hours_ago is not None:
+        st["lines_at"] = (now - timedelta(hours=lines_hours_ago)).isoformat()
+    sp.write_text(json.dumps(st))
+
+
+@pytest.mark.parametrize("mod", ["nhlmodel", "nbamodel"])
+def test_behind_pace_no_floor(mod, tmp_path, monkeypatch):
+    # Nov 12, 19 days left: pace is 0.8 * 500 * 19/30 = 253; 120 left is far behind
+    O, C, games, sp, cp = _setup(mod, tmp_path, monkeypatch, 6, AFTERNOON, 2.0, 120, spent_today=40, cached_at=None)
+    _behind(sp, 120)
+    _, status = O.run(games, sp, cp, AFTERNOON)
+    assert FakeClient.calls == [] and "floor" not in status and status["floor_off"]["floor"] == 12
+    assert status["behind_pace"]["pace"] == 253
+
+
+@pytest.mark.parametrize("mod", ["nhlmodel", "nbamodel"])
+def test_on_pace_keeps_the_floor(mod, tmp_path, monkeypatch):
+    O, C, games, sp, cp = _setup(mod, tmp_path, monkeypatch, 6, AFTERNOON, 2.0, 300, spent_today=40, cached_at=None)
+    _behind(sp, 300)
+    _, status = O.run(games, sp, cp, AFTERNOON)
+    assert status["floor"]["raised_to"] == 12 and "behind_pace" not in status
+
+
+@pytest.mark.parametrize("mod", ["nhlmodel", "nbamodel"])
+def test_behind_pace_line_refresh_waits(mod, tmp_path, monkeypatch):
+    # lines 8 hours old, games 5 hours away (not near the start): a normal refresh on pace, none behind pace
+    O, C, games, sp, cp = _setup(mod, tmp_path, monkeypatch, 2, AFTERNOON, 5.0, 120, spent_today=40, cached_at=AFTERNOON)
+    _behind(sp, 120, lines_hours_ago=8)
+    O.run(games, sp, cp, AFTERNOON)
+    assert not [c for c in FakeClient.calls if "h2h" in c[1]]
+    O, C, games, sp, cp = _setup(mod, tmp_path, monkeypatch, 2, AFTERNOON, 5.0, 300, spent_today=40, cached_at=AFTERNOON)
+    _behind(sp, 300, lines_hours_ago=8)
+
+    class Lines(FakeClient):
+        def get(self, path, **params):
+            out = FakeClient.get(self, path, **params)
+            return [] if "/events/" not in path else out
+    monkeypatch.setattr(O.API, "Client", Lines)
+    O.run(games, sp, cp, AFTERNOON)
+    assert [c for c in FakeClient.calls if "h2h" in c[1]]
+
+
+@pytest.mark.parametrize("mod", ["nhlmodel", "nbamodel"])
+def test_new_month_is_not_behind(mod, tmp_path, monkeypatch):
+    # Dec 1 with November's last count (1 credit) still saved: not behind pace
+    now = datetime(2026, 12, 1, 22, 12, tzinfo=UTC)
+    O, C, games, sp, cp = _setup(mod, tmp_path, monkeypatch, 6, now, 2.0, 500, spent_today=0, cached_at=None)
+    st = json.loads(sp.read_text()); st.update({"month": "2026-11", "remaining": 1, "pace_month": "2026-11"}); sp.write_text(json.dumps(st))
+    _, status = O.run(games, sp, cp, now)
+    assert "behind_pace" not in status
