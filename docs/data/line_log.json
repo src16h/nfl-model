@@ -13185,10 +13185,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-01T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": -2.5,
+     "total": 43.0,
+     "m": -2.9,
+     "t": 43.7,
+     "edge_s": -0.4,
+     "edge_t": 0.7,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   },
   "2026_13_DET_ATL": {
    "game_id": "2026_13_DET_ATL",
@@ -13213,7 +13226,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   },
   "2026_13_JAX_CHI": {
    "game_id": "2026_13_JAX_CHI",
@@ -13235,10 +13248,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-01T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": 3.5,
+     "total": 47.0,
+     "m": 3.6,
+     "t": 47.6,
+     "edge_s": 0.1,
+     "edge_t": 0.6,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   },
   "2026_13_CIN_CLE": {
    "game_id": "2026_13_CIN_CLE",
@@ -13260,10 +13286,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-01T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": -7.5,
+     "total": 43.0,
+     "m": -7.8,
+     "t": 43.6,
+     "edge_s": -0.3,
+     "edge_t": 0.6,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   },
   "2026_13_GB_NO": {
    "game_id": "2026_13_GB_NO",
@@ -13285,10 +13324,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-01T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": -7.0,
+     "total": 44.0,
+     "m": -7.3,
+     "t": 46.0,
+     "edge_s": -0.3,
+     "edge_t": 2.0,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   },
   "2026_13_SF_NYG": {
    "game_id": "2026_13_SF_NYG",
@@ -13310,10 +13362,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-01T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": -5.5,
+     "total": 46.0,
+     "m": -5.9,
+     "t": 47.2,
+     "edge_s": -0.4,
+     "edge_t": 1.2,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   },
   "2026_13_LAC_TB": {
    "game_id": "2026_13_LAC_TB",
@@ -13335,10 +13400,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-01T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": 7.0,
+     "total": 40.5,
+     "m": 7.2,
+     "t": 41.3,
+     "edge_s": 0.2,
+     "edge_t": 0.8,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   },
   "2026_13_WAS_TEN": {
    "game_id": "2026_13_WAS_TEN",
@@ -13360,10 +13438,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-01T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": -5.5,
+     "total": 48.5,
+     "m": -5.9,
+     "t": 48.9,
+     "edge_s": -0.4,
+     "edge_t": 0.4,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   },
   "2026_13_PHI_ARI": {
    "game_id": "2026_13_PHI_ARI",
@@ -13385,10 +13476,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-01T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": -4.5,
+     "total": 38.0,
+     "m": -5.2,
+     "t": 39.1,
+     "edge_s": -0.7,
+     "edge_t": 1.1,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   },
   "2026_13_MIA_DEN": {
    "game_id": "2026_13_MIA_DEN",
@@ -13410,10 +13514,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-01T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": 15.0,
+     "total": 36.0,
+     "m": 15.2,
+     "t": 36.9,
+     "edge_s": 0.2,
+     "edge_t": 0.9,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   },
   "2026_13_CAR_MIN": {
    "game_id": "2026_13_CAR_MIN",
@@ -13438,7 +13555,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   },
   "2026_13_BUF_NE": {
    "game_id": "2026_13_BUF_NE",
@@ -13460,10 +13577,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-01T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": -9.5,
+     "total": 43.0,
+     "m": -10.0,
+     "t": 43.8,
+     "edge_s": -0.5,
+     "edge_t": 0.8,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   },
   "2026_13_HOU_PIT": {
    "game_id": "2026_13_HOU_PIT",
@@ -13488,7 +13618,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   },
   "2026_13_DAL_SEA": {
    "game_id": "2026_13_DAL_SEA",
@@ -13510,10 +13640,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-01T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": 7.0,
+     "total": 52.0,
+     "m": 7.0,
+     "t": 52.1,
+     "edge_s": 0.0,
+     "edge_t": 0.1,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-01T11:53+00:00"
+   "last_seen": "2026-12-01T13:07+00:00"
   }
  }
 }
