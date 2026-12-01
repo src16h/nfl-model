@@ -221,7 +221,7 @@ def prop_bias(log_path, with_real=False):
         rows.append((p["stat"], p["book_over"] / 100, res["outcome"] == "Over"))
     bias = BR.bias_table(rows)
     if not with_real:
-        return bias
+        return _bias_off(bias)
     real = []
     for p in log_.values():
         res = p.get("result") or {}
@@ -234,7 +234,15 @@ def prop_bias(log_path, with_real=False):
             f = b + C.PROP_MODEL_WEIGHT * (p["model_over"] / 100 - b)
             f = BR.inv_logit(BR.logit(f) + bias.get(p["stat"], {}).get("shift", 0.0))
         real.append((p["stat"], f, b, res["outcome"] == "Over"))
-    return bias, BR.realization_table(real)
+    return _bias_off(bias), BR.realization_table(real)
+
+
+def _bias_off(bias):
+    """Stats whose learned shift is switched off (config.PROP_BIAS_OFF); the table still shows what it would be."""
+    for st in getattr(C, "PROP_BIAS_OFF", ()):
+        if st in bias:
+            bias[st] = dict(bias[st], learned=bias[st].get("shift"), shift=0.0, off=True)
+    return bias
 
 
 def _td_curve(p1):

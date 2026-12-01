@@ -207,6 +207,12 @@ PROP_EXTRA_OK = set()
 TD_NO_NEEDS_PRICE = True
 
 # Game plays use the market-anchored engine. Set to None to switch one off.
+# Dec 1 2026 (weekly review): the learned rushing-yards shift toward Unders (betrules.bias_table, -0.19 on the log-odds
+# scale, about 4.5 points) is switched off. Its Nov 11 exit condition (two weeks against it out of sample) was met:
+# tools/prop_bias_check.py, shift fitted on earlier weeks only, log loss worse with it in weeks 9, 10 and 11 (every
+# Under 38-35, 36-35, 21-28 at the posted price, 95-98 together) although the whole season still favours it
+# (0.6922 -> 0.6881 over 500, built in weeks 5-8). Off makes rushing Unders need a real model gap to play.
+PROP_BIAS_OFF = ("rush_yds",)
 PROP_MODEL_WEIGHT = 0.4      # NFL props: model's share vs the book (Oct 18 2026: book more accurate; 0.4 took past plays from -1.7% to +5.7%)
 # Prop plays (Oct 20 2026): the book was a better forecaster than the model on props, so a play also needs the
 # market's consensus (other US books' no-vig price at the same line) to rate your book's price as fair or better,
@@ -319,6 +325,17 @@ ALT_LEG_RANGE = (0.70, 0.92)       # single-leg chance window ("alt down" lines)
 # QB passing gap -11.4 -> -6.8 points, RB rushing -14.9 -> -9.2. 0.75 tested better still (0.562); halfway is the step.
 ALT_BOOK_ANCHOR = 0.5
 ALT_ANCHOR_STATS = ("pass_yds", "rush_yds", "rec_yds")
+# Dec 1 2026 (weekly review): passing and rushing yards 0.75 of the way. Walk-forward weeks 6-11 on every alt-down step
+# (leg calibration refit on earlier weeks only, tools/alt_anchor_check.py): QB log loss 0.6501 -> 0.6400 (better in 6
+# of 6 weeks; eligible lines said 76.4 hit 68.5 -> said 75.8 hit 72.8), RB 0.6620 -> 0.6446 (5 of 6; 77.8 / 69.2 ->
+# 76.9 / 71.9). Receiving yards stay at 0.5 (0.75: 0.6305 -> 0.6325 WR, no gain). 1.0 hurt RB (0.6800).
+ALT_BOOK_ANCHOR_BY_STAT = {"pass_yds": 0.75, "rush_yds": 0.75}
+# Leg types held off until fresh weeks clear the gate's bar on their own (altcal.allowed): {group: last week before the
+# fix}. QB passing yards Over re-graded at 0.75 sits 2.8 points under the model (143 lines, weeks 8-11) and would pass
+# at once on the past the anchor was fitted to; it has to show it on weeks 14+ first.
+ALT_TYPE_HOLD = {"QB_pass_yds": 13}
+ALT_HOLD_WEEKS = 3
+ALT_HOLD_MIN_N = 40
 ALT_CAL_K = 60                     # leg calibration counts half after this many graded player-games per leg type
 ALT_MAX_YARD_LEGS = 3              # at most 3 yardage legs (pass/rush/rec yds); catches fill the rest
 ALT_MAX_RUSH_LEGS = 1              # at most 1 RB rushing leg while the leg calibration is still learning
