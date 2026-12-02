@@ -1,15 +1,15 @@
 {
  "games": {},
  "lines": {
-  "fetched_at": "2026-12-01T11:53+00:00",
+  "fetched_at": "2026-12-02T13:07+00:00",
   "data": {
    "2026_13_KC_LA": {
     "spread_line": -2.5,
-    "total_line": 43.0,
+    "total_line": 42.5,
     "ml_home": null,
     "ml_away": null,
-    "spread_home_odds": -105.0,
-    "spread_away_odds": -115.0,
+    "spread_home_odds": -110.0,
+    "spread_away_odds": -110.0,
     "over_odds": -115.0,
     "under_odds": -105.0,
     "standin": {},
@@ -18,17 +18,17 @@
      "spread_line": -2.5,
      "spread_home_odds": -105.0,
      "spread_away_odds": -107.0,
-     "total_line": 43.5,
-     "over_odds": -108.0,
-     "under_odds": -106.0
+     "total_line": 42.5,
+     "over_odds": -115.0,
+     "under_odds": 101.0
     },
     "hr_book": "Hard Rock Bet",
     "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
+    "updated": "2026-12-02T13:06:18Z"
    },
    "2026_13_DET_ATL": {
     "spread_line": -5.5,
-    "total_line": 52.5,
+    "total_line": 55.0,
     "ml_home": null,
     "ml_away": null,
     "spread_home_odds": -110.0,
@@ -39,169 +39,153 @@
     "book": "hardrockbet",
     "sharp": {
      "spread_line": -5.5,
-     "spread_home_odds": -105.0,
-     "spread_away_odds": -107.0,
-     "total_line": 52.5,
-     "over_odds": 100.0,
-     "under_odds": -115.0
+     "spread_home_odds": -108.0,
+     "spread_away_odds": -104.0,
+     "total_line": 54.0,
+     "over_odds": -118.0,
+     "under_odds": 103.0
     },
     "hr_book": "Hard Rock Bet",
     "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
+    "updated": "2026-12-02T13:06:18Z"
    },
    "2026_13_JAX_CHI": {
     "spread_line": 3.5,
-    "total_line": 47.0,
+    "total_line": 46.5,
     "ml_home": null,
     "ml_away": null,
-    "spread_home_odds": -110.0,
-    "spread_away_odds": -110.0,
+    "spread_home_odds": -105.0,
+    "spread_away_odds": -115.0,
+    "over_odds": -110.0,
+    "under_odds": -110.0,
+    "standin": {},
+    "book": "hardrockbet",
+    "sharp": {
+     "spread_line": 4.0,
+     "spread_home_odds": 111.0,
+     "spread_away_odds": -125.0,
+     "total_line": 46.0,
+     "over_odds": -106.0,
+     "under_odds": -108.0
+    },
+    "hr_book": "Hard Rock Bet",
+    "book_title": "Hard Rock Bet",
+    "updated": "2026-12-02T13:06:18Z"
+   },
+   "2026_13_CIN_CLE": {
+    "spread_line": -7.0,
+    "total_line": 42.5,
+    "ml_home": null,
+    "ml_away": null,
+    "spread_home_odds": -115.0,
+    "spread_away_odds": -105.0,
     "over_odds": -115.0,
     "under_odds": -105.0,
     "standin": {},
     "book": "hardrockbet",
     "sharp": {
-     "spread_line": 4.0,
-     "spread_home_odds": 106.0,
-     "spread_away_odds": -119.0,
-     "total_line": 47.0,
-     "over_odds": -107.0,
-     "under_odds": -107.0
+     "spread_line": -7.5,
+     "spread_home_odds": -132.0,
+     "spread_away_odds": 117.0,
+     "total_line": 43.0,
+     "over_odds": -102.0,
+     "under_odds": -112.0
     },
     "hr_book": "Hard Rock Bet",
     "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
+    "updated": "2026-12-02T13:06:18Z"
    },
-   "2026_13_CIN_CLE": {
-    "spread_line": -7.5,
+   "2026_13_GB_NO": {
+    "spread_line": -7.0,
     "total_line": 43.0,
     "ml_home": null,
     "ml_away": null,
     "spread_home_odds": -115.0,
     "spread_away_odds": -105.0,
-    "over_odds": -110.0,
-    "under_odds": -110.0,
-    "standin": {},
-    "book": "hardrockbet",
-    "sharp": {
-     "spread_line": -7.5,
-     "spread_home_odds": -117.0,
-     "spread_away_odds": 104.0,
-     "total_line": 43.0,
-     "over_odds": -109.0,
-     "under_odds": -105.0
-    },
-    "hr_book": "Hard Rock Bet",
-    "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
-   },
-   "2026_13_MIA_DEN": {
-    "spread_line": 15.0,
-    "total_line": 36.0,
-    "ml_home": null,
-    "ml_away": null,
-    "spread_home_odds": -110.0,
-    "spread_away_odds": -110.0,
-    "over_odds": -110.0,
-    "under_odds": -110.0,
-    "standin": {},
-    "book": "hardrockbet",
-    "sharp": {
-     "spread_line": 15.0,
-     "spread_home_odds": 102.0,
-     "spread_away_odds": -114.0,
-     "total_line": 36.5,
-     "over_odds": 103.0,
-     "under_odds": -118.0
-    },
-    "hr_book": "Hard Rock Bet",
-    "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
-   },
-   "2026_13_GB_NO": {
-    "spread_line": -7.0,
-    "total_line": 44.0,
-    "ml_home": null,
-    "ml_away": null,
-    "spread_home_odds": -110.0,
-    "spread_away_odds": -110.0,
     "over_odds": -115.0,
     "under_odds": -105.0,
     "standin": {},
     "book": "hardrockbet",
     "sharp": {
-     "spread_line": -7.0,
-     "spread_home_odds": -106.0,
-     "spread_away_odds": -106.0,
-     "total_line": 44.0,
-     "over_odds": -109.0,
-     "under_odds": -105.0
+     "spread_line": -7.5,
+     "spread_home_odds": -133.0,
+     "spread_away_odds": 118.0,
+     "total_line": 43.0,
+     "over_odds": -114.0,
+     "under_odds": -101.0
     },
     "hr_book": "Hard Rock Bet",
     "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
+    "updated": "2026-12-02T13:06:18Z"
    },
    "2026_13_LAC_TB": {
     "spread_line": 7.0,
     "total_line": 40.5,
     "ml_home": null,
     "ml_away": null,
-    "spread_home_odds": -105.0,
-    "spread_away_odds": -115.0,
+    "spread_home_odds": -110.0,
+    "spread_away_odds": -110.0,
     "over_odds": -110.0,
     "under_odds": -110.0,
     "standin": {},
     "book": "hardrockbet",
-    "sharp": null,
+    "sharp": {
+     "spread_line": 7.5,
+     "spread_home_odds": 107.0,
+     "spread_away_odds": -121.0,
+     "total_line": 40.5,
+     "over_odds": -107.0,
+     "under_odds": -107.0
+    },
     "hr_book": "Hard Rock Bet",
     "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
+    "updated": "2026-12-02T13:06:18Z"
    },
    "2026_13_SF_NYG": {
-    "spread_line": -5.5,
+    "spread_line": -6.0,
     "total_line": 46.0,
     "ml_home": null,
     "ml_away": null,
-    "spread_home_odds": -105.0,
-    "spread_away_odds": -115.0,
+    "spread_home_odds": -110.0,
+    "spread_away_odds": -110.0,
     "over_odds": -110.0,
     "under_odds": -110.0,
     "standin": {},
     "book": "hardrockbet",
     "sharp": {
      "spread_line": -6.0,
-     "spread_home_odds": -108.0,
-     "spread_away_odds": -104.0,
+     "spread_home_odds": -102.0,
+     "spread_away_odds": -110.0,
      "total_line": 46.0,
      "over_odds": -107.0,
      "under_odds": -107.0
     },
     "hr_book": "Hard Rock Bet",
     "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
+    "updated": "2026-12-02T13:06:18Z"
    },
    "2026_13_WAS_TEN": {
-    "spread_line": -5.5,
-    "total_line": 48.5,
+    "spread_line": -4.5,
+    "total_line": 45.5,
     "ml_home": null,
     "ml_away": null,
-    "spread_home_odds": -105.0,
-    "spread_away_odds": -115.0,
+    "spread_home_odds": -110.0,
+    "spread_away_odds": -110.0,
     "over_odds": -110.0,
     "under_odds": -110.0,
     "standin": {},
     "book": "hardrockbet",
     "sharp": {
      "spread_line": -5.5,
-     "spread_home_odds": -110.0,
-     "spread_away_odds": -103.0,
-     "total_line": 48.5,
+     "spread_home_odds": -121.0,
+     "spread_away_odds": 107.0,
+     "total_line": 45.5,
      "over_odds": -101.0,
-     "under_odds": -114.0
+     "under_odds": -113.0
     },
     "hr_book": "Hard Rock Bet",
     "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
+    "updated": "2026-12-02T13:06:18Z"
    },
    "2026_13_PHI_ARI": {
     "spread_line": -4.5,
@@ -219,15 +203,38 @@
      "spread_home_odds": -106.0,
      "spread_away_odds": -106.0,
      "total_line": 38.0,
-     "over_odds": -107.0,
-     "under_odds": -107.0
+     "over_odds": -109.0,
+     "under_odds": -105.0
     },
     "hr_book": "Hard Rock Bet",
     "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
+    "updated": "2026-12-02T13:06:18Z"
+   },
+   "2026_13_MIA_DEN": {
+    "spread_line": 16.5,
+    "total_line": 36.0,
+    "ml_home": null,
+    "ml_away": null,
+    "spread_home_odds": -115.0,
+    "spread_away_odds": -105.0,
+    "over_odds": -110.0,
+    "under_odds": -110.0,
+    "standin": {},
+    "book": "hardrockbet",
+    "sharp": {
+     "spread_line": 15.0,
+     "spread_home_odds": -124.0,
+     "spread_away_odds": 111.0,
+     "total_line": 36.5,
+     "over_odds": -102.0,
+     "under_odds": -113.0
+    },
+    "hr_book": "Hard Rock Bet",
+    "book_title": "Hard Rock Bet",
+    "updated": "2026-12-02T13:06:18Z"
    },
    "2026_13_BUF_NE": {
-    "spread_line": -9.5,
+    "spread_line": -9.0,
     "total_line": 43.0,
     "ml_home": null,
     "ml_away": null,
@@ -239,19 +246,19 @@
     "book": "hardrockbet",
     "sharp": {
      "spread_line": -10.5,
-     "spread_home_odds": -127.0,
-     "spread_away_odds": 113.0,
+     "spread_home_odds": -128.0,
+     "spread_away_odds": 114.0,
      "total_line": 43.5,
-     "over_odds": 101.0,
+     "over_odds": 100.0,
      "under_odds": -115.0
     },
     "hr_book": "Hard Rock Bet",
     "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
+    "updated": "2026-12-02T13:06:18Z"
    },
    "2026_13_CAR_MIN": {
     "spread_line": 6.5,
-    "total_line": 43.0,
+    "total_line": 44.0,
     "ml_home": null,
     "ml_away": null,
     "spread_home_odds": -110.0,
@@ -260,37 +267,21 @@
     "under_odds": -110.0,
     "standin": {},
     "book": "hardrockbet",
-    "sharp": null,
-    "hr_book": "Hard Rock Bet",
-    "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
-   },
-   "2026_13_HOU_PIT": {
-    "spread_line": -3.0,
-    "total_line": 40.5,
-    "ml_home": null,
-    "ml_away": null,
-    "spread_home_odds": -115.0,
-    "spread_away_odds": -105.0,
-    "over_odds": -110.0,
-    "under_odds": -110.0,
-    "standin": {},
-    "book": "hardrockbet",
     "sharp": {
-     "spread_line": -3.0,
-     "spread_home_odds": -116.0,
-     "spread_away_odds": 103.0,
-     "total_line": 41.0,
-     "over_odds": 102.0,
-     "under_odds": -117.0
+     "spread_line": 6.5,
+     "spread_home_odds": -102.0,
+     "spread_away_odds": -110.0,
+     "total_line": 43.5,
+     "over_odds": -112.0,
+     "under_odds": -102.0
     },
     "hr_book": "Hard Rock Bet",
     "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
+    "updated": "2026-12-02T13:06:18Z"
    },
-   "2026_13_DAL_SEA": {
-    "spread_line": 7.0,
-    "total_line": 52.0,
+   "2026_13_HOU_PIT": {
+    "spread_line": -2.0,
+    "total_line": 39.5,
     "ml_home": null,
     "ml_away": null,
     "spread_home_odds": -105.0,
@@ -300,16 +291,39 @@
     "standin": {},
     "book": "hardrockbet",
     "sharp": {
-     "spread_line": 6.5,
+     "spread_line": -2.5,
      "spread_home_odds": -110.0,
-     "spread_away_odds": -102.0,
-     "total_line": 51.5,
-     "over_odds": -107.0,
-     "under_odds": -107.0
+     "spread_away_odds": -103.0,
+     "total_line": 39.0,
+     "over_odds": -105.0,
+     "under_odds": -109.0
     },
     "hr_book": "Hard Rock Bet",
     "book_title": "Hard Rock Bet",
-    "updated": "2026-12-01T11:52:41Z"
+    "updated": "2026-12-02T13:06:18Z"
+   },
+   "2026_13_DAL_SEA": {
+    "spread_line": 6.5,
+    "total_line": 52.0,
+    "ml_home": null,
+    "ml_away": null,
+    "spread_home_odds": -115.0,
+    "spread_away_odds": -105.0,
+    "over_odds": -110.0,
+    "under_odds": -110.0,
+    "standin": {},
+    "book": "hardrockbet",
+    "sharp": {
+     "spread_line": 6.5,
+     "spread_home_odds": -110.0,
+     "spread_away_odds": -103.0,
+     "total_line": 51.5,
+     "over_odds": -111.0,
+     "under_odds": -103.0
+    },
+    "hr_book": "Hard Rock Bet",
+    "book_title": "Hard Rock Bet",
+    "updated": "2026-12-02T13:06:18Z"
    }
   }
  },
