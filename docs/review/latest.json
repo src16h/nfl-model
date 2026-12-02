@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T11:43+00:00",
+ "generated_at": "2026-12-02T08:00+00:00",
  "sports": {
   "NFL": {
-   "age_h": 12.6,
-   "credits_left": 5,
+   "age_h": 8.9,
+   "credits_left": 498,
    "odds_source": "odds_api",
    "records": [
     {
@@ -49,32 +49,32 @@
     {
      "what": "live_record / picks / spread",
      "w": 66,
-     "l": 57,
-     "n": 123,
-     "pct": 53.7,
-     "units": 3.0,
-     "roi": 2.4,
-     "z": 0.28
+     "l": 58,
+     "n": 124,
+     "pct": 53.2,
+     "units": 2.0,
+     "roi": 1.6,
+     "z": 0.19
     },
     {
      "what": "live_record / picks / total",
      "w": 70,
-     "l": 60,
-     "n": 130,
-     "pct": 53.8,
-     "units": 3.64,
-     "roi": 2.8,
-     "z": 0.34
+     "l": 61,
+     "n": 131,
+     "pct": 53.4,
+     "units": 2.64,
+     "roi": 2.0,
+     "z": 0.24
     },
     {
      "what": "live_record / picks / moneyline",
      "w": 84,
-     "l": 45,
-     "n": 129,
-     "pct": 65.1,
-     "units": 11.27,
-     "roi": 8.7,
-     "z": 1.04
+     "l": 46,
+     "n": 130,
+     "pct": 64.6,
+     "units": 10.27,
+     "roi": 7.9,
+     "z": 0.95
     },
     {
      "what": "live_record / picks_by_week / 4 / spread",
@@ -319,54 +319,54 @@
     {
      "what": "live_record / picks_by_week / 12 / spread",
      "w": 6,
-     "l": 8,
-     "n": 14,
-     "pct": 42.9,
-     "units": -2.55,
-     "roi": -18.2,
-     "z": -0.72
+     "l": 9,
+     "n": 15,
+     "pct": 40.0,
+     "units": -3.55,
+     "roi": -23.7,
+     "z": -0.96
     },
     {
      "what": "live_record / picks_by_week / 12 / total",
      "w": 10,
-     "l": 5,
-     "n": 15,
-     "pct": 66.7,
-     "units": 4.09,
-     "roi": 27.3,
-     "z": 1.11
+     "l": 6,
+     "n": 16,
+     "pct": 62.5,
+     "units": 3.09,
+     "roi": 19.3,
+     "z": 0.81
     },
     {
      "what": "live_record / picks_by_week / 12 / moneyline",
      "w": 9,
-     "l": 6,
-     "n": 15,
-     "pct": 60.0,
-     "units": -0.91,
-     "roi": -6.1,
-     "z": -0.25
+     "l": 7,
+     "n": 16,
+     "pct": 56.2,
+     "units": -1.91,
+     "roi": -11.9,
+     "z": -0.5
     }
    ],
    "said_vs_hit": [
     {
      "what": "tds / Anytime TD",
-     "n": 1940,
+     "n": 1957,
      "said": 23.6,
-     "hit": 24.2,
-     "gap": 0.6,
-     "z": 0.62
+     "hit": 24.3,
+     "gap": 0.7,
+     "z": 0.73
     },
     {
      "what": "tds / Anytime TD / bins / 0",
-     "n": 288,
+     "n": 291,
      "said": 5.9,
-     "hit": 10.4,
-     "gap": 4.5,
-     "z": 3.24
+     "hit": 10.3,
+     "gap": 4.4,
+     "z": 3.19
     },
     {
      "what": "tds / Anytime TD / bins / 1",
-     "n": 623,
+     "n": 629,
      "said": 15.0,
      "hit": 14.6,
      "gap": -0.4,
@@ -374,7 +374,7 @@
     },
     {
      "what": "tds / Anytime TD / bins / 2",
-     "n": 661,
+     "n": 667,
      "said": 26.5,
      "hit": 27.1,
      "gap": 0.6,
@@ -382,19 +382,19 @@
     },
     {
      "what": "tds / Anytime TD / bins / 3",
-     "n": 256,
+     "n": 257,
      "said": 41.2,
-     "hit": 39.1,
-     "gap": -2.1,
-     "z": -0.68
+     "hit": 39.3,
+     "gap": -1.9,
+     "z": -0.62
     },
     {
      "what": "tds / Anytime TD / bins / 4",
-     "n": 83,
+     "n": 84,
      "said": 56.5,
-     "hit": 56.6,
-     "gap": 0.1,
-     "z": 0.02
+     "hit": 57.1,
+     "gap": 0.6,
+     "z": 0.11
     },
     {
      "what": "tds / Anytime TD / bins / 5",
@@ -406,35 +406,35 @@
     },
     {
      "what": "tds / 2+ TDs",
-     "n": 1702,
+     "n": 1719,
      "said": 4.7,
-     "hit": 4.1,
-     "gap": -0.6,
-     "z": -1.17
+     "hit": 4.2,
+     "gap": -0.5,
+     "z": -0.98
     },
     {
      "what": "tds / 2+ TDs / bins / 0",
-     "n": 1484,
+     "n": 1499,
      "said": 2.8,
-     "hit": 2.4,
-     "gap": -0.4,
-     "z": -0.93
+     "hit": 2.3,
+     "gap": -0.5,
+     "z": -1.17
     },
     {
      "what": "tds / 2+ TDs / bins / 1",
-     "n": 154,
+     "n": 155,
      "said": 13.6,
-     "hit": 12.3,
-     "gap": -1.3,
-     "z": -0.47
+     "hit": 12.9,
+     "gap": -0.7,
+     "z": -0.25
     },
     {
      "what": "tds / 2+ TDs / bins / 2",
-     "n": 56,
-     "said": 26.4,
-     "hit": 25.0,
-     "gap": -1.4,
-     "z": -0.24
+     "n": 57,
+     "said": 26.3,
+     "hit": 26.3,
+     "gap": 0.0,
+     "z": 0.0
     },
     {
      "what": "tds / 2+ TDs / bins / 3",
@@ -446,75 +446,75 @@
     },
     {
      "what": "combos / QB + WR1 overs",
-     "n": 215,
+     "n": 217,
      "said": 31.5,
-     "hit": 33.5,
-     "gap": 2.0,
-     "z": 0.63
-    },
-    {
-     "what": "combos / QB over + opponent team total over",
-     "n": 220,
-     "said": 25.3,
-     "hit": 27.7,
-     "gap": 2.4,
+     "hit": 34.1,
+     "gap": 2.6,
      "z": 0.82
     },
     {
+     "what": "combos / QB over + opponent team total over",
+     "n": 222,
+     "said": 25.3,
+     "hit": 27.9,
+     "gap": 2.6,
+     "z": 0.89
+    },
+    {
      "what": "combos / QB over + team covers",
-     "n": 210,
+     "n": 212,
      "said": 27.7,
-     "hit": 27.6,
-     "gap": -0.1,
-     "z": -0.03
+     "hit": 27.8,
+     "gap": 0.1,
+     "z": 0.03
     },
     {
      "what": "combos / QB over + team total over",
-     "n": 220,
+     "n": 222,
      "said": 29.6,
-     "hit": 31.4,
-     "gap": 1.8,
-     "z": 0.58
+     "hit": 31.5,
+     "gap": 1.9,
+     "z": 0.62
     },
     {
      "what": "combos / RB1 anytime TD + team wins",
-     "n": 221,
-     "said": 29.3,
-     "hit": 30.3,
-     "gap": 1.0,
-     "z": 0.33
+     "n": 223,
+     "said": 29.4,
+     "hit": 30.5,
+     "gap": 1.1,
+     "z": 0.36
     },
     {
      "what": "combos / RB1 rush over + team wins",
-     "n": 221,
+     "n": 223,
      "said": 26.9,
-     "hit": 22.2,
-     "gap": -4.7,
-     "z": -1.58
+     "hit": 22.4,
+     "gap": -4.5,
+     "z": -1.52
     },
     {
      "what": "combos / WR1 over + team total over",
-     "n": 223,
+     "n": 225,
      "said": 26.2,
-     "hit": 24.2,
-     "gap": -2.0,
-     "z": -0.68
+     "hit": 24.4,
+     "gap": -1.8,
+     "z": -0.61
     },
     {
      "what": "combos / team total over + game over",
-     "n": 228,
+     "n": 230,
      "said": 37.4,
-     "hit": 39.9,
-     "gap": 2.5,
-     "z": 0.78
+     "hit": 40.0,
+     "gap": 2.6,
+     "z": 0.81
     },
     {
      "what": "combo_total",
-     "n": 1758,
+     "n": 1774,
      "said": 29.3,
-     "hit": 29.6,
-     "gap": 0.3,
-     "z": 0.28
+     "hit": 29.9,
+     "gap": 0.6,
+     "z": 0.56
     },
     {
      "what": "alt_parlays (tickets)",
@@ -582,99 +582,99 @@
     },
     {
      "what": "alt_leg_types / QB pass attempts Over",
-     "n": 95,
-     "said": 76.8,
-     "hit": 58.9,
-     "gap": -17.9,
-     "z": -4.13
+     "n": 113,
+     "said": 76.5,
+     "hit": 61.9,
+     "gap": -14.6,
+     "z": -3.66
     },
     {
      "what": "alt_leg_types / QB completions Over",
-     "n": 125,
+     "n": 155,
      "said": 77.9,
-     "hit": 62.4,
-     "gap": -15.5,
-     "z": -4.18
+     "hit": 67.1,
+     "gap": -10.8,
+     "z": -3.24
     },
     {
      "what": "alt_leg_types / QB passing yards Over",
-     "n": 102,
-     "said": 75.1,
-     "hit": 65.7,
-     "gap": -9.4,
-     "z": -2.2
+     "n": 148,
+     "said": 74.2,
+     "hit": 71.6,
+     "gap": -2.6,
+     "z": -0.72
     },
     {
      "what": "alt_leg_types / RB rushing yards Over",
-     "n": 102,
-     "said": 76.5,
-     "hit": 74.5,
-     "gap": -2.0,
-     "z": -0.48
+     "n": 130,
+     "said": 76.2,
+     "hit": 76.9,
+     "gap": 0.7,
+     "z": 0.19
     },
     {
      "what": "alt_leg_types / TE receiving yards Over",
-     "n": 56,
+     "n": 74,
      "said": 75.2,
-     "hit": 73.2,
-     "gap": -2.0,
-     "z": -0.35
+     "hit": 78.4,
+     "gap": 3.2,
+     "z": 0.64
     },
     {
      "what": "alt_leg_types / QB pass attempts Under",
-     "n": 106,
-     "said": 76.9,
-     "hit": 71.7,
-     "gap": -5.2,
-     "z": -1.27
+     "n": 115,
+     "said": 76.7,
+     "hit": 69.6,
+     "gap": -7.1,
+     "z": -1.8
     },
     {
      "what": "alt_leg_types / QB completions Under",
-     "n": 164,
-     "said": 79.2,
-     "hit": 79.3,
-     "gap": 0.1,
-     "z": 0.03
+     "n": 185,
+     "said": 78.8,
+     "hit": 79.5,
+     "gap": 0.7,
+     "z": 0.23
     },
     {
      "what": "alt_leg_types / RB carries Under",
-     "n": 27,
-     "said": 80.2,
-     "hit": 77.8,
-     "gap": -2.4,
-     "z": -0.31
+     "n": 38,
+     "said": 80.9,
+     "hit": 71.1,
+     "gap": -9.8,
+     "z": -1.54
     },
     {
      "what": "alt_leg_types / Receptions Under (any position)",
-     "n": 328,
+     "n": 459,
      "said": 83.4,
-     "hit": 82.0,
-     "gap": -1.4,
-     "z": -0.68
+     "hit": 82.1,
+     "gap": -1.3,
+     "z": -0.75
     },
     {
      "what": "alt_leg_types / WR receiving yards Over",
-     "n": 171,
-     "said": 75.4,
-     "hit": 74.3,
-     "gap": -1.1,
-     "z": -0.33
+     "n": 244,
+     "said": 75.5,
+     "hit": 75.8,
+     "gap": 0.3,
+     "z": 0.11
     },
     {
      "what": "alt_leg_types / Receptions Over (any position)",
-     "n": 116,
-     "said": 77.4,
-     "hit": 78.4,
-     "gap": 1.0,
-     "z": 0.26
+     "n": 158,
+     "said": 77.3,
+     "hit": 78.5,
+     "gap": 1.2,
+     "z": 0.36
     },
     {
      "what": "teasers (legs)",
-     "n": 520,
+     "n": 524,
      "said": 68.5,
-     "hit": 69.6,
-     "gap": 1.1,
-     "z": 0.54
+     "hit": 69.5,
+     "gap": 1.0,
+     "z": 0.49
     },
     {
      "what": "weather / overs (tickets)",
@@ -955,39 +955,39 @@
    }
   },
   "NHL": {
-   "age_h": 9.5,
-   "credits_left": 492,
+   "age_h": 5.7,
+   "credits_left": 465,
    "odds_source": "odds_api",
    "records": [
     {
      "what": "picks / ml",
-     "w": 166,
-     "l": 209,
-     "n": 375,
-     "pct": 44.3,
-     "units": -47.17,
-     "roi": -12.6,
-     "z": -2.56
+     "w": 168,
+     "l": 212,
+     "n": 380,
+     "pct": 44.2,
+     "units": -46.81,
+     "roi": -12.3,
+     "z": -2.53
     },
     {
      "what": "picks / pl",
-     "w": 198,
-     "l": 177,
-     "n": 375,
-     "pct": 52.8,
-     "units": -26.24,
-     "roi": -7.0,
-     "z": -1.43
+     "w": 202,
+     "l": 178,
+     "n": 380,
+     "pct": 53.2,
+     "units": -25.8,
+     "roi": -6.8,
+     "z": -1.39
     },
     {
      "what": "picks / total",
-     "w": 167,
-     "l": 208,
-     "n": 375,
+     "w": 169,
+     "l": 211,
+     "n": 380,
      "pct": 44.5,
-     "units": -49.25,
-     "roi": -13.1,
-     "z": -2.68
+     "units": -50.25,
+     "roi": -13.2,
+     "z": -2.71
     },
     {
      "what": "plays",
@@ -1123,15 +1123,15 @@
    "said_vs_hit": [
     {
      "what": "calibration / sog",
-     "n": 12703,
+     "n": 12868,
      "said": 49.8,
      "hit": 48.8,
      "gap": -1.0,
-     "z": -2.25
+     "z": -2.27
     },
     {
      "what": "calibration / goals",
-     "n": 12703,
+     "n": 12868,
      "said": 15.7,
      "hit": 15.6,
      "gap": -0.1,
@@ -1139,27 +1139,27 @@
     },
     {
      "what": "calibration / assists",
-     "n": 12703,
+     "n": 12868,
      "said": 23.0,
-     "hit": 25.1,
-     "gap": 2.1,
-     "z": 5.62
+     "hit": 25.0,
+     "gap": 2.0,
+     "z": 5.39
     },
     {
      "what": "calibration / points",
-     "n": 12703,
+     "n": 12868,
      "said": 33.4,
-     "hit": 35.7,
-     "gap": 2.3,
-     "z": 5.5
+     "hit": 35.6,
+     "gap": 2.2,
+     "z": 5.29
     },
     {
      "what": "calibration / saves",
-     "n": 703,
+     "n": 713,
      "said": 50.0,
-     "hit": 34.3,
-     "gap": -15.7,
-     "z": -8.33
+     "hit": 33.9,
+     "gap": -16.1,
+     "z": -8.6
     },
     {
      "what": "alt (tickets)",
@@ -1171,11 +1171,11 @@
     },
     {
      "what": "alt_mix (tickets)",
-     "n": 205,
+     "n": 206,
      "said": 49.4,
-     "hit": 50.7,
-     "gap": 1.3,
-     "z": 0.37
+     "hit": 50.5,
+     "gap": 1.1,
+     "z": 0.32
     },
     {
      "what": "alt_ladder (tickets)",
@@ -1445,22 +1445,22 @@
     },
     {
      "what": "alt_mix",
-     "n": 205,
+     "n": 206,
      "hits": 104,
      "at_bet_at": {
-      "n": 175,
+      "n": 176,
       "hits": 89,
-      "units": 18.03,
-      "roi": 10.3,
-      "z": 1.25,
+      "units": 17.03,
+      "roi": 9.7,
+      "z": 1.18,
       "breakeven": 46.3
      },
      "at_fair": {
-      "n": 205,
+      "n": 206,
       "hits": 104,
-      "units": 6.01,
-      "roi": 2.9,
-      "z": 0.41,
+      "units": 5.01,
+      "roi": 2.4,
+      "z": 0.34,
       "breakeven": 49.4
      },
      "at_book": {
@@ -1578,39 +1578,39 @@
    }
   },
   "NBA": {
-   "age_h": 10.0,
-   "credits_left": 489,
+   "age_h": 6.3,
+   "credits_left": 461,
    "odds_source": "odds_api",
    "records": [
     {
      "what": "picks / ml",
-     "w": 95,
-     "l": 120,
-     "n": 215,
-     "pct": 44.2,
-     "units": -28.25,
-     "roi": -13.1,
-     "z": -2.03
+     "w": 97,
+     "l": 125,
+     "n": 222,
+     "pct": 43.7,
+     "units": -29.82,
+     "roi": -13.4,
+     "z": -2.11
     },
     {
      "what": "picks / spread",
-     "w": 104,
-     "l": 111,
-     "n": 215,
-     "pct": 48.4,
-     "units": -17.38,
-     "roi": -8.1,
-     "z": -1.25
+     "w": 107,
+     "l": 115,
+     "n": 222,
+     "pct": 48.2,
+     "units": -18.65,
+     "roi": -8.4,
+     "z": -1.32
     },
     {
      "what": "picks / total",
-     "w": 98,
-     "l": 117,
-     "n": 215,
-     "pct": 45.6,
-     "units": -28.65,
-     "roi": -13.3,
-     "z": -2.06
+     "w": 99,
+     "l": 123,
+     "n": 222,
+     "pct": 44.6,
+     "units": -33.75,
+     "roi": -15.2,
+     "z": -2.38
     },
     {
      "what": "plays",
@@ -1786,59 +1786,59 @@
    "said_vs_hit": [
     {
      "what": "calibration / pts",
-     "n": 4587,
+     "n": 4727,
      "said": 50.0,
      "hit": 50.8,
      "gap": 0.8,
-     "z": 1.08
+     "z": 1.1
     },
     {
      "what": "calibration / reb",
-     "n": 4587,
+     "n": 4727,
      "said": 49.8,
      "hit": 54.3,
      "gap": 4.5,
-     "z": 6.1
+     "z": 6.19
     },
     {
      "what": "calibration / ast",
-     "n": 4587,
-     "said": 49.2,
-     "hit": 53.5,
-     "gap": 4.3,
-     "z": 5.83
+     "n": 4727,
+     "said": 49.3,
+     "hit": 53.8,
+     "gap": 4.5,
+     "z": 6.19
     },
     {
      "what": "calibration / fg3m",
-     "n": 4587,
+     "n": 4727,
      "said": 42.8,
-     "hit": 46.1,
-     "gap": 3.3,
-     "z": 4.52
+     "hit": 46.2,
+     "gap": 3.4,
+     "z": 4.72
     },
     {
      "what": "calibration / pra",
-     "n": 4587,
+     "n": 4727,
      "said": 50.0,
      "hit": 53.6,
      "gap": 3.6,
-     "z": 4.88
+     "z": 4.95
     },
     {
      "what": "alt (tickets)",
-     "n": 15,
-     "said": 49.4,
-     "hit": 46.7,
-     "gap": -2.7,
-     "z": -0.21
+     "n": 16,
+     "said": 49.2,
+     "hit": 43.8,
+     "gap": -5.4,
+     "z": -0.43
     },
     {
      "what": "alt_mix (tickets)",
-     "n": 88,
+     "n": 89,
      "said": 53.4,
-     "hit": 60.2,
-     "gap": 6.8,
-     "z": 1.28
+     "hit": 59.6,
+     "gap": 6.2,
+     "z": 1.17
     },
     {
      "what": "cross_parlays (tickets)",
@@ -2254,23 +2254,23 @@
    "parlay_money": [
     {
      "what": "alt",
-     "n": 15,
+     "n": 16,
      "hits": 7,
      "at_bet_at": {
-      "n": 15,
+      "n": 16,
       "hits": 7,
-      "units": 0.17,
-      "roi": 1.1,
-      "z": 0.04,
-      "breakeven": 46.2
+      "units": -0.83,
+      "roi": -5.2,
+      "z": -0.19,
+      "breakeven": 46.0
      },
      "at_fair": {
-      "n": 15,
+      "n": 16,
       "hits": 7,
-      "units": -0.82,
-      "roi": -5.5,
-      "z": -0.21,
-      "breakeven": 49.4
+      "units": -1.82,
+      "roi": -11.4,
+      "z": -0.45,
+      "breakeven": 49.2
      },
      "at_book": {
       "n": 0,
@@ -2280,22 +2280,22 @@
     },
     {
      "what": "alt_mix",
-     "n": 88,
+     "n": 89,
      "hits": 53,
      "at_bet_at": {
-      "n": 88,
+      "n": 89,
       "hits": 53,
-      "units": 19.18,
-      "roi": 21.8,
-      "z": 2.01,
+      "units": 18.18,
+      "roi": 20.4,
+      "z": 1.89,
       "breakeven": 49.9
      },
      "at_fair": {
-      "n": 88,
+      "n": 89,
       "hits": 53,
-      "units": 12.16,
-      "roi": 13.8,
-      "z": 1.38,
+      "units": 11.16,
+      "roi": 12.5,
+      "z": 1.26,
       "breakeven": 53.4
      },
      "at_book": {
@@ -2341,8 +2341,8 @@
    }
   },
   "CFB": {
-   "age_h": 21.4,
-   "credits_left": 13,
+   "age_h": 9.7,
+   "credits_left": 494,
    "odds_source": "odds_api",
    "records": [
     {
@@ -2688,19 +2688,19 @@
    }
   },
   "Soccer": {
-   "age_h": 16.5,
-   "credits_left": 32,
+   "age_h": 12.7,
+   "credits_left": 487,
    "odds_source": "odds_api",
    "records": [
     {
      "what": "picks / 1x2",
      "w": 54,
-     "l": 131,
-     "n": 185,
-     "pct": 29.2,
-     "units": 9.14,
-     "roi": 4.9,
-     "z": 0.71
+     "l": 132,
+     "n": 186,
+     "pct": 29.0,
+     "units": 8.14,
+     "roi": 4.4,
+     "z": 0.63
     },
     {
      "what": "picks / dnb",
@@ -2715,29 +2715,29 @@
     {
      "what": "picks / ah",
      "w": 86,
-     "l": 90,
-     "n": 176,
-     "pct": 48.9,
+     "l": 91,
+     "n": 177,
+     "pct": 48.6,
      "units": -6.67,
      "roi": -3.8,
      "z": -0.53
     },
     {
      "what": "picks / total",
-     "w": 89,
+     "w": 90,
      "l": 96,
-     "n": 185,
-     "pct": 48.1,
-     "units": -21.53,
-     "roi": -11.6,
-     "z": -1.67
+     "n": 186,
+     "pct": 48.4,
+     "units": -21.01,
+     "roi": -11.3,
+     "z": -1.62
     },
     {
      "what": "picks / btts",
-     "w": 92,
+     "w": 93,
      "l": 93,
-     "n": 185,
-     "pct": 49.7,
+     "n": 186,
+     "pct": 50.0,
      "units": null,
      "roi": null,
      "z": null
@@ -2845,12 +2845,12 @@
     {
      "what": "picks_by_league / laliga / 1x2",
      "w": 15,
-     "l": 35,
-     "n": 50,
-     "pct": 30.0,
-     "units": 15.48,
-     "roi": 31.0,
-     "z": 2.3
+     "l": 36,
+     "n": 51,
+     "pct": 29.4,
+     "units": 14.48,
+     "roi": 28.4,
+     "z": 2.13
     },
     {
      "what": "picks_by_league / laliga / dnb",
@@ -2865,29 +2865,29 @@
     {
      "what": "picks_by_league / laliga / ah",
      "w": 22,
-     "l": 26,
-     "n": 48,
-     "pct": 45.8,
+     "l": 27,
+     "n": 49,
+     "pct": 44.9,
      "units": -4.85,
-     "roi": -10.1,
-     "z": -0.74
-    },
-    {
-     "what": "picks_by_league / laliga / total",
-     "w": 26,
-     "l": 24,
-     "n": 50,
-     "pct": 52.0,
-     "units": -4.89,
-     "roi": -9.8,
+     "roi": -9.9,
      "z": -0.73
     },
     {
+     "what": "picks_by_league / laliga / total",
+     "w": 27,
+     "l": 24,
+     "n": 51,
+     "pct": 52.9,
+     "units": -4.37,
+     "roi": -8.6,
+     "z": -0.64
+    },
+    {
      "what": "picks_by_league / laliga / btts",
-     "w": 25,
+     "w": 26,
      "l": 25,
-     "n": 50,
-     "pct": 50.0,
+     "n": 51,
+     "pct": 51.0,
      "units": null,
      "roi": null,
      "z": null
@@ -2996,27 +2996,27 @@
    "said_vs_hit": [
     {
      "what": "calibration / goal",
-     "n": 4361,
+     "n": 4384,
      "said": 9.9,
-     "hit": 9.3,
-     "gap": -0.6,
-     "z": -1.33
+     "hit": 9.2,
+     "gap": -0.7,
+     "z": -1.55
     },
     {
      "what": "calibration / sot1",
-     "n": 4361,
+     "n": 4384,
      "said": 26.6,
      "hit": 25.6,
      "gap": -1.0,
-     "z": -1.49
+     "z": -1.5
     },
     {
      "what": "calibration / sot2",
-     "n": 4361,
-     "said": 5.9,
+     "n": 4384,
+     "said": 5.8,
      "hit": 6.1,
-     "gap": 0.2,
-     "z": 0.56
+     "gap": 0.3,
+     "z": 0.85
     },
     {
      "what": "alt_parlays (tickets)",
@@ -3211,61 +3211,49 @@
    "sport": "NBA",
    "level": "high",
    "what": "losing: picks / ml",
-   "why": "95-120, -28.25u, -13.1% (z -2.03)"
+   "why": "97-125, -29.82u, -13.4% (z -2.11)"
   },
   {
    "sport": "NBA",
    "level": "high",
    "what": "losing: picks / total",
-   "why": "98-117, -28.65u, -13.3% (z -2.06)"
+   "why": "99-123, -33.75u, -15.2% (z -2.38)"
   },
   {
    "sport": "NFL",
    "level": "high",
    "what": "said vs hit: alt_leg_types / QB pass attempts Over",
-   "why": "said 76.8%, hit 58.9% over 95 (z -4.13)"
+   "why": "said 76.5%, hit 61.9% over 113 (z -3.66)"
   },
   {
    "sport": "NFL",
    "level": "high",
    "what": "said vs hit: alt_leg_types / QB completions Over",
-   "why": "said 77.9%, hit 62.4% over 125 (z -4.18)"
-  },
-  {
-   "sport": "NFL",
-   "level": "high",
-   "what": "said vs hit: alt_leg_types / QB passing yards Over",
-   "why": "said 75.1%, hit 65.7% over 102 (z -2.2)"
+   "why": "said 77.9%, hit 67.1% over 155 (z -3.24)"
   },
   {
    "sport": "NHL",
    "level": "high",
    "what": "losing: picks / ml",
-   "why": "166-209, -47.17u, -12.6% (z -2.56)"
+   "why": "168-212, -46.81u, -12.3% (z -2.53)"
   },
   {
    "sport": "NHL",
    "level": "high",
    "what": "losing: picks / total",
-   "why": "167-208, -49.25u, -13.1% (z -2.68)"
+   "why": "169-211, -50.25u, -13.2% (z -2.71)"
   },
   {
    "sport": "NHL",
    "level": "high",
    "what": "said vs hit: calibration / saves",
-   "why": "said 50.0%, hit 34.3% over 703 (z -8.33)"
+   "why": "said 50.0%, hit 33.9% over 713 (z -8.6)"
   },
   {
    "sport": "Soccer",
    "level": "high",
    "what": "losing: picks_by_league / champ / total",
    "why": "34-51, -20.39u, -24.0% (z -2.33)"
-  },
-  {
-   "sport": "CFB",
-   "level": "medium",
-   "what": "odds credits low",
-   "why": "13 left this month"
   },
   {
    "sport": "CFB",
@@ -3301,7 +3289,7 @@
    "sport": "NBA",
    "level": "medium",
    "what": "losing: picks / spread",
-   "why": "104-111, -17.38u, -8.1% (z -1.25)"
+   "why": "107-115, -18.65u, -8.4% (z -1.32)"
   },
   {
    "sport": "NBA",
@@ -3313,19 +3301,19 @@
    "sport": "NBA",
    "level": "medium",
    "what": "diagnosed: pts Unders",
-   "why": "plays 9-11 (-15.4%); top cause: Projection bias: results ran 1.72 above the model's middle number on 1496 pts props, while the book's line missed by only +0.16. The model's"
-  },
-  {
-   "sport": "NFL",
-   "level": "medium",
-   "what": "odds credits low",
-   "why": "5 left this month"
+   "why": "plays 9-11 (-15.4%); top cause: Projection bias: results ran 1.71 above the model's middle number on 1507 pts props, while the book's line missed by only +0.15. The model's"
   },
   {
    "sport": "NFL",
    "level": "medium",
    "what": "said vs hit: tds / Anytime TD / bins / 5",
    "why": "said 69.6%, hit 79.3% over 29 (z 1.14)"
+  },
+  {
+   "sport": "NFL",
+   "level": "medium",
+   "what": "said vs hit: alt_leg_types / RB carries Under",
+   "why": "said 80.9%, hit 71.1% over 38 (z -1.54)"
   },
   {
    "sport": "NFL",
@@ -3384,44 +3372,32 @@
   {
    "sport": "Soccer",
    "level": "medium",
-   "what": "odds credits low",
-   "why": "32 left this month"
-  },
-  {
-   "sport": "Soccer",
-   "level": "medium",
    "what": "losing: picks / total",
-   "why": "89-96, -21.53u, -11.6% (z -1.67)"
+   "why": "90-96, -21.01u, -11.3% (z -1.62)"
   },
   {
    "sport": "Soccer",
    "level": "medium",
    "what": "losing: picks_by_league / laliga / ah",
-   "why": "22-26, -4.85u, -10.1% (z -0.74)"
+   "why": "22-27, -4.85u, -9.9% (z -0.73)"
   },
   {
    "sport": "Soccer",
    "level": "medium",
    "what": "losing: picks_by_league / laliga / total",
-   "why": "26-24, -4.89u, -9.8% (z -0.73)"
-  },
-  {
-   "sport": "NFL",
-   "level": "info",
-   "what": "winning: live_record / picks / moneyline",
-   "why": "84-45, +11.27u, +8.7% (z 1.04)"
+   "why": "27-24, -4.37u, -8.6% (z -0.64)"
   },
   {
    "sport": "Soccer",
    "level": "info",
    "what": "winning: picks_by_league / laliga / 1x2",
-   "why": "15-35, +15.48u, +31.0% (z 2.3)"
+   "why": "15-36, +14.48u, +28.4% (z 2.13)"
   }
  ],
  "changes_7d": {
-  "NFL": 0,
-  "NHL": 0,
-  "NBA": 0,
+  "NFL": 3,
+  "NHL": 1,
+  "NBA": 1,
   "CFB": 0,
   "Soccer": 0
  },
@@ -4292,20 +4268,20 @@
     "roi": -32.7
    },
    "leans_same_side": {
-    "n": 248,
+    "n": 253,
     "w": 80,
-    "l": 168,
-    "pct": 32.3,
-    "units": -42.05,
-    "roi": -17.0
+    "l": 173,
+    "pct": 31.6,
+    "units": -47.05,
+    "roi": -18.6
    },
    "checks": {
     "projection": {
-     "n": 1273,
-     "actual_minus_model": 0.07,
+     "n": 1289,
+     "actual_minus_model": 0.06,
      "actual_minus_line": 0.03,
-     "over_rate_at_fair": 41.4,
-     "over_rate_z": -6.14
+     "over_rate_at_fair": 41.0,
+     "over_rate_z": -6.43
     },
     "by_edge": [],
     "plays_vs_leans": {
@@ -4318,12 +4294,12 @@
       "roi": -32.7
      },
      "all_leans": {
-      "n": 248,
+      "n": 253,
       "w": 80,
-      "l": 168,
-      "pct": 32.3,
-      "units": -42.05,
-      "roi": -17.0
+      "l": 173,
+      "pct": 31.6,
+      "units": -47.05,
+      "roi": -18.6
      }
     },
     "price": {
@@ -4420,20 +4396,20 @@
     "roi": -4.8
    },
    "leans_same_side": {
-    "n": 1025,
-    "w": 593,
-    "l": 432,
-    "pct": 57.9,
-    "units": -20.49,
-    "roi": -2.0
+    "n": 1036,
+    "w": 602,
+    "l": 434,
+    "pct": 58.1,
+    "units": -13.71,
+    "roi": -1.3
    },
    "checks": {
     "projection": {
-     "n": 1273,
-     "actual_minus_model": 0.07,
+     "n": 1289,
+     "actual_minus_model": 0.06,
      "actual_minus_line": 0.03,
-     "over_rate_at_fair": 41.4,
-     "over_rate_z": -6.14
+     "over_rate_at_fair": 41.0,
+     "over_rate_z": -6.43
     },
     "calibration_p_raw": {
      "n": 202,
@@ -4489,12 +4465,12 @@
       "roi": -4.8
      },
      "all_leans": {
-      "n": 1025,
-      "w": 593,
-      "l": 432,
-      "pct": 57.9,
-      "units": -20.49,
-      "roi": -2.0
+      "n": 1036,
+      "w": 602,
+      "l": 434,
+      "pct": 58.1,
+      "units": -13.71,
+      "roi": -1.3
      }
     },
     "price": {
@@ -4595,20 +4571,20 @@
     "roi": -15.4
    },
    "leans_same_side": {
-    "n": 1113,
-    "w": 595,
-    "l": 518,
+    "n": 1122,
+    "w": 600,
+    "l": 522,
     "pct": 53.5,
-    "units": -1.39,
+    "units": -1.15,
     "roi": -0.1
    },
    "checks": {
     "projection": {
-     "n": 1496,
-     "actual_minus_model": 1.72,
-     "actual_minus_line": 0.16,
-     "over_rate_at_fair": 56.2,
-     "over_rate_z": 4.81
+     "n": 1507,
+     "actual_minus_model": 1.71,
+     "actual_minus_line": 0.15,
+     "over_rate_at_fair": 56.1,
+     "over_rate_z": 4.77
     },
     "calibration_p_raw": {
      "n": 20,
@@ -4655,11 +4631,11 @@
       "roi": -15.4
      },
      "all_leans": {
-      "n": 1113,
-      "w": 595,
-      "l": 518,
+      "n": 1122,
+      "w": 600,
+      "l": 522,
       "pct": 53.5,
-      "units": -1.39,
+      "units": -1.15,
       "roi": -0.1
      }
     },
@@ -4741,7 +4717,7 @@
     }
    },
    "causes": [
-    "Projection bias: results ran 1.72 above the model's middle number on 1496 pts props, while the book's line missed by only +0.16. The model's level for pts is off; shift it up (or let the prop bias correction learn faster)."
+    "Projection bias: results ran 1.71 above the model's middle number on 1507 pts props, while the book's line missed by only +0.15. The model's level for pts is off; shift it up (or let the prop bias correction learn faster)."
    ],
    "based_on": "plays"
   }
@@ -4770,14 +4746,14 @@
     "baselines": {
      "moneyline leans": {
       "model": {
-       "n": 113,
-       "units": 11.27,
-       "roi": 10.0
+       "n": 114,
+       "units": 10.27,
+       "roi": 9.0
       },
       "always the favorite": {
-       "n": 113,
-       "units": 2.24,
-       "roi": 2.0
+       "n": 114,
+       "units": 1.24,
+       "roi": 1.1
       }
      },
      "prop plays": {
@@ -4816,14 +4792,14 @@
     "baselines": {
      "moneyline leans": {
       "model": {
-       "n": 360,
-       "units": -47.17,
-       "roi": -13.1
+       "n": 365,
+       "units": -46.81,
+       "roi": -12.8
       },
       "always the favorite": {
-       "n": 360,
-       "units": 8.25,
-       "roi": 2.3
+       "n": 365,
+       "units": 6.5,
+       "roi": 1.8
       }
      },
      "moneyline plays": {
@@ -4845,9 +4821,9 @@
        "roi": -3.9
       },
       "every lean of the same types": {
-       "n": 6058,
-       "units": -213.15,
-       "roi": -3.5
+       "n": 6090,
+       "units": -209.61,
+       "roi": -3.4
       }
      }
     }
@@ -4874,14 +4850,14 @@
     "baselines": {
      "moneyline leans": {
       "model": {
-       "n": 214,
-       "units": -28.25,
-       "roi": -13.2
+       "n": 221,
+       "units": -29.82,
+       "roi": -13.5
       },
       "always the favorite": {
-       "n": 214,
-       "units": -10.3,
-       "roi": -4.8
+       "n": 221,
+       "units": -7.84,
+       "roi": -3.5
       }
      },
      "moneyline plays": {
@@ -4903,9 +4879,9 @@
        "roi": -0.7
       },
       "every lean of the same types": {
-       "n": 1952,
-       "units": -47.14,
-       "roi": -2.4
+       "n": 1994,
+       "units": -35.54,
+       "roi": -1.8
       }
      }
     }
@@ -4982,14 +4958,14 @@
     "baselines": {
      "moneyline leans": {
       "model": {
-       "n": 180,
-       "units": 9.14,
-       "roi": 5.1
+       "n": 181,
+       "units": 8.14,
+       "roi": 4.5
       },
       "always the favorite": {
-       "n": 180,
-       "units": -11.43,
-       "roi": -6.4
+       "n": 181,
+       "units": -12.43,
+       "roi": -6.9
       }
      },
      "moneyline plays": {
