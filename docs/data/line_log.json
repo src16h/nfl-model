@@ -13239,7 +13239,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 1.5,
+    "total": 43.5,
+    "margin": -7.0,
+    "points": 27.0
+   },
    "last_seen": "2026-12-03T23:07+00:00"
   },
   "2026_13_DET_ATL": {
@@ -13291,7 +13296,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-03T23:07+00:00"
+   "last_seen": "2026-12-04T13:07+00:00"
   },
   "2026_13_JAX_CHI": {
    "game_id": "2026_13_JAX_CHI",
@@ -13394,7 +13399,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-03T23:07+00:00"
+   "last_seen": "2026-12-04T13:07+00:00"
   },
   "2026_13_CIN_CLE": {
    "game_id": "2026_13_CIN_CLE",
@@ -13468,10 +13473,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-04T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": -7.0,
+     "total": 42.5,
+     "m": -7.2,
+     "t": 41.8,
+     "edge_s": -0.2,
+     "edge_t": -0.7,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-03T23:07+00:00"
+   "last_seen": "2026-12-04T13:07+00:00"
   },
   "2026_13_GB_NO": {
    "game_id": "2026_13_GB_NO",
@@ -13535,7 +13553,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-03T23:07+00:00"
+   "last_seen": "2026-12-04T13:07+00:00"
   },
   "2026_13_SF_NYG": {
    "game_id": "2026_13_SF_NYG",
@@ -13599,7 +13617,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-03T23:07+00:00"
+   "last_seen": "2026-12-04T13:07+00:00"
   },
   "2026_13_LAC_TB": {
    "game_id": "2026_13_LAC_TB",
@@ -13686,10 +13704,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-04T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": 6.0,
+     "total": 41.0,
+     "m": 6.1,
+     "t": 41.7,
+     "edge_s": 0.1,
+     "edge_t": 0.7,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-03T23:07+00:00"
+   "last_seen": "2026-12-04T13:07+00:00"
   },
   "2026_13_WAS_TEN": {
    "game_id": "2026_13_WAS_TEN",
@@ -13789,10 +13820,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-04T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": -3.5,
+     "total": 43.0,
+     "m": -3.8,
+     "t": 43.0,
+     "edge_s": -0.3,
+     "edge_t": 0.0,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-03T23:07+00:00"
+   "last_seen": "2026-12-04T13:07+00:00"
   },
   "2026_13_PHI_ARI": {
    "game_id": "2026_13_PHI_ARI",
@@ -13830,7 +13874,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-03T23:07+00:00"
+   "last_seen": "2026-12-04T13:07+00:00"
   },
   "2026_13_MIA_DEN": {
    "game_id": "2026_13_MIA_DEN",
@@ -13930,10 +13974,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-04T13:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": 16.5,
+     "total": 36.0,
+     "m": 16.8,
+     "t": 36.7,
+     "edge_s": 0.3,
+     "edge_t": 0.7,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-03T23:07+00:00"
+   "last_seen": "2026-12-04T13:07+00:00"
   },
   "2026_13_CAR_MIN": {
    "game_id": "2026_13_CAR_MIN",
@@ -13984,7 +14041,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-03T23:07+00:00"
+   "last_seen": "2026-12-04T13:07+00:00"
   },
   "2026_13_BUF_NE": {
    "game_id": "2026_13_BUF_NE",
@@ -14074,7 +14131,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-03T23:07+00:00"
+   "last_seen": "2026-12-04T13:07+00:00"
   },
   "2026_13_HOU_PIT": {
    "game_id": "2026_13_HOU_PIT",
@@ -14138,7 +14195,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-03T23:07+00:00"
+   "last_seen": "2026-12-04T13:07+00:00"
   },
   "2026_13_DAL_SEA": {
    "game_id": "2026_13_DAL_SEA",
@@ -14215,7 +14272,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-03T23:07+00:00"
+   "last_seen": "2026-12-04T13:07+00:00"
   }
  }
 }
