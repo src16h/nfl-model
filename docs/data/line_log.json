@@ -14248,10 +14248,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-06T19:40+00:00",
+     "src": "live:hardrockbet",
+     "spread": -4.0,
+     "total": 38.0,
+     "m": -4.5,
+     "t": 38.9,
+     "edge_s": -0.5,
+     "edge_t": 0.9,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-06T16:45+00:00"
+   "last_seen": "2026-12-06T19:40+00:00"
   },
   "2026_13_MIA_DEN": {
    "game_id": "2026_13_MIA_DEN",
@@ -14406,7 +14419,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-06T16:45+00:00"
+   "last_seen": "2026-12-06T19:40+00:00"
   },
   "2026_13_CAR_MIN": {
    "game_id": "2026_13_CAR_MIN",
@@ -14480,10 +14493,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-06T19:40+00:00",
+     "src": "live:hardrockbet",
+     "spread": 6.5,
+     "total": 44.5,
+     "m": 6.7,
+     "t": 46.8,
+     "edge_s": 0.2,
+     "edge_t": 2.3,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-06T16:45+00:00"
+   "last_seen": "2026-12-06T19:40+00:00"
   },
   "2026_13_BUF_NE": {
    "game_id": "2026_13_BUF_NE",
@@ -14612,7 +14638,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-06T16:45+00:00"
+   "last_seen": "2026-12-06T19:40+00:00"
   },
   "2026_13_HOU_PIT": {
    "game_id": "2026_13_HOU_PIT",
@@ -14728,7 +14754,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-06T16:45+00:00"
+   "last_seen": "2026-12-06T19:40+00:00"
   },
   "2026_13_DAL_SEA": {
    "game_id": "2026_13_DAL_SEA",
@@ -14841,10 +14867,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-06T19:40+00:00",
+     "src": "live:hardrockbet",
+     "spread": 7.0,
+     "total": 51.5,
+     "m": 7.0,
+     "t": 51.1,
+     "edge_s": -0.0,
+     "edge_t": -0.4,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-06T16:45+00:00"
+   "last_seen": "2026-12-06T19:40+00:00"
   }
  }
 }
