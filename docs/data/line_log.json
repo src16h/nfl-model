@@ -13347,7 +13347,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -6.5,
+    "total": 54.5,
+    "margin": -8.0,
+    "points": 32.0
+   },
    "last_seen": "2026-12-06T16:45+00:00"
   },
   "2026_13_JAX_CHI": {
@@ -13502,7 +13507,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 3.0,
+    "total": 42.5,
+    "margin": 18.0,
+    "points": 36.0
+   },
    "last_seen": "2026-12-06T16:45+00:00"
   },
   "2026_13_CIN_CLE": {
@@ -13644,7 +13654,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -7.0,
+    "total": 39.5,
+    "margin": 17.0,
+    "points": 37.0
+   },
    "last_seen": "2026-12-06T16:45+00:00"
   },
   "2026_13_GB_NO": {
@@ -13734,7 +13749,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -6.5,
+    "total": 44.5,
+    "margin": -13.0,
+    "points": 53.0
+   },
    "last_seen": "2026-12-06T16:45+00:00"
   },
   "2026_13_SF_NYG": {
@@ -13850,7 +13870,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -7.0,
+    "total": 47.5,
+    "margin": -10.0,
+    "points": 56.0
+   },
    "last_seen": "2026-12-06T16:45+00:00"
   },
   "2026_13_LAC_TB": {
@@ -14005,7 +14030,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 6.0,
+    "total": 41.5,
+    "margin": 8.0,
+    "points": 32.0
+   },
    "last_seen": "2026-12-06T16:45+00:00"
   },
   "2026_13_WAS_TEN": {
@@ -14173,7 +14203,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -3.5,
+    "total": 41.5,
+    "margin": 7.0,
+    "points": 47.0
+   },
    "last_seen": "2026-12-06T16:45+00:00"
   },
   "2026_13_PHI_ARI": {
@@ -14418,7 +14453,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 16.5,
+    "total": 37.5,
+    "margin": 31.0,
+    "points": 51.0
+   },
    "last_seen": "2026-12-06T19:40+00:00"
   },
   "2026_13_CAR_MIN": {
@@ -14751,10 +14791,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-07T00:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": -2.5,
+     "total": 36.0,
+     "m": -2.2,
+     "t": 35.7,
+     "edge_s": 0.3,
+     "edge_t": -0.3,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-06T19:40+00:00"
+   "last_seen": "2026-12-07T00:07+00:00"
   },
   "2026_13_DAL_SEA": {
    "game_id": "2026_13_DAL_SEA",
@@ -14883,7 +14936,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-06T19:40+00:00"
+   "last_seen": "2026-12-07T00:07+00:00"
   }
  }
 }
