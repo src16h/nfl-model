@@ -14298,7 +14298,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -3.5,
+    "total": 38.5,
+    "margin": 1.0,
+    "points": 77.0
+   },
    "last_seen": "2026-12-06T19:40+00:00"
   },
   "2026_13_MIA_DEN": {
@@ -14548,7 +14553,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 6.5,
+    "total": 44.5,
+    "margin": 13.0,
+    "points": 47.0
+   },
    "last_seen": "2026-12-06T19:40+00:00"
   },
   "2026_13_BUF_NE": {
@@ -14677,7 +14687,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -8.5,
+    "total": 44.5,
+    "margin": 2.0,
+    "points": 50.0
+   },
    "last_seen": "2026-12-06T19:40+00:00"
   },
   "2026_13_HOU_PIT": {
@@ -14806,7 +14821,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -2.5,
+    "total": 36.5,
+    "margin": 3.0,
+    "points": 23.0
+   },
    "last_seen": "2026-12-07T00:07+00:00"
   },
   "2026_13_DAL_SEA": {
@@ -14936,7 +14956,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-07T00:07+00:00"
+   "last_seen": "2026-12-07T13:07+00:00"
   }
  }
 }

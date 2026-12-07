@@ -20694,7 +20694,7 @@
   {
    "game_id": "2026_13_PHI_ARI",
    "week": 13,
-   "state": "locked",
+   "state": "final",
    "kickoff": "2026-12-06T16:05:00-05:00",
    "away": "PHI",
    "home": "ARI",
@@ -23287,7 +23287,9 @@
      "period": null,
      "at": "2026-12-06T19:40+00:00"
     }
-   }
+   },
+   "final_home": 39,
+   "final_away": 38
   },
   {
    "game_id": "2026_13_MIA_DEN",
@@ -25586,7 +25588,7 @@
   {
    "game_id": "2026_13_CAR_MIN",
    "week": 13,
-   "state": "locked",
+   "state": "final",
    "kickoff": "2026-12-06T16:25:00-05:00",
    "away": "CAR",
    "home": "MIN",
@@ -28204,12 +28206,14 @@
      "period": null,
      "at": "2026-12-06T19:40+00:00"
     }
-   }
+   },
+   "final_home": 30,
+   "final_away": 17
   },
   {
    "game_id": "2026_13_BUF_NE",
    "week": 13,
-   "state": "locked",
+   "state": "final",
    "kickoff": "2026-12-06T16:25:00-05:00",
    "away": "BUF",
    "home": "NE",
@@ -30735,12 +30739,14 @@
    },
    "flags": {},
    "shadow_flags": {},
-   "alt_flags": {}
+   "alt_flags": {},
+   "final_home": 26,
+   "final_away": 24
   },
   {
    "game_id": "2026_13_HOU_PIT",
    "week": 13,
-   "state": "upcoming",
+   "state": "final",
    "kickoff": "2026-12-06T20:20:00-05:00",
    "away": "HOU",
    "home": "PIT",
@@ -33236,7 +33242,9 @@
    },
    "flags": {},
    "shadow_flags": {},
-   "alt_flags": {}
+   "alt_flags": {},
+   "final_home": 13,
+   "final_away": 10
   },
   {
    "game_id": "2026_13_DAL_SEA",
@@ -33250,9 +33258,9 @@
    "proj_away": 22.1,
    "margin": 7.0,
    "total": 51.1,
-   "win_prob_home": 73.2,
+   "win_prob_home": 73.1,
    "margin_range": [
-    -8.0,
+    -7.0,
     23.0
    ],
    "model_line": "SEA -4.9",
@@ -33309,7 +33317,7 @@
    "over_prob": 52.0,
    "qb_home": "Sam Darnold",
    "qb_away": "Dak Prescott",
-   "weather": "42\u00b0F, wind 5 mph (gusts 16), 2% rain",
+   "weather": "42\u00b0F, wind 5 mph (gusts 15), 2% rain",
    "wx_flag": null,
    "why_margin": [
     {
@@ -33434,9 +33442,9 @@
     }
    ],
    "notes": [],
-   "ml_home": -329.0,
-   "ml_away": 265.0,
-   "win_sigma": 11.28,
+   "ml_home": -296.0,
+   "ml_away": 241.0,
+   "win_sigma": 11.32,
    "team_totals": {
     "home": {
      "mean": 28.4,
@@ -33575,9 +33583,9 @@
      "edge_text": "0.4"
     },
     "moneyline": {
-     "pick": "DAL +265",
+     "pick": "DAL +241",
      "side": "DAL",
-     "odds": "+265",
+     "odds": "+241",
      "edge": 0.0,
      "edge_text": "0.0%",
      "model_pct": 27,
@@ -33593,9 +33601,9 @@
      "line": -1.0,
      "label": "SEA -1",
      "was": "SEA -7",
-     "p": 71.3,
+     "p": 71.4,
      "push": 0.6,
-     "p_before": 46.9,
+     "p_before": 47.0,
      "wong": true
     },
     {
@@ -33606,9 +33614,9 @@
      "line": 13.0,
      "label": "DAL +13",
      "was": "DAL +7",
-     "p": 67.2,
+     "p": 67.1,
      "push": 0.4,
-     "p_before": 49.9,
+     "p_before": 49.8,
      "wong": false
     },
     {
@@ -35507,7 +35515,7 @@
       "label": "Over 2.5 receptions",
       "main": 4.5,
       "main_src": "book",
-      "p": 85.8
+      "p": 85.5
      },
      {
       "kind": "player",
@@ -35521,14 +35529,14 @@
       "label": "Over 5.5 receptions",
       "main": 7.5,
       "main_src": "book",
-      "p": 74.8
+      "p": 74.7
      }
     ],
-    "p": 50.9,
-    "p_sim": 53.5,
-    "pi": 53.9,
-    "fair": "-104",
-    "bet_at": "+110",
+    "p": 50.0,
+    "p_sim": 53.3,
+    "pi": 53.7,
+    "fair": "+100",
+    "bet_at": "+114",
     "types_off": [
      "QB_pass_att",
      "QB_pass_cmp",
