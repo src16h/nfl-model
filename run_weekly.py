@@ -809,9 +809,16 @@ def build_alt_parlay(game, side_sims, main_lines=None, team_legs=(), need_team=F
     # calibration, so the ticket's chance moves toward its record on the log-odds scale, fading in with the sample
     raw = pj
     try:
-        ap = (json.loads((OUT / "latest.json").read_text()).get("tracking") or {}).get("alt_parlays") or {}
-        ap = ((ap.get("by_v") or {}).get(str(cfg["v"])) or {}) if cfg["v"] == ALT_VERSION else \
-            ((json.loads((OUT / "latest.json").read_text()).get("tracking") or {}).get("alt_ladder") or {})   # each build learns from its own record
+        tr_ = json.loads((OUT / "latest.json").read_text()).get("tracking") or {}
+        if cfg["v"] == ALT_VERSION:
+            # Dec 8 2026: the mixed ticket (team + player legs) learns from its own record, not the player-only
+            # ticket's at half strength: alt_mix v2 said 53.6%, hit 40.0% over 20 (all 29: 51.6 / 41.4), past the
+            # 8-point / 20-ticket recalibration bar; its record already includes its team legs, so no player share
+            own = tr_.get("alt_mix" if need_team else "alt_parlays") or {}
+            ap = (own.get("by_v") or {}).get(str(cfg["v"])) or {}
+            share = 1.0 if need_team else share
+        else:
+            ap = tr_.get("alt_ladder") or {}                                   # each build learns from its own record
         n_, m_, a_ = ap.get("n") or 0, (ap.get("model") or 0) / 100, (ap.get("actual") or 0) / 100
         if n_ >= 10 and 0 < m_ < 1 and 0 < a_ < 1:
             shift = (np.log(a_ / (1 - a_)) - np.log(m_ / (1 - m_))) * n_ / (n_ + C.ALT_TICKET_K) * share

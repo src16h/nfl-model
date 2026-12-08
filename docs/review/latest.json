@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T10:17+00:00",
+ "generated_at": "2026-12-08T11:54+00:00",
  "sports": {
   "NFL": {
-   "age_h": 11.2,
+   "age_h": 12.8,
    "credits_left": 354,
    "odds_source": "odds_api",
    "records": [
@@ -985,7 +985,7 @@
    }
   },
   "NHL": {
-   "age_h": 8.0,
+   "age_h": 9.6,
    "credits_left": 326,
    "odds_source": "odds_api",
    "records": [
@@ -1608,7 +1608,7 @@
    }
   },
   "NBA": {
-   "age_h": 8.6,
+   "age_h": 10.2,
    "credits_left": 332,
    "odds_source": "odds_api",
    "records": [
@@ -2371,7 +2371,7 @@
    }
   },
   "CFB": {
-   "age_h": 19.9,
+   "age_h": 21.6,
    "credits_left": 455,
    "odds_source": "espn",
    "records": [
@@ -2718,7 +2718,7 @@
    }
   },
   "Soccer": {
-   "age_h": 20.6,
+   "age_h": 22.2,
    "credits_left": 382,
    "odds_source": "odds_api",
    "records": [
@@ -3443,11 +3443,11 @@
   }
  ],
  "changes_7d": {
-  "NFL": 0,
-  "NHL": 0,
-  "NBA": 0,
-  "CFB": 0,
-  "Soccer": 0
+  "NFL": 3,
+  "NHL": 1,
+  "NBA": 1,
+  "CFB": 1,
+  "Soccer": 1
  },
  "diagnoses": [
   {

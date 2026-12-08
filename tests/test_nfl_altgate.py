@@ -48,4 +48,6 @@ def test_held_type_needs_fresh_weeks(monkeypatch):
 
 def test_anchor_by_stat():
     assert altcal.anchor_share("pass_yds") == 0.75 and altcal.anchor_share("rush_yds") == 0.75
-    assert altcal.anchor_share("rec_yds") == 0.5 and altcal.anchor_share("rec") == 0.0
+    assert altcal.anchor_share("rec_yds") == 0.5
+    assert altcal.anchor_share("rec") == 0.5                                       # Dec 8 2026: receptions halfway
+    assert altcal.anchor_share("pass_cmp") == 0.0 and altcal.anchor_share("carries") == 0.0

@@ -324,7 +324,11 @@ ALT_LEG_RANGE = (0.70, 0.92)       # single-leg chance window ("alt down" lines)
 # only), yardage legs in the 70-92% window: log loss 0.627 -> 0.583, said 78.7 / hit 71.3 -> said 76.8 / hit 73.4;
 # QB passing gap -11.4 -> -6.8 points, RB rushing -14.9 -> -9.2. 0.75 tested better still (0.562); halfway is the step.
 ALT_BOOK_ANCHOR = 0.5
-ALT_ANCHOR_STATS = ("pass_yds", "rush_yds", "rec_yds")
+# Dec 8 2026 (weekly review): receptions join, halfway (ALT_BOOK_ANCHOR). tools/alt_rec_anchor_check.py, weeks 8-13, leg
+# calibration refit on earlier weeks only, the same 610 alt-down receptions rungs: log loss 0.6500 -> 0.6063, better in 5
+# of 5 weeks (0.75: 0.6179, 4 of 5); eligible legs said 78.2 hit 76.3 -> said 77.3 hit 79.4. Ticket legs where the
+# model's median sat 2+ catches above the book's main: 12 legs said 87.2 hit 66.7 (week 13 receptions legs 21: 83.1 / 61.9).
+ALT_ANCHOR_STATS = ("pass_yds", "rush_yds", "rec_yds", "rec")
 # Dec 1 2026 (weekly review): passing and rushing yards 0.75 of the way. Walk-forward weeks 6-11 on every alt-down step
 # (leg calibration refit on earlier weeks only, tools/alt_anchor_check.py): QB log loss 0.6501 -> 0.6400 (better in 6
 # of 6 weeks; eligible lines said 76.4 hit 68.5 -> said 75.8 hit 72.8), RB 0.6620 -> 0.6446 (5 of 6; 77.8 / 69.2 ->

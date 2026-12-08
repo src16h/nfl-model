@@ -56,6 +56,7 @@ def line(name, rows, pkey="p", hkey="hit"):
     return f"{name}: n={n} said {100*s:.1f} hit {100*h:.1f} gap {100*(h-s):+.1f} z {z(h,s,n):+.2f}"
 
 G = [t for t in tickets if t["graded"]]
+LAST = max((t["wk"] for t in G), default=0)  # the latest graded week ("recent" columns; was hard-coded to week 11)
 print("tickets built", len(tickets), "graded", len(G))
 for kind in ("alt_parlay", "alt_mix", "alt_ladder"):
     T = [t for t in G if t["kind"] == kind]
@@ -73,14 +74,14 @@ ALL = G
 print("\n== legs (alt_parlay tickets, every graded leg incl. tickets with ungraded legs)")
 legs = [l for t in tickets if t["kind"] == "alt_parlay" for l in t["legs"] if l["hit"] is not None]
 print(line("legs", legs))
-print(line("legs wk11", [l for t in tickets if t["kind"] == "alt_parlay" and t["wk"] == 11 for l in t["legs"] if l["hit"] is not None]))
+print(line(f"legs wk{LAST}", [l for t in tickets if t["kind"] == "alt_parlay" and t["wk"] == LAST for l in t["legs"] if l["hit"] is not None]))
 print("\n== legs by type, all ticket kinds")
 legs_all = [dict(l, wk=t["wk"], kind=t["kind"]) for t in tickets for l in t["legs"] if l["hit"] is not None]
 bt = collections.defaultdict(list)
 for l in legs_all:
     bt[l["typ"]].append(l)
 for k, v in sorted(bt.items(), key=lambda kv: -len(kv[1])):
-    print("  ", line(k, v), "| wk11:", line("", [x for x in v if x["wk"] == 11]))
+    print("  ", line(k, v), f"| wk{LAST}:", line("", [x for x in v if x["wk"] == LAST]))
 print("\n== legs by said band")
 for lo, hi in ((0.6, .75), (.75, .8), (.8, .85), (.85, .9), (.9, 1.01)):
     print("  ", line(f"{lo}-{hi}", [l for l in legs_all if lo <= l["p"] < hi]))
@@ -102,7 +103,7 @@ for n in sorted({len(t["legs"]) for t in G}):
     print("  ", line(f"{n} legs", T), "| alt_parlay:", line("", [t for t in T if t["kind"] == "alt_parlay"]))
 T4 = [t for t in G if len(t["legs"]) >= 4]
 print("  ", line("4+ legs all kinds", T4)); print("  ", line("4+ legs since wk10", [t for t in T4 if t["wk"] >= 10]))
-print("  ", line("4+ legs wk11", [t for t in T4 if t["wk"] == 11]))
+print("  ", line(f"4+ legs wk{LAST}", [t for t in T4 if t["wk"] == LAST]))
 print("\n== tickets by fair price")
 for lo, hi in ((-999, -120), (-120, 100), (100, 125), (125, 999)):
     T = [t for t in G if t["fair"] and lo <= float(str(t["fair"]).replace("+", "")) < hi]
