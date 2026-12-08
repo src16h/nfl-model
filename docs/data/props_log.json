@@ -281161,7 +281161,13 @@
    "first_lean": "Over",
    "logged_at": "2026-12-06T19:40+00:00",
    "updated_at": "2026-12-07T23:07+00:00",
-   "result": null,
+   "result": {
+    "actual": 0.0,
+    "outcome": "Under",
+    "lean_result": "loss",
+    "profit": -1.0,
+    "graded_at": "2026-12-08T13:07+00:00"
+   },
    "flag": null,
    "td_flag": null,
    "shadow": null,
@@ -281639,7 +281645,13 @@
    "first_lean": null,
    "logged_at": "2026-12-06T19:40+00:00",
    "updated_at": "2026-12-07T23:07+00:00",
-   "result": null,
+   "result": {
+    "actual": 0.0,
+    "outcome": "Under",
+    "lean_result": null,
+    "profit": 0.0,
+    "graded_at": "2026-12-08T13:07+00:00"
+   },
    "flag": null,
    "td_flag": null,
    "shadow": null,
@@ -282469,7 +282481,13 @@
    "first_lean": null,
    "logged_at": "2026-12-06T19:40+00:00",
    "updated_at": "2026-12-07T23:07+00:00",
-   "result": null,
+   "result": {
+    "actual": 0.0,
+    "outcome": "Under",
+    "lean_result": null,
+    "profit": 0.0,
+    "graded_at": "2026-12-08T13:07+00:00"
+   },
    "flag": null,
    "td_flag": null,
    "shadow": null,
