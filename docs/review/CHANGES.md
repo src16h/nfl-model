@@ -56,7 +56,7 @@ Watch:
 - NHL saves calibration 50.1 / 34.0 (803), blocked. Lean records losing (NHL ml -12.6%, totals -10.9%; NBA totals -11.9%; CFB totals -19.6%; Soccer Championship totals -20.8%): leans, not bets (calibration above).
 - Soccer: Understat not re-read this week (the latest Soccer run log has no Understat warning, but that run may have used the cache); shot-based xG after Nov 1 until it is confirmed back.
 - Credits: a paid key (more than 500 a month) is still the real fix for NFL, NHL and NBA.
-- Owner: Hard Rock vs DraftKings Predictions (Bettability above).
+- Settled Dec 9: the owner confirmed he bets on Hard Rock. The scheduled review prompt now says Hard Rock and checks legs against Hard Rock's ladders; Kalshi / DraftKings Predictions numbers are no longer needed.
 
 ## 2026-12-01 (weekly review)
 Quiet week for data: NFL, NHL and NBA keys ran out of odds credits (NFL Nov 21, NBA Nov 23, NHL Nov 24), so no NFL, NHL
