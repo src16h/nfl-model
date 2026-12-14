@@ -16651,10 +16651,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-14T23:07+00:00",
+     "src": "live:hardrockbet",
+     "spread": 5.5,
+     "total": 37.0,
+     "m": 5.4,
+     "t": 36.5,
+     "edge_s": -0.1,
+     "edge_t": -0.5,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-14T13:07+00:00"
+   "last_seen": "2026-12-14T23:07+00:00"
   }
  }
 }
