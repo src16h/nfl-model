@@ -42,8 +42,12 @@ def fit(targets, rho, start=(1.4, 1.1)):
     return M.grid(lh, la, rho), lh, la, math.sqrt(res.fun / max(len(targets), 1))
 
 
-def from_sharp(sh, rho, use_ah=True):
-    """sh: the sharp book record (American odds). None when Pinnacle has no 1X2."""
+def from_sharp(sh, rho, use_ah=True, need_total=True):
+    """sh: the sharp book record (American odds). None when Pinnacle has no 1X2, or no total (Dec 15 2026): fitted on the
+    1X2 alone the grid's chance of 3+ goals runs 10 points under Pinnacle's own (1,807 closing lines; 8.8 under with a
+    handicap but no total), so every total, team total and BTTS read off it would be wrong."""
+    if need_total and not (sh and sh.get("total") is not None and sh.get("over_odds") and sh.get("under_odds")):
+        return None
     if not (sh and sh.get("ml_home") and sh.get("ml_draw") and sh.get("ml_away")):
         return None
     ph, _, pa = nv(sh["ml_home"], sh["ml_draw"], sh["ml_away"])
@@ -81,7 +85,7 @@ def _check():
             errs.append(100 * (M.cover(M.ah(x["G"], float(m.AHCh))) - real))
             sh2 = {k: sh[k] for k in ("ml_home", "ml_draw", "ml_away")}
             sh2.update({"ah_home": float(m.AHCh), "ah_home_odds": am(m.PCAHH), "ah_away_odds": am(m.PCAHA)})
-            y = from_sharp(sh2, rho)
+            y = from_sharp(sh2, rho, need_total=False)
             tot_errs.append(100 * (M.cover(M.total(y["G"], 2.5)) - nv(sh["over_odds"], sh["under_odds"])[0]))
     e, t = np.array(errs), np.array(tot_errs)
     print(f"AH from 1X2 + total: {len(e)} matches, mean abs error {np.abs(e).mean():.2f} pts, bias {e.mean():+.2f}, 90th pct {np.percentile(np.abs(e), 90):.2f}")

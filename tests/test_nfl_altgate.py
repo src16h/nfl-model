@@ -51,3 +51,11 @@ def test_anchor_by_stat():
     assert altcal.anchor_share("rec_yds") == 0.5
     assert altcal.anchor_share("rec") == 0.5                                       # Dec 8 2026: receptions halfway
     assert altcal.anchor_share("pass_cmp") == 0.0 and altcal.anchor_share("carries") == 0.0
+
+
+def test_thin_type_that_clearly_misses_stays_off():
+    """Dec 15 2026: completions / attempts Over read as allowed once old weeks left the window."""
+    assert altcal.allowed({"QB_pass_cmp": {"n": 65, "model": 77.5, "actual": 50.8}}, "QB_pass_cmp") is False
+    assert altcal.allowed({"QB_pass_att": {"n": 37, "model": 75.6, "actual": 51.4}}, "QB_pass_att") is False
+    assert altcal.allowed({"TE_rec_yds": {"n": 70, "model": 75.9, "actual": 71.4}}, "TE_rec_yds") is True      # within luck
+    assert altcal.allowed({"QB_pass_att": {"n": 12, "model": 75.6, "actual": 41.7}}, "QB_pass_att") is True     # too few to say

@@ -312,6 +312,8 @@ ALT_PARLAY_LEGS = 3                # preferred number of legs (Oct 26 2026: was 
 ALT_PARLAY_SIZES = (3, 4)          # tried in this order
 ALT_TYPE_WEEKS = 4                 # leg-type gate (altcal.type_table): recent graded weeks it looks at
 ALT_TYPE_MIN_N = 80                # alt lines graded before a type can be shut off
+ALT_TYPE_THIN_N = 20               # under ALT_TYPE_MIN_N lines a type stays off only if 20+ lines miss by z <= -2 (Dec 15 2026)
+ALT_TYPE_THIN_Z = -2.0
 ALT_TYPE_MAX_MISS = 3.0            # shut off a leg type hitting more than this many points below the model
 ALT_NO_QUESTIONABLE = True         # Questionable players: 56% real vs 80% model on alt legs, weeks 5-7
 ALT_BOOK_MAIN_ONLY = True          # legs only for players with a posted book line (model-only lines: 65% vs 77%)

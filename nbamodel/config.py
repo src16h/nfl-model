@@ -65,7 +65,12 @@ USAGE_POW = 1.15
 PTS_VAR_A = 1.6                  # points spread: variance = A x mean + mean^2 / DISP (fit Oct 30 2026)
 LINK = {"pts": 1.0, "ast": 0.7, "fg3m": 0.8, "reb": 0.5}   # how much each stat follows the simulated team score
 DISP = {"pts": 5.0, "reb": 8.0, "ast": 6.0, "fg3m": 4.0}   # gamma-Poisson size; fit Oct 30 2026 by tools/nba_props_check.py (2025-26 nights)
-INJ_PLAY = {"out": 0.0, "doubtful": 0.15, "questionable": 0.55, "probable": 0.95, "day-to-day": 0.75}
+INJ_PLAY = {"out": 0.0, "doubtful": 0.15, "questionable": 0.55, "probable": 0.95, "day-to-day": 0.68, "suspen": 0.0}
+# day-to-day was 0.75: 192 listed, 60% played (Dec 15 2026 review, moved halfway); suspended players were read as 0.75 (0 of 4 played)
+# Chance to play for someone NOT on the report (props.dress_x: 1, share of the last 5 team games, played the last one,
+# usual minutes / 10). Fit on the graded nights through Dec 13 2026; check with tools/nba_minutes_check.py
+DRESS_COEF = (-3.695, 2.932, 1.026, 1.484)
+ALT_FIX_SINCE = "2026-12-15"     # alt tickets learn their correction from tickets built on or after this date
 PROP_PLAY_MIN = 0.07
 PROP_PLAY_MAX = 0.12
 BLOCKED = set()

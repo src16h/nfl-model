@@ -160,3 +160,14 @@ def test_bad_input_is_refused(tmp_path, monkeypatch, bad):
 
 def test_price_without_a_sign_is_read_as_plus(tmp_path, monkeypatch):
     assert PM.load_prices(_log(tmp_path, monkeypatch, PRICE="135"))[0]["price"] == "+135"
+
+
+# ---- NHL goalies ----------------------------------------------------------------------------------------
+def test_nhl_saves_only_for_the_goalie_who_started():
+    import pandas as pd
+    import run_nhl as N
+    g = pd.DataFrame([{"game_id": 1, "hs": 3, "as": 2, "end": "REG"}])
+    base = {"game_id": 1, "sog": 0, "goals": 0, "assists": 0, "pos": "G"}
+    pg = pd.DataFrame([{**base, "pid": 10, "saves": 25, "toi": 60.0, "starter": 1.0}, {**base, "pid": 11, "saves": 0, "toi": 0.0, "starter": 0.0},
+                       {**base, "pid": 12, "saves": 4, "toi": 12.0, "starter": 0.0}])
+    assert N.build_results(g, pg, {1})["1"]["p"] == {"10": [25]}

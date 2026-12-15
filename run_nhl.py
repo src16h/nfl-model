@@ -178,6 +178,10 @@ def build_results(games_t, pg, ids):
     for g in gt.to_dict("records"):
         st = {}
         for p in by.get(g["game_id"], pd.DataFrame()).to_dict("records"):
+            # Dec 15 2026: only the goalie who started. A backup who never left the bench was graded as 0 saves (263 of 898,
+            # and 57 in relief), which made saves look 16 points off; a book voids the bet when its goalie doesn't start.
+            if p["pos"] == "G" and not (p.get("starter") == 1 or (p.get("toi") or 0) >= 55):
+                continue
             st[str(p["pid"])] = [int(p["saves"])] if p["pos"] == "G" else [int(p["sog"]), int(p["goals"]), int(p["assists"]), int(p["goals"] + p["assists"])]
         out[str(g["game_id"])] = {"h": int(g["hs"]), "a": int(g["as"]), "end": g["end"], "p": st}
     return out

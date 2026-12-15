@@ -235,6 +235,13 @@ def allowed(table, g):
         said = sum(v[0] * v[1] for v in fresh) / n
         hit = sum(v[0] * v[2] for v in fresh) / n
         return hit >= said - C.ALT_TYPE_MAX_MISS
-    if not t or t["n"] < C.ALT_TYPE_MIN_N:
+    if not t:
         return True
+    if t["n"] < C.ALT_TYPE_MIN_N:
+        # Dec 15 2026: a thin record lets a type through unless it already misses by more than luck. Completions Over
+        # (65 lines said 77.5, hit 50.8) and attempts Over (37: 75.6 / 51.4) had slid back under ALT_TYPE_MIN_N as old
+        # weeks left the window, and read as allowed again.
+        s_ = t["model"] / 100
+        z = (t["actual"] / 100 - s_) / float(np.sqrt(max(s_ * (1 - s_), 1e-9) / max(t["n"], 1)))
+        return not (t["n"] >= C.ALT_TYPE_THIN_N and z <= C.ALT_TYPE_THIN_Z)
     return t["actual"] >= t["model"] - C.ALT_TYPE_MAX_MISS

@@ -106,6 +106,20 @@ def _alt_rows(ev, b):
     return rows
 
 
+SHARP_BOOK_SUM = (0.98, 1.10)         # a real 1X2 price's implied chances add to about 1.02-1.09
+
+
+def real_sharp(sh):
+    """False when a sharp 1X2 isn't a price anyone could bet (Dec 15 2026). Days before kickoff the Betfair exchange's
+    order book is nearly empty (-2500 / -1000 / -1000, implied chances adding to 2.8), which the no-vig step turned into
+    about 33% for every side: 16 of 39 soccer match-result plays and shadow plays were "value" against that."""
+    o = [sh.get(k) for k in ("ml_home", "ml_draw", "ml_away")] if sh else []
+    if not o or not all(o):
+        return not sh or not any(o)                  # no 1X2 at all: nothing to judge here
+    s = sum(100 / (x + 100) if x > 0 else -x / (-x + 100) for x in map(float, o))
+    return SHARP_BOOK_SUM[0] <= s <= SHARP_BOOK_SUM[1]
+
+
 def _best_book(ev):
     """Bet book: first book in our preference list (Hard Rock first) that has the 1X2; spreads/totals filled from the
     next books if missing. Pinnacle (else the Betfair exchange) is kept separately as the sharp reference."""
@@ -114,7 +128,10 @@ def _best_book(ev):
     for k in C.SHARP_BOOKS:
         if k in books:
             r = _parse(ev, books[k])
-            sharp = {x: r[x] for x in r if x not in ("event", "commence", "home", "away")}
+            sh_ = {x: r[x] for x in r if x not in ("event", "commence", "home", "away")}
+            if not real_sharp(sh_):
+                continue
+            sharp = sh_
             break
     bet_books = [k for k in C.ODDS_BOOKS if k not in C.SHARP_BOOKS]
     order = [k for k in bet_books if k in books] + [k for k in books if k not in C.ODDS_BOOKS and k != SI.KALSHI]
@@ -153,6 +170,9 @@ def run(games, state_path, now):
     if state.get("day") != today:
         state.update({"day": today, "spent_today": 0})
     lines = state.setdefault("lines", {})              # "league|away@home" -> record
+    for rec_ in lines.values():                        # empty exchange books saved before Dec 15 2026
+        if rec_.get("sharp") and not real_sharp(rec_["sharp"]):
+            rec_.pop("sharp")
     pulled = state.setdefault("pulled", {})            # league -> iso time
     key = C.odds_key()
     status = {"source": "none", "spent": 0}

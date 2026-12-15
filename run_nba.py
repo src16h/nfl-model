@@ -396,6 +396,8 @@ def tracking(history_days, results):
         return {"n": len(rows), "hits": sum(a["hit"] for a in rows),
                 "model": r(np.mean([a["p"] for a in rows])) if rows else None,
                 "money": PM.summary(rows),             # units at the bet-at and fair prices (parlaymoney.py, Nov 11 2026)
+                "since_fix": (lambda q: {"n": len(q), "hits": sum(a["hit"] for a in q), "model": r(np.mean([a["p"] for a in q])) if q else None})(
+                    [a for a in rows if a["date"] >= C.ALT_FIX_SINCE]),
                 "recent": sorted(rows, key=lambda x: x["date"], reverse=True)[:20]}
     cal = {}
     for st, rows in calib.items():
@@ -699,6 +701,8 @@ def main():
             log.warning(f"alt lines skipped for {a}@{h}: {e}")
         # players
         info, arrs = {}, {}
+        for t in (h, a):
+            P.set_dress(lineups[t], set(book_props.get(str(g["game_id"]), {})))
         for t, side in ((h, "H"), (a, "A")):
             for p in lineups[t]:
                 info[p["pid"]] = p

@@ -57,12 +57,21 @@ def player_table(pg: pd.DataFrame, games: pd.DataFrame, asof):
     recent["wm"] = C.MIN_DECAY ** recent["k"]
     em = (recent["wm"] * recent["min"]).groupby(recent["pid"]).sum() / recent["wm"].groupby(recent["pid"]).sum()
     starts = recent[recent["k"] < 5].groupby("pid")["starter"].mean()
+    # how many of his team's last 5 games (since he joined, this season) he played in: the chance-to-play inputs
+    tail = {t: list(x.sort_values("start_dt").drop_duplicates("game_id")[["game_id", "start_dt", "season"]].itertuples(index=False))
+            for t, x in p.groupby("team")}
+    was_in = set(zip(played["pid"], played["game_id"]))
+    joined = played.groupby(["pid", "team"])["start_dt"].min().to_dict()
     out = []
     for pid, row in sums.iterrows():
         lr = last.loc[pid]
+        tl = tail.get(lr["team"], [])
+        tl = [x for x in tl if x.season == tl[-1].season and x.start_dt >= joined.get((pid, lr["team"]), x.start_dt)][-5:]
+        seen = [(pid, x.game_id) in was_in for x in tl]
         pr = pos_rate.get(POSG.get(lr["pos"], "F"), pos_rate.get("F"))
         rec = {"pid": str(pid), "name": lr["name"], "team": lr["team"], "pos": lr["pos"], "last": lr["start_dt"],
-               "exp_min": float(em.get(pid, 0.0)), "start_rate": float(starts.get(pid, 0.0))}
+               "exp_min": float(em.get(pid, 0.0)), "start_rate": float(starts.get(pid, 0.0)),
+               "in5": sum(seen), "of5": len(seen), "in_last": bool(seen[-1]) if seen else True}
         for s in BASE:
             rec[f"r_{s}"] = (row[f"w_{s}"] + C.PRIOR_MIN * pr[s]) / (row["w_min"] + C.PRIOR_MIN)
         rec["val_pm"] = (row["w_gs"] + C.VAL_PRIOR_MIN * C.VAL_REPL) / (row["w_min"] + C.VAL_PRIOR_MIN)
@@ -74,6 +83,24 @@ def player_table(pg: pd.DataFrame, games: pd.DataFrame, asof):
                       tg[["away", "as", "start"]].rename(columns={"away": "team", "as": "pts"})]).sort_values("start")
     team_avg = rows.groupby("team")["pts"].apply(lambda s: float(s.tail(20).mean())).to_dict()
     return t, team_avg
+
+
+def dress_x(p):
+    """Inputs of the chance to play for someone not on the injury report: share of his team's last 5 games he played in
+    (two games of full attendance mixed in), whether he played the last one, usual minutes (to 30)."""
+    return [1.0, (p.get("in5", 5) + 2.0) / (p.get("of5", 5) + 2.0), float(p.get("in_last", True)), min(p["exp_min"], 30.0) / 10.0]
+
+
+def set_dress(lineup, posted=()):
+    """Chance to play for players who aren't on the injury report (Dec 15 2026). Bench players the coach has been
+    sitting were counted as certain to play: about 26 minutes a team per game went to players who never got in, so the
+    ones who did play ran under their real numbers. A player with a posted book line tonight is taken as playing."""
+    for p in lineup:
+        if p.get("status") or norm_name(p["name"]) in posted:
+            p["dress"] = 1.0
+        else:
+            p["dress"] = float(1 / (1 + np.exp(-np.dot(dress_x(p), C.DRESS_COEF))))
+    return lineup
 
 
 def roster(table, team, asof, injuries=None, last_team_game=None):
@@ -105,7 +132,7 @@ def team_players(sim, side, players, team_avg, rng):
     margin = (sim["FH"] - sim["FA"]) * (1 if side == "H" else -1)
     tot = sim["FH"] + sim["FA"]
     exp_min = np.array([p["exp_min"] for p in players])
-    avail = rng.random((n, k)) < np.array([p["avail"] for p in players])
+    avail = rng.random((n, k)) < np.array([p["avail"] * p.get("dress", 1.0) for p in players])
     mins = exp_min * avail * np.clip(rng.normal(1.0, C.MIN_SD, (n, k)), 0.4, 1.6)
     starter = np.array([p["start_rate"] >= 0.5 or p["exp_min"] >= 28 for p in players])
     blow = np.clip(np.abs(margin) - C.BLOWOUT_START, 0, None)[:, None] * C.BLOWOUT_PER_PT
@@ -291,6 +318,7 @@ def alt_parlay(arrs, info, game, book, team_legs=(), need_team=False):
     raw = pj
     try:                                                 # ticket chance moves toward its own graded record (as NHL)
         tr = (json.loads((data / "latest.json").read_text()).get("tracking") or {}).get("alt_mix" if need_team else "alt") or {}
+        tr = tr.get("since_fix") or {}                   # only tickets built since the Dec 15 2026 chance-to-play fix
         n_, m_ = tr.get("n") or 0, (tr.get("model") or 0) / 100
         a_ = (tr.get("hits") or 0) / n_ if n_ else 0
         if n_ >= 10 and 0 < m_ < 1 and 0 < a_ < 1:
