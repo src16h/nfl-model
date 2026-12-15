@@ -51,6 +51,8 @@ Watch:
 - NHL projected starter was right in 64% of graded team-games; a confirmed-starter source would help the model.
 - NHL shots Unders closing value -4.2% over 17 (bar 30). NHL saves / lean records as before.
 - NFL anytime-TD bins: lowest 6.1 / 10.4 (337), top 69.7 / 80.0 (30); no TD prices. CFB receptions / receiving yards +6.2 / +5.3 (box-score gap). NFL weather Overs 187: 48.3 / 42.2. Soccer Championship totals leans -17.6%.
+- NFL prop plays can't happen as the rules stand (this run's log): with the calibration shrink, rushing Unders need an 18-point gap (cap 15) and receiving-yards Unders 28 (cap 10); Overs, receptions and passing Unders are gated off. Season plays were rushing Unders 16-9 (+20%) and receiving Unders 22-12 (+22%), none since week 6, but every lean is only +2.7% and -0.4%, and no NFL prop has a closing price, so RULES.md doesn't allow loosening. Because no plays means no closing prices, this won't clear by itself: owner's call.
+- Soccer: Understat still failing for EPL and La Liga (Dec 15 run log); shot-based xG since Nov 1.
 - Credits: a paid key is still the real fix for NFL, NHL and NBA.
 
 ## 2026-12-08 (weekly review)
