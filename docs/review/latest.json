@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T12:04+00:00",
+ "generated_at": "2026-12-16T04:45+00:00",
  "sports": {
   "NFL": {
-   "age_h": 0.1,
-   "credits_left": 196,
+   "age_h": 5.6,
+   "credits_left": 194,
    "odds_source": "odds_api",
    "records": [
     {
@@ -420,7 +420,7 @@
    "said_vs_hit": [
     {
      "what": "tds / Anytime TD",
-     "n": 2395,
+     "n": 2397,
      "said": 23.5,
      "hit": 24.4,
      "gap": 0.9,
@@ -428,15 +428,15 @@
     },
     {
      "what": "tds / Anytime TD / bins / 0",
-     "n": 338,
-     "said": 6.1,
-     "hit": 10.4,
-     "gap": 4.3,
-     "z": 3.3
+     "n": 339,
+     "said": 6.2,
+     "hit": 10.3,
+     "gap": 4.1,
+     "z": 3.13
     },
     {
      "what": "tds / Anytime TD / bins / 1",
-     "n": 794,
+     "n": 795,
      "said": 15.1,
      "hit": 14.6,
      "gap": -0.5,
@@ -476,7 +476,7 @@
     },
     {
      "what": "tds / 2+ TDs",
-     "n": 2157,
+     "n": 2159,
      "said": 4.6,
      "hit": 4.1,
      "gap": -0.5,
@@ -484,7 +484,7 @@
     },
     {
      "what": "tds / 2+ TDs / bins / 0",
-     "n": 1888,
+     "n": 1890,
      "said": 2.8,
      "hit": 2.3,
      "gap": -0.5,
@@ -669,10 +669,10 @@
     {
      "what": "alt_leg_types / QB passing yards Over",
      "n": 132,
-     "said": 74.1,
+     "said": 74.2,
      "hit": 74.2,
-     "gap": 0.1,
-     "z": 0.03
+     "gap": 0.0,
+     "z": 0.0
     },
     {
      "what": "alt_leg_types / RB rushing yards Over",
@@ -684,51 +684,51 @@
     },
     {
      "what": "alt_leg_types / TE receiving yards Over",
-     "n": 70,
-     "said": 75.9,
-     "hit": 71.4,
-     "gap": -4.5,
-     "z": -0.88
+     "n": 68,
+     "said": 75.7,
+     "hit": 72.1,
+     "gap": -3.6,
+     "z": -0.69
     },
     {
      "what": "alt_leg_types / QB pass attempts Under",
      "n": 67,
-     "said": 77.0,
+     "said": 77.1,
      "hit": 64.2,
-     "gap": -12.8,
-     "z": -2.49
+     "gap": -12.9,
+     "z": -2.51
     },
     {
      "what": "alt_leg_types / QB completions Under",
      "n": 92,
-     "said": 79.1,
+     "said": 79.2,
      "hit": 68.5,
-     "gap": -10.6,
-     "z": -2.5
+     "gap": -10.7,
+     "z": -2.53
     },
     {
      "what": "alt_leg_types / Receptions Under (any position)",
-     "n": 446,
-     "said": 83.4,
-     "hit": 80.5,
-     "gap": -2.9,
-     "z": -1.65
+     "n": 448,
+     "said": 83.3,
+     "hit": 80.6,
+     "gap": -2.7,
+     "z": -1.53
     },
     {
      "what": "alt_leg_types / WR receiving yards Over",
-     "n": 250,
+     "n": 259,
      "said": 75.1,
-     "hit": 75.6,
-     "gap": 0.5,
-     "z": 0.18
+     "hit": 75.7,
+     "gap": 0.6,
+     "z": 0.22
     },
     {
      "what": "alt_leg_types / Receptions Over (any position)",
-     "n": 149,
-     "said": 76.3,
-     "hit": 83.2,
-     "gap": 6.9,
-     "z": 1.98
+     "n": 155,
+     "said": 76.2,
+     "hit": 81.9,
+     "gap": 5.7,
+     "z": 1.67
     },
     {
      "what": "teasers (legs)",
@@ -1017,8 +1017,8 @@
    }
   },
   "NHL": {
-   "age_h": 0.1,
-   "credits_left": 219,
+   "age_h": 2.5,
+   "credits_left": 204,
    "odds_source": "odds_api",
    "records": [
     {
@@ -1636,12 +1636,12 @@
     "priced": 17,
     "same_line": 16,
     "missed_last_run": null,
-    "owed": 2
+    "owed": 3
    }
   },
   "NBA": {
-   "age_h": 0.1,
-   "credits_left": 226,
+   "age_h": 3.1,
+   "credits_left": 210,
    "odds_source": "odds_api",
    "records": [
     {
@@ -2403,8 +2403,8 @@
    }
   },
   "CFB": {
-   "age_h": 21.7,
-   "credits_left": 431,
+   "age_h": 6.4,
+   "credits_left": 419,
    "odds_source": "odds_api",
    "records": [
     {
@@ -2750,7 +2750,7 @@
    }
   },
   "Soccer": {
-   "age_h": 0.1,
+   "age_h": 9.4,
    "credits_left": 254,
    "odds_source": "odds_api",
    "records": [
@@ -3285,13 +3285,13 @@
    "sport": "NFL",
    "level": "high",
    "what": "said vs hit: alt_leg_types / QB pass attempts Under",
-   "why": "said 77.0%, hit 64.2% over 67 (z -2.49)"
+   "why": "said 77.1%, hit 64.2% over 67 (z -2.51)"
   },
   {
    "sport": "NFL",
    "level": "high",
    "what": "said vs hit: alt_leg_types / QB completions Under",
-   "why": "said 79.1%, hit 68.5% over 92 (z -2.5)"
+   "why": "said 79.2%, hit 68.5% over 92 (z -2.53)"
   },
   {
    "sport": "NHL",
@@ -3802,11 +3802,11 @@
    },
    "checks": {
     "projection": {
-     "n": 1108,
-     "actual_minus_model": 0.36,
-     "actual_minus_line": 0.07,
-     "over_rate_at_fair": 56.1,
-     "over_rate_z": 3.67
+     "n": 1109,
+     "actual_minus_model": 0.35,
+     "actual_minus_line": 0.06,
+     "over_rate_at_fair": 56.0,
+     "over_rate_z": 3.63
     },
     "calibration_p_raw": {
      "n": 25,
@@ -3914,20 +3914,20 @@
     "roi": -13.7
    },
    "leans_same_side": {
-    "n": 607,
-    "w": 323,
+    "n": 608,
+    "w": 324,
     "l": 284,
-    "pct": 53.2,
-    "units": -3.81,
-    "roi": -0.6
+    "pct": 53.3,
+    "units": -2.66,
+    "roi": -0.4
    },
    "checks": {
     "projection": {
-     "n": 1108,
-     "actual_minus_model": 0.36,
-     "actual_minus_line": 0.07,
-     "over_rate_at_fair": 56.1,
-     "over_rate_z": 3.67
+     "n": 1109,
+     "actual_minus_model": 0.35,
+     "actual_minus_line": 0.06,
+     "over_rate_at_fair": 56.0,
+     "over_rate_z": 3.63
     },
     "calibration_p_raw": {
      "n": 21,
@@ -3969,12 +3969,12 @@
       "roi": -13.7
      },
      "all_leans": {
-      "n": 607,
-      "w": 323,
+      "n": 608,
+      "w": 324,
       "l": 284,
-      "pct": 53.2,
-      "units": -3.81,
-      "roi": -0.6
+      "pct": 53.3,
+      "units": -2.66,
+      "roi": -0.4
      }
     },
     "price": {
@@ -4023,7 +4023,7 @@
    },
    "causes": [
     "Role / volume: lines over 2.5 did much worse (30.0% vs 63.6%). High lines are stars the market prices sharply; the model adds little there.",
-    "Projection bias: results ran 0.36 above the model's middle number on 1108 rec props, while the book's line missed by only +0.07. The model's level for rec is off; shift it up (or let the prop bias correction learn faster)."
+    "Projection bias: results ran 0.35 above the model's middle number on 1109 rec props, while the book's line missed by only +0.06. The model's level for rec is off; shift it up (or let the prop bias correction learn faster)."
    ],
    "based_on": "plays"
   },
@@ -4049,11 +4049,11 @@
    },
    "checks": {
     "projection": {
-     "n": 1116,
-     "actual_minus_model": 6.77,
-     "actual_minus_line": 4.53,
+     "n": 1117,
+     "actual_minus_model": 6.76,
+     "actual_minus_line": 4.52,
      "over_rate_at_fair": 52.2,
-     "over_rate_z": 1.5
+     "over_rate_z": 1.47
     },
     "calibration_p_raw": {
      "n": 39,
@@ -4831,8 +4831,8 @@
        "roi": -0.0
       },
       "every lean of the same types": {
-       "n": 3029,
-       "units": -128.2,
+       "n": 3031,
+       "units": -126.18,
        "roi": -4.2
       }
      }
@@ -5092,7 +5092,9 @@
     "median_min": 0,
     "worst_min": 0,
     "missed": [],
-    "backups_ran": []
+    "backups_ran": [
+     "12-15 16:37"
+    ]
    }
   }
  }
