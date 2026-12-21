@@ -37672,8 +37672,8 @@
     "NE QB: Tommy DeVito instead of Drake Maye (-5.6 pts)",
     "Heads up: NE QB Tommy DeVito is questionable. Picks assume he plays."
    ],
-   "ml_home": -610.0,
-   "ml_away": 449.0,
+   "ml_home": -620.0,
+   "ml_away": 458.0,
    "win_sigma": 11.29,
    "team_totals": {
     "home": {
@@ -37797,9 +37797,9 @@
      "edge_text": "0.5"
     },
     "moneyline": {
-     "pick": "NE +449",
+     "pick": "NE +458",
      "side": "NE",
-     "odds": "+449",
+     "odds": "+458",
      "edge": 0.4,
      "edge_text": "0.4%",
      "model_pct": 17,
@@ -39530,41 +39530,27 @@
     "legs": [
      {
       "kind": "team",
-      "market": "total",
-      "team": null,
-      "side": "under",
-      "line": 55.5,
+      "market": "spread",
+      "team": "home",
+      "side": "home",
+      "line": 6.5,
       "name": "",
-      "label": "Under 55.5",
-      "p": 91.3,
-      "p_model": 92.6,
+      "label": "KC +6.5",
+      "p": 91.7,
+      "p_model": 92.1,
       "main_src": "pinnacle"
      },
      {
       "kind": "team",
       "market": "team_total",
-      "team": "home",
+      "team": "away",
       "side": "under",
-      "line": 31.5,
+      "line": 24.5,
       "name": "",
-      "label": "KC team total Under 31.5",
-      "p": 79.3,
-      "p_model": 80.5,
+      "label": "NE team total Under 24.5",
+      "p": 87.8,
+      "p_model": 89.4,
       "main_src": "pinnacle"
-     },
-     {
-      "kind": "player",
-      "pid": "00-0036875",
-      "name": "Rhamondre Stevenson",
-      "team": "NE",
-      "pos": "RB",
-      "stat": "rush_yds",
-      "side": "Over",
-      "line": 26.5,
-      "label": "Over 26.5 rush yds",
-      "main": 51.5,
-      "main_src": "book",
-      "p": 82.7
      },
      {
       "kind": "player",
@@ -39572,19 +39558,33 @@
       "name": "Travis Kelce",
       "team": "KC",
       "pos": "TE",
-      "stat": "rec",
+      "stat": "rec_yds",
       "side": "Over",
-      "line": 1.5,
-      "label": "Over 1.5 receptions",
-      "main": 3.5,
+      "line": 16.5,
+      "label": "Over 16.5 rec yds",
+      "main": 41.5,
       "main_src": "book",
-      "p": 86.1
+      "p": 80.9
+     },
+     {
+      "kind": "player",
+      "pid": "00-0038997",
+      "name": "Josh Downs",
+      "team": "KC",
+      "pos": "WR",
+      "stat": "rec_yds",
+      "side": "Over",
+      "line": 16.5,
+      "label": "Over 16.5 rec yds",
+      "main": 41.5,
+      "main_src": "book",
+      "p": 80.4
      }
     ],
-    "p": 54.1,
+    "p": 53.9,
     "p_sim": 54.5,
-    "pi": 51.6,
-    "fair": "-118",
+    "pi": 52.4,
+    "fair": "-117",
     "bet_at": "-102",
     "types_off": [
      "QB_pass_yds",
