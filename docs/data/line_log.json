@@ -18199,8 +18199,413 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 10.5,
+    "total": 36.5,
+    "margin": -3.0,
+    "points": 43.0
+   },
    "last_seen": "2026-12-21T23:07+00:00"
+  },
+  "2026_16_HOU_PHI": {
+   "game_id": "2026_16_HOU_PHI",
+   "season": 2026,
+   "week": 16,
+   "away": "HOU",
+   "home": "PHI",
+   "kickoff": "2026-12-24T20:15:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": -7.0,
+     "total": 36.5,
+     "m": -7.6,
+     "t": 35.4,
+     "edge_s": -0.6,
+     "edge_t": -1.1,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_GB_CHI": {
+   "game_id": "2026_16_GB_CHI",
+   "season": 2026,
+   "week": 16,
+   "away": "GB",
+   "home": "CHI",
+   "kickoff": "2026-12-25T13:00:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": 3.5,
+     "total": 49.5,
+     "m": 4.2,
+     "t": 49.2,
+     "edge_s": 0.7,
+     "edge_t": -0.3,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_BUF_DEN": {
+   "game_id": "2026_16_BUF_DEN",
+   "season": 2026,
+   "week": 16,
+   "away": "BUF",
+   "home": "DEN",
+   "kickoff": "2026-12-25T16:30:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": -3.0,
+     "total": 51.5,
+     "m": -3.1,
+     "t": 51.9,
+     "edge_s": -0.1,
+     "edge_t": 0.4,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_LA_SEA": {
+   "game_id": "2026_16_LA_SEA",
+   "season": 2026,
+   "week": 16,
+   "away": "LA",
+   "home": "SEA",
+   "kickoff": "2026-12-25T20:15:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": 3.5,
+     "total": 40.5,
+     "m": 3.6,
+     "t": 40.0,
+     "edge_s": 0.1,
+     "edge_t": -0.5,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_TB_ATL": {
+   "game_id": "2026_16_TB_ATL",
+   "season": 2026,
+   "week": 16,
+   "away": "TB",
+   "home": "ATL",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": -3.0,
+     "total": 42.5,
+     "m": -2.6,
+     "t": 44.1,
+     "edge_s": 0.4,
+     "edge_t": 1.6,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_CLE_BAL": {
+   "game_id": "2026_16_CLE_BAL",
+   "season": 2026,
+   "week": 16,
+   "away": "CLE",
+   "home": "BAL",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": 3.0,
+     "total": 40.5,
+     "m": 3.3,
+     "t": 41.2,
+     "edge_s": 0.3,
+     "edge_t": 0.7,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_CIN_IND": {
+   "game_id": "2026_16_CIN_IND",
+   "season": 2026,
+   "week": 16,
+   "away": "CIN",
+   "home": "IND",
+   "kickoff": "2026-12-26T16:30:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": -7.0,
+     "total": 53.5,
+     "m": -8.1,
+     "t": 55.4,
+     "edge_s": -1.1,
+     "edge_t": 1.9,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_LAC_MIA": {
+   "game_id": "2026_16_LAC_MIA",
+   "season": 2026,
+   "week": 16,
+   "away": "LAC",
+   "home": "MIA",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": -4.5,
+     "total": 41.5,
+     "m": -6.6,
+     "t": 41.9,
+     "edge_s": -2.1,
+     "edge_t": 0.4,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_WAS_MIN": {
+   "game_id": "2026_16_WAS_MIN",
+   "season": 2026,
+   "week": 16,
+   "away": "WAS",
+   "home": "MIN",
+   "kickoff": "2026-12-26T20:00:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": 7.0,
+     "total": 41.5,
+     "m": 7.3,
+     "t": 42.5,
+     "edge_s": 0.3,
+     "edge_t": 1.0,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_ARI_NO": {
+   "game_id": "2026_16_ARI_NO",
+   "season": 2026,
+   "week": 16,
+   "away": "ARI",
+   "home": "NO",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": 6.5,
+     "total": 44.5,
+     "m": 7.1,
+     "t": 46.3,
+     "edge_s": 0.6,
+     "edge_t": 1.8,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_NE_NYJ": {
+   "game_id": "2026_16_NE_NYJ",
+   "season": 2026,
+   "week": 16,
+   "away": "NE",
+   "home": "NYJ",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": 1.5,
+     "total": 40.5,
+     "m": 2.3,
+     "t": 41.4,
+     "edge_s": 0.8,
+     "edge_t": 0.9,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_CAR_PIT": {
+   "game_id": "2026_16_CAR_PIT",
+   "season": 2026,
+   "week": 16,
+   "away": "CAR",
+   "home": "PIT",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": -3.0,
+     "total": 42.5,
+     "m": -2.8,
+     "t": 43.1,
+     "edge_s": 0.2,
+     "edge_t": 0.6,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_TEN_LV": {
+   "game_id": "2026_16_TEN_LV",
+   "season": 2026,
+   "week": 16,
+   "away": "TEN",
+   "home": "LV",
+   "kickoff": "2026-12-27T16:05:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": 2.5,
+     "total": 51.5,
+     "m": 2.5,
+     "t": 52.3,
+     "edge_s": 0.0,
+     "edge_t": 0.8,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_SF_KC": {
+   "game_id": "2026_16_SF_KC",
+   "season": 2026,
+   "week": 16,
+   "away": "SF",
+   "home": "KC",
+   "kickoff": "2026-12-27T16:25:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": -3.0,
+     "total": 47.5,
+     "m": -3.1,
+     "t": 48.1,
+     "edge_s": -0.1,
+     "edge_t": 0.6,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_JAX_DAL": {
+   "game_id": "2026_16_JAX_DAL",
+   "season": 2026,
+   "week": 16,
+   "away": "JAX",
+   "home": "DAL",
+   "kickoff": "2026-12-27T20:20:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": -3.5,
+     "total": 53.5,
+     "m": -3.5,
+     "t": 53.8,
+     "edge_s": -0.0,
+     "edge_t": 0.3,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
+  },
+  "2026_16_NYG_DET": {
+   "game_id": "2026_16_NYG_DET",
+   "season": 2026,
+   "week": 16,
+   "away": "NYG",
+   "home": "DET",
+   "kickoff": "2026-12-28T20:15:00-05:00",
+   "snaps": [
+    {
+     "ts": "2026-12-22T11:57+00:00",
+     "src": "feed",
+     "spread": 6.0,
+     "total": 49.5,
+     "m": 6.0,
+     "t": 50.1,
+     "edge_s": -0.0,
+     "edge_t": 0.6,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
+    }
+   ],
+   "final": null,
+   "last_seen": "2026-12-22T11:57+00:00"
   }
  }
 }
