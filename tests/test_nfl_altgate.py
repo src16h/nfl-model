@@ -46,6 +46,16 @@ def test_held_type_needs_fresh_weeks(monkeypatch):
     assert altcal.allowed({}, "WR_rec_yds") is True                                # not held: thin types still pass
 
 
+def test_count_types_held_without_fresh_lines():
+    """Dec 22 2026: completions / attempts Over (lines not pulled since Nov 21) stay off whatever the old window says."""
+    thin = {"n": 18, "model": 79.7, "actual": 44.4, "weeks": {11: [18, 79.7, 44.4]}}
+    for g in ("QB_pass_cmp", "QB_pass_att"):
+        assert altcal.allowed({g: thin}, g) is False
+        assert altcal.allowed({}, g) is False                                       # no record at all: still off
+    fresh = {"n": 60, "model": 78.0, "actual": 77.0, "weeks": {16: [20, 78.0, 77.0], 17: [20, 78.0, 77.0], 18: [20, 78.0, 77.0]}}
+    assert altcal.allowed({"QB_pass_cmp": fresh}, "QB_pass_cmp") is True
+
+
 def test_anchor_by_stat():
     assert altcal.anchor_share("pass_yds") == 0.75 and altcal.anchor_share("rush_yds") == 0.75
     assert altcal.anchor_share("rec_yds") == 0.5
@@ -58,4 +68,5 @@ def test_thin_type_that_clearly_misses_stays_off():
     assert altcal.allowed({"QB_pass_cmp": {"n": 65, "model": 77.5, "actual": 50.8}}, "QB_pass_cmp") is False
     assert altcal.allowed({"QB_pass_att": {"n": 37, "model": 75.6, "actual": 51.4}}, "QB_pass_att") is False
     assert altcal.allowed({"TE_rec_yds": {"n": 70, "model": 75.9, "actual": 71.4}}, "TE_rec_yds") is True      # within luck
-    assert altcal.allowed({"QB_pass_att": {"n": 12, "model": 75.6, "actual": 41.7}}, "QB_pass_att") is True     # too few to say
+    assert altcal.allowed({"TE_rec_yds": {"n": 12, "model": 75.6, "actual": 41.7}}, "TE_rec_yds") is True       # too few to say
+    # (Dec 22 2026: QB_pass_att is now held, so the thin-record case is checked on a type that isn't)

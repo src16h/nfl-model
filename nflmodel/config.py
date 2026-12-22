@@ -339,7 +339,11 @@ ALT_BOOK_ANCHOR_BY_STAT = {"pass_yds": 0.75, "rush_yds": 0.75}
 # Leg types held off until fresh weeks clear the gate's bar on their own (altcal.allowed): {group: last week before the
 # fix}. QB passing yards Over re-graded at 0.75 sits 2.8 points under the model (143 lines, weeks 8-11) and would pass
 # at once on the past the anchor was fitted to; it has to show it on weeks 14+ first.
-ALT_TYPE_HOLD = {"QB_pass_yds": 13}
+# Dec 22 2026: completions / attempts Over join the hold. Their lines stopped on Nov 21 (ODDS_EXTRA_PROP_MARKETS), so the
+# gate's window keeps only week 11 (completions 18 lines said 79.7, hit 44.4; attempts 10: 77.9 / 60.0), under the Dec 15
+# thin-type bar (20 lines), and both read "on" again; once week 11 leaves the window the types have no rows at all and
+# allowed() lets any type with no record through. Held, they need 3 fresh weeks (16+) with 40 lines on target first.
+ALT_TYPE_HOLD = {"QB_pass_yds": 13, "QB_pass_cmp": 15, "QB_pass_att": 15}
 ALT_HOLD_WEEKS = 3
 ALT_HOLD_MIN_N = 40
 ALT_CAL_K = 60                     # leg calibration counts half after this many graded player-games per leg type
