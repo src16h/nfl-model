@@ -18607,10 +18607,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-27T16:45+00:00",
+     "src": "feed",
+     "spread": -3.0,
+     "total": 40.5,
+     "m": -2.7,
+     "t": 41.7,
+     "edge_s": 0.3,
+     "edge_t": 1.2,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-26T23:07+00:00"
+   "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_CLE_BAL": {
    "game_id": "2026_16_CLE_BAL",
@@ -18697,10 +18710,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-27T16:45+00:00",
+     "src": "feed",
+     "spread": 3.0,
+     "total": 42.5,
+     "m": 2.8,
+     "t": 43.4,
+     "edge_s": -0.2,
+     "edge_t": 0.9,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-26T23:07+00:00"
+   "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_CIN_IND": {
    "game_id": "2026_16_CIN_IND",
@@ -18789,7 +18815,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -9.5,
+    "total": 53.5,
+    "margin": -18.0,
+    "points": 64.0
+   },
    "last_seen": "2026-12-26T13:07+00:00"
   },
   "2026_16_LAC_MIA": {
@@ -18854,7 +18885,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-26T23:07+00:00"
+   "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_WAS_MIN": {
    "game_id": "2026_16_WAS_MIN",
@@ -18917,7 +18948,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 7.0,
+    "total": 41.5,
+    "margin": -7.0,
+    "points": 27.0
+   },
    "last_seen": "2026-12-26T23:07+00:00"
   },
   "2026_16_ARI_NO": {
@@ -19005,10 +19041,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-27T16:45+00:00",
+     "src": "feed",
+     "spread": 7.5,
+     "total": 44.5,
+     "m": 8.1,
+     "t": 46.3,
+     "edge_s": 0.6,
+     "edge_t": 1.8,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-26T23:07+00:00"
+   "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_NE_NYJ": {
    "game_id": "2026_16_NE_NYJ",
@@ -19095,10 +19144,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-27T16:45+00:00",
+     "src": "feed",
+     "spread": 2.5,
+     "total": 41.5,
+     "m": 2.4,
+     "t": 42.3,
+     "edge_s": -0.1,
+     "edge_t": 0.8,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-26T23:07+00:00"
+   "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_CAR_PIT": {
    "game_id": "2026_16_CAR_PIT",
@@ -19185,10 +19247,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-27T16:45+00:00",
+     "src": "feed",
+     "spread": -3.0,
+     "total": 42.5,
+     "m": -2.3,
+     "t": 43.0,
+     "edge_s": 0.7,
+     "edge_t": 0.5,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-26T23:07+00:00"
+   "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_TEN_LV": {
    "game_id": "2026_16_TEN_LV",
@@ -19239,7 +19314,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-26T23:07+00:00"
+   "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_SF_KC": {
    "game_id": "2026_16_SF_KC",
@@ -19300,10 +19375,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-27T16:45+00:00",
+     "src": "feed",
+     "spread": -2.5,
+     "total": 47.5,
+     "m": -2.5,
+     "t": 48.0,
+     "edge_s": 0.0,
+     "edge_t": 0.5,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-26T23:07+00:00"
+   "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_JAX_DAL": {
    "game_id": "2026_16_JAX_DAL",
@@ -19390,10 +19478,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-27T16:45+00:00",
+     "src": "feed",
+     "spread": -3.0,
+     "total": 55.5,
+     "m": -2.9,
+     "t": 55.8,
+     "edge_s": 0.1,
+     "edge_t": 0.3,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-26T23:07+00:00"
+   "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_NYG_DET": {
    "game_id": "2026_16_NYG_DET",
@@ -19454,10 +19555,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-27T16:45+00:00",
+     "src": "feed",
+     "spread": 6.0,
+     "total": 50.5,
+     "m": 6.1,
+     "t": 51.0,
+     "edge_s": 0.1,
+     "edge_t": 0.5,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-26T23:07+00:00"
+   "last_seen": "2026-12-27T16:45+00:00"
   }
  }
 }
