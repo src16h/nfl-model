@@ -18622,7 +18622,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -3.0,
+    "total": 40.5,
+    "margin": -17.0,
+    "points": 35.0
+   },
    "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_CLE_BAL": {
@@ -18725,7 +18730,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 3.0,
+    "total": 42.5,
+    "margin": 3.0,
+    "points": 43.0
+   },
    "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_CIN_IND": {
@@ -18884,7 +18894,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -4.5,
+    "total": 42.5,
+    "margin": -2.0,
+    "points": 42.0
+   },
    "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_WAS_MIN": {
@@ -19056,7 +19071,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 7.5,
+    "total": 44.5,
+    "margin": 25.0,
+    "points": 57.0
+   },
    "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_NE_NYJ": {
@@ -19159,7 +19179,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 2.5,
+    "total": 41.5,
+    "margin": 34.0,
+    "points": 34.0
+   },
    "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_CAR_PIT": {
@@ -19262,7 +19287,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -3.0,
+    "total": 42.5,
+    "margin": -10.0,
+    "points": 22.0
+   },
    "last_seen": "2026-12-27T16:45+00:00"
   },
   "2026_16_TEN_LV": {
@@ -19326,7 +19356,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": 2.5,
+    "total": 52.5,
+    "margin": 6.0,
+    "points": 26.0
+   },
    "last_seen": "2026-12-27T19:40+00:00"
   },
   "2026_16_SF_KC": {
@@ -19520,7 +19555,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-27T19:40+00:00"
+   "last_seen": "2026-12-28T00:07+00:00"
   },
   "2026_16_NYG_DET": {
    "game_id": "2026_16_NYG_DET",
@@ -19597,7 +19632,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-27T19:40+00:00"
+   "last_seen": "2026-12-28T00:07+00:00"
   }
  }
 }
