@@ -19438,7 +19438,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -1.5,
+    "total": 47.5,
+    "margin": 11.0,
+    "points": 29.0
+   },
    "last_seen": "2026-12-27T19:40+00:00"
   },
   "2026_16_JAX_DAL": {
@@ -19554,7 +19559,12 @@
      "th_t": 1.5
     }
    ],
-   "final": null,
+   "final": {
+    "spread": -3.0,
+    "total": 57.5,
+    "margin": -6.0,
+    "points": 54.0
+   },
    "last_seen": "2026-12-28T00:07+00:00"
   },
   "2026_16_NYG_DET": {
@@ -19629,10 +19639,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-28T13:07+00:00",
+     "src": "feed",
+     "spread": 6.5,
+     "total": 50.5,
+     "m": 6.6,
+     "t": 51.0,
+     "edge_s": 0.1,
+     "edge_t": 0.5,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-28T00:07+00:00"
+   "last_seen": "2026-12-28T13:07+00:00"
   }
  }
 }
