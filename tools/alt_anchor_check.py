@@ -85,7 +85,7 @@ for wk in weeks:
                 pc = adj(cal, pos, po)
                 out[k][pos].append((wk, pc, float(a > L), C.ALT_LEG_RANGE[0] <= pc <= C.ALT_LEG_RANGE[1]))
 
-print("Every alt-down step (5/10 yds) below Hard Rock's main, weeks 6-11, calibration fit on earlier weeks only")
+print(f"Every alt-down step (5/10 yds) below Hard Rock's main, weeks {min(w for w in weeks if w >= 6)}-{max(weeks)}, calibration fit on earlier weeks only")
 for pos in ("QB", "RB", "WR", "TE"):
     print(f"== {pos}")
     for k in VARIANTS:
@@ -108,3 +108,26 @@ for pos in ("QB", "RB", "WR", "TE"):
             lc = -np.mean(cc[:, 2] * np.log(cc[:, 1]) + (1 - cc[:, 2]) * np.log(1 - cc[:, 1]))
             better += lc < lb; tot += 1
         print(f"     {k}: better than now in {better} of {tot} weeks")
+
+
+# Dec 29 2026: each variant against the anchor in use now (config.ALT_BOOK_ANCHOR_BY_STAT), week by week
+def _ll(v):
+    v = np.asarray(v)
+    return -np.mean(v[:, 2] * np.log(np.clip(v[:, 1], 1e-6, 1)) + (1 - v[:, 2]) * np.log(np.clip(1 - v[:, 1], 1e-6, 1)))
+
+
+print("\nAgainst the anchor in use now, by week")
+for pos in ("QB", "RB"):
+    now = f"anchor {altcal.anchor_share(POS[pos]):g}"
+    now = next((k for k in VARIANTS if k.startswith(now) and "tail" not in k), None)
+    if now is None:
+        continue
+    b_ = np.array(out[now][pos])
+    for k in VARIANTS:
+        if k == now:
+            continue
+        c_ = np.array(out[k][pos])
+        wk_ = sorted(set(b_[:, 0]))
+        better = sum(_ll(c_[c_[:, 0] == w]) < _ll(b_[b_[:, 0] == w]) for w in wk_)
+        print(f"  {pos} {k:24s} vs {now}: {_ll(b_):.4f} -> {_ll(c_):.4f}, better in {better} of {len(wk_)} weeks; "
+              + " ".join(f"w{int(w)} {_ll(c_[c_[:, 0] == w]):.4f}" for w in wk_))

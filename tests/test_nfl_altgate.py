@@ -57,7 +57,8 @@ def test_count_types_held_without_fresh_lines():
 
 
 def test_anchor_by_stat():
-    assert altcal.anchor_share("pass_yds") == 0.75 and altcal.anchor_share("rush_yds") == 0.75
+    assert altcal.anchor_share("pass_yds") == 1.0                                  # Dec 29 2026: passing all the way
+    assert altcal.anchor_share("rush_yds") == 0.75
     assert altcal.anchor_share("rec_yds") == 0.5
     assert altcal.anchor_share("rec") == 0.5                                       # Dec 8 2026: receptions halfway
     assert altcal.anchor_share("pass_cmp") == 0.0 and altcal.anchor_share("carries") == 0.0
@@ -70,3 +71,12 @@ def test_thin_type_that_clearly_misses_stays_off():
     assert altcal.allowed({"TE_rec_yds": {"n": 70, "model": 75.9, "actual": 71.4}}, "TE_rec_yds") is True      # within luck
     assert altcal.allowed({"TE_rec_yds": {"n": 12, "model": 75.6, "actual": 41.7}}, "TE_rec_yds") is True       # too few to say
     # (Dec 22 2026: QB_pass_att is now held, so the thin-record case is checked on a type that isn't)
+
+
+def test_anchor_full_puts_the_median_on_the_main():
+    """Dec 29 2026: at 1.0 a QB's simulated range is centred on Hard Rock's main line, whatever the model's median."""
+    import numpy as np
+    arr = np.array([180.0, 220.0, 231.0, 260.0, 300.0])                  # model median 231 (DeVito week 16: main 189.5)
+    book = 189.5
+    moved = arr + altcal.anchor_share("pass_yds") * (book - float(np.median(arr)))
+    assert abs(float(np.median(moved)) - book) < 1e-9

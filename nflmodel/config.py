@@ -335,7 +335,12 @@ ALT_ANCHOR_STATS = ("pass_yds", "rush_yds", "rec_yds", "rec")
 # (leg calibration refit on earlier weeks only, tools/alt_anchor_check.py): QB log loss 0.6501 -> 0.6400 (better in 6
 # of 6 weeks; eligible lines said 76.4 hit 68.5 -> said 75.8 hit 72.8), RB 0.6620 -> 0.6446 (5 of 6; 77.8 / 69.2 ->
 # 76.9 / 71.9). Receiving yards stay at 0.5 (0.75: 0.6305 -> 0.6325 WR, no gain). 1.0 hurt RB (0.6800).
-ALT_BOOK_ANCHOR_BY_STAT = {"pass_yds": 0.75, "rush_yds": 0.75}
+# Dec 29 2026 (weekly review, owner flag (d)): passing yards all the way to Hard Rock's main (1.0). Same walk-forward,
+# weeks 6-16 vs 0.75: QB log loss 0.6409 -> 0.6351, better in 7 of 10 weeks; the weeks after the Dec 1 choice (13-16)
+# 0.6423 -> 0.6375, better in 3 of 4; eligible lines there said 74.1 hit 68.6 -> said 74.0 hit 70.1. Week 16 QBs the
+# model put 15%+ above the main (DeVito 231 vs 189.5 -> 49, Stroud 268 vs 218.5 -> 114, Beck 249 vs 212.5 -> 146)
+# are where the 0.75 legs missed. Rushing stays at 0.75 (1.0: 0.6393 -> 0.6622, worse).
+ALT_BOOK_ANCHOR_BY_STAT = {"pass_yds": 1.0, "rush_yds": 0.75}
 # Leg types held off until fresh weeks clear the gate's bar on their own (altcal.allowed): {group: last week before the
 # fix}. QB passing yards Over re-graded at 0.75 sits 2.8 points under the model (143 lines, weeks 8-11) and would pass
 # at once on the past the anchor was fitted to; it has to show it on weeks 14+ first.
@@ -343,6 +348,9 @@ ALT_BOOK_ANCHOR_BY_STAT = {"pass_yds": 0.75, "rush_yds": 0.75}
 # gate's window keeps only week 11 (completions 18 lines said 79.7, hit 44.4; attempts 10: 77.9 / 60.0), under the Dec 15
 # thin-type bar (20 lines), and both read "on" again; once week 11 leaves the window the types have no rows at all and
 # allowed() lets any type with no record through. Held, they need 3 fresh weeks (16+) with 40 lines on target first.
+# Dec 29 2026: QB passing yards Over cleared its hold on weeks 14-16 at 0.75 (91 lines said 73.7, hit 71.4; weeks 15-16
+# 61: 73.6 / 65.6). Re-graded at the new 1.0 anchor the same weeks read 92 lines 73.4 / 69.6, outside the 3-point bar,
+# so the type is off again until the window (weeks 14+) shows it at 1.0. The hold week stays 13.
 ALT_TYPE_HOLD = {"QB_pass_yds": 13, "QB_pass_cmp": 15, "QB_pass_att": 15}
 ALT_HOLD_WEEKS = 3
 ALT_HOLD_MIN_N = 40

@@ -1293,7 +1293,7 @@ Plays 9-11 (-3.08u, -15.4%); every Under lean 1059-949 (-1.3%). Checks use plays
 
 
 ## NFL
-Updated 11.2 hours ago, odds from odds_api, credits left 28.
+Updated 12.6 hours ago, odds from odds_api, credits left 28.
 
 | Record | W-L | Hit | Units | Return | z |
 |---|---|---|---|---|---|
@@ -1394,7 +1394,7 @@ Parlay tickets in units (1 unit a ticket). Bet-at = the shortest price the page 
 Gates: NFL prop Overs (yardage) paused; NFL receptions props paused; NFL passing-yard Unders paused; NFL longest completion Unders paused; NFL longest completion Overs paused; NFL spreads paused; NFL totals paused
 
 ## NHL
-Updated 8.0 hours ago, odds from odds_api, credits left 51.
+Updated 9.5 hours ago, odds from odds_api, credits left 51.
 
 Prop plays with a closing price since 2026-11-12: 18 of 20, 17 at the same line (the only ones with a closing value).
 
@@ -1448,7 +1448,7 @@ Parlay tickets in units (1 unit a ticket). Bet-at = the shortest price the page 
 Gates: NHL points props (Unders) paused; NHL edge parlays paused; NHL moneyline paused; NHL puck line paused; NHL totals paused; NHL shots on goal Overs active; NHL shots on goal Unders active; NHL goals Overs active; NHL assists Overs active; NHL assists Unders active
 
 ## NBA
-Updated 8.6 hours ago, odds from odds_api, credits left 48.
+Updated 10.0 hours ago, odds from odds_api, credits left 48.
 
 Prop plays with a closing price since 2026-11-12: 2 of 2, 1 at the same line (the only ones with a closing value).
 
@@ -1495,7 +1495,7 @@ Parlay tickets in units (1 unit a ticket). Bet-at = the shortest price the page 
 Gates: NBA edge parlays active; NBA moneyline paused; NBA spreads paused; NBA totals paused; NBA points Overs active; NBA points Unders active; NBA rebounds Overs active; NBA rebounds Unders active; NBA assists Overs active; NBA assists Unders active; NBA threes Overs active; NBA threes Unders active; NBA pts+reb+ast Overs active; NBA pts+reb+ast Unders active
 
 ## CFB
-Updated 19.9 hours ago, odds from odds_api, credits left 302.
+Updated 21.4 hours ago, odds from odds_api, credits left 302.
 
 Prop plays with a closing price since 2026-11-12: 32 of 49, 12 at the same line (the only ones with a closing value).
 
@@ -1528,7 +1528,7 @@ Parlay tickets in units (1 unit a ticket). Bet-at = the shortest price the page 
 Gates: CFB spreads paused; CFB totals paused; CFB moneyline paused
 
 ## Soccer
-Updated 15.0 hours ago, odds from odds_api, credits left 79.
+Updated 16.5 hours ago, odds from odds_api, credits left 79.
 
 | Record | W-L | Hit | Units | Return | z |
 |---|---|---|---|---|---|
