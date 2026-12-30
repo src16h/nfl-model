@@ -19708,10 +19708,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-30T13:07+00:00",
+     "src": "feed",
+     "spread": 10.5,
+     "total": 51.5,
+     "m": 11.0,
+     "t": 51.2,
+     "edge_s": 0.5,
+     "edge_t": -0.3,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_NO_ATL": {
    "game_id": "2026_17_NO_ATL",
@@ -19736,7 +19749,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_SEA_CAR": {
    "game_id": "2026_17_SEA_CAR",
@@ -19774,7 +19787,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_IND_CLE": {
    "game_id": "2026_17_IND_CLE",
@@ -19796,10 +19809,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-30T13:07+00:00",
+     "src": "feed",
+     "spread": 4.5,
+     "total": 40.5,
+     "m": 5.0,
+     "t": 41.4,
+     "edge_s": 0.5,
+     "edge_t": 0.9,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_NYG_DAL": {
    "game_id": "2026_17_NYG_DAL",
@@ -19837,7 +19863,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_WAS_JAX": {
    "game_id": "2026_17_WAS_JAX",
@@ -19875,7 +19901,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_KC_LAC": {
    "game_id": "2026_17_KC_LAC",
@@ -19913,7 +19939,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_BUF_MIA": {
    "game_id": "2026_17_BUF_MIA",
@@ -19948,10 +19974,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-30T13:07+00:00",
+     "src": "feed",
+     "spread": -17.5,
+     "total": 43.5,
+     "m": -18.2,
+     "t": 43.6,
+     "edge_s": -0.7,
+     "edge_t": 0.1,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_DEN_NE": {
    "game_id": "2026_17_DEN_NE",
@@ -19986,10 +20025,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-30T13:07+00:00",
+     "src": "feed",
+     "spread": -2.5,
+     "total": 38.5,
+     "m": -3.1,
+     "t": 38.0,
+     "edge_s": -0.6,
+     "edge_t": -0.5,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_MIN_NYJ": {
    "game_id": "2026_17_MIN_NYJ",
@@ -20024,10 +20076,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-30T13:07+00:00",
+     "src": "feed",
+     "spread": -4.5,
+     "total": 37.5,
+     "m": -4.7,
+     "t": 38.5,
+     "edge_s": -0.2,
+     "edge_t": 1.0,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_LA_TB": {
    "game_id": "2026_17_LA_TB",
@@ -20052,7 +20117,7 @@
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_PIT_TEN": {
    "game_id": "2026_17_PIT_TEN",
@@ -20074,10 +20139,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-30T13:07+00:00",
+     "src": "feed",
+     "spread": -2.5,
+     "total": 37.5,
+     "m": -2.6,
+     "t": 38.3,
+     "edge_s": -0.1,
+     "edge_t": 0.8,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_LV_ARI": {
    "game_id": "2026_17_LV_ARI",
@@ -20099,10 +20177,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-30T13:07+00:00",
+     "src": "feed",
+     "spread": -6.0,
+     "total": 46.5,
+     "m": -6.1,
+     "t": 47.2,
+     "edge_s": -0.1,
+     "edge_t": 0.7,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_DET_CHI": {
    "game_id": "2026_17_DET_CHI",
@@ -20137,10 +20228,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-30T13:07+00:00",
+     "src": "feed",
+     "spread": 5.5,
+     "total": 49.5,
+     "m": 5.9,
+     "t": 49.4,
+     "edge_s": 0.4,
+     "edge_t": -0.1,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_PHI_SF": {
    "game_id": "2026_17_PHI_SF",
@@ -20188,10 +20292,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-30T13:07+00:00",
+     "src": "feed",
+     "spread": 16.5,
+     "total": 40.5,
+     "m": 16.7,
+     "t": 40.7,
+     "edge_s": 0.2,
+     "edge_t": 0.2,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   },
   "2026_17_HOU_GB": {
    "game_id": "2026_17_HOU_GB",
@@ -20226,10 +20343,23 @@
      "engine": "anchored",
      "th_s": 1.0,
      "th_t": 1.5
+    },
+    {
+     "ts": "2026-12-30T13:07+00:00",
+     "src": "feed",
+     "spread": 3.5,
+     "total": 41.5,
+     "m": 3.5,
+     "t": 40.2,
+     "edge_s": -0.0,
+     "edge_t": -1.3,
+     "engine": "anchored",
+     "th_s": 1.0,
+     "th_t": 1.5
     }
    ],
    "final": null,
-   "last_seen": "2026-12-29T23:07+00:00"
+   "last_seen": "2026-12-30T13:07+00:00"
   }
  }
 }
